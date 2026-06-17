@@ -116,14 +116,6 @@ void Merges::GetWords() {
     }
 
     std::cout << "Обучние прошло. Готово!" << std::endl;
-    // for (auto a: active_words) {
-    //     std::cout << a.count << " <- count. Tokens: ";
-    //     for (int i = 0; i < a.tokens.size(); i++) {
-    //         std::cout << a.tokens[i] << "(" << (char)a.tokens[i] << ") ";
-    //     }
-    //
-    //     std::cout << std::endl;
-    // }
 }
 
 std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corpus) {

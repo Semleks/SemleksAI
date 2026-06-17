@@ -6,6 +6,7 @@
 int main() {
     std::cout << "Hello, bro! It's SemleksAI. You can write ur questions:" << std::endl;
 
+    Tokenizer tokenizer;
     while (true) {
         std::string request;
         std::cout << "You: ";
@@ -13,8 +14,15 @@ int main() {
 
         std::cout << std::endl;
 
-        Merges merges;
-        merges.GetWords();
-        //Tokenizer* tokenizer;
+        //Merges merges;
+        //merges.GetWords();
+        std::vector<uint32_t> v;
+        v = tokenizer.encode(request);
+
+        for (int i = 0; i < v.size(); i++) {
+            std::cout << v[i] << " ";
+        }
+
+        std::cout << std::endl;
     }
 }
