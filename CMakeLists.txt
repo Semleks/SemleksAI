@@ -9,6 +9,8 @@ add_executable(SemleksAI
         main.cpp
         src/Tokenizer.cpp
         include/semleks/Tokenizer.h
+        Merges/Merges.cpp
+        Merges/Merges.h
 )
 
 target_include_directories(SemleksAI PRIVATE
