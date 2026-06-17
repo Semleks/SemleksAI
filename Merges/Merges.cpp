@@ -45,14 +45,85 @@ void Merges::GetWords() {
         active_words.push_back(state);
     }
 
-    for (auto a: active_words) {
-        std::cout << a.count << " <- count. Tokens: ";
-        for (int i = 0; i < a.tokens.size(); i++) {
-            std::cout << a.tokens[i] << "(" << (char)a.tokens[i] << ") ";
+    // Выхлоп работы
+    std::ofstream merges_file("/home/semleks/CLionProjects/SemleksAI/Merges/merges.txt");
+    std::ofstream vocab_file("/home/semleks/CLionProjects/SemleksAI/Merges/vocab.txt");
+
+    std::vector<std::string> vocab(256);
+
+    for (int i = 0; i < 256; i++) {
+        vocab[i] = (char)i;
+    }
+
+    uint32_t next_token_id = 256;
+    while (next_token_id < 32000) {
+        std::unordered_map<uint64_t, int> pair_counts;
+        for (auto word : active_words) {
+            if (word.tokens.size() < 2)
+                continue;
+
+            for (int i = 0; i < word.tokens.size() - 1; i++) {
+                uint64_t key = (static_cast<uint64_t>(word.tokens[i]) << 32) | word.tokens[i + 1];
+                pair_counts[key] += word.count;
+            }
         }
 
-        std::cout << std::endl;
+        // Победители
+        int max_count = 0;
+        uint64_t best_pair_key = 0;
+        for (const auto& [key, count] : pair_counts) {
+            if (count > max_count) {
+                max_count = count;
+                best_pair_key = key;
+            }
+        }
+
+        // Unboxing
+        uint32_t restored_left = best_pair_key >> 32;
+        uint32_t restored_right = best_pair_key & 0xFFFFFFFF;
+
+        // Слияние и сохрание
+        for (auto& word : active_words) {
+            std::vector<uint32_t> new_tokens;
+
+            int i = 0;
+            while (i < word.tokens.size()) {
+                if (i + 1 < word.tokens.size() && word.tokens[i] == restored_left && word.tokens[i + 1] == restored_right) {
+                    new_tokens.push_back(next_token_id);
+                    i += 2;
+                    continue;
+                }
+
+                new_tokens.push_back(word.tokens[i]);
+                i++;
+            }
+
+            word.tokens = std::move(new_tokens);
+        }
+
+        std::string new_token_str = vocab[restored_left] + vocab[restored_right];
+        vocab.push_back(new_token_str);
+
+        merges_file << restored_left << " " << restored_right << "\n";
+        next_token_id++;
+
+        if (max_count < 2)
+            break;
     }
+
+    for (int i = 0; i < vocab.size(); i++) {
+        vocab_file << i << " " << vocab[i] << "\n";
+    }
+
+    std::cout << "Обучние прошло. Готово!" << std::endl;
+    // for (auto a: active_words) {
+    //     std::cout << a.count << " <- count. Tokens: ";
+    //     for (int i = 0; i < a.tokens.size(); i++) {
+    //         std::cout << a.tokens[i] << "(" << (char)a.tokens[i] << ") ";
+    //     }
+    //
+    //     std::cout << std::endl;
+    // }
 }
 
 std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corpus) {
