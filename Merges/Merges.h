@@ -8,7 +8,7 @@ class Merges {
 public:
     void GetWords();
 
-    std::vector<std::string_view> LookForBoardersWords(std::string& corpus);
+    std::vector<std::string_view> LookForBoardersWords(std::string_view corpus);
 
     Merges();
     ~Merges();

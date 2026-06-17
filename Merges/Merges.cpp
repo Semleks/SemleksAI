@@ -1,19 +1,22 @@
 #include "Merges.h"
 
 #include <fstream>
+#include <filesystem>
 #include <iostream>
 #include <vector>
 
 void Merges::GetWords() {
-    // Мне надо сделать аля Split
+    // Тут Split на стероидах, оптимизирован под большие данные.
 
-    // Пусть текста будут в dataset.txt
+    // Пусть датасет (тексты) будут в dataset.txt
 
     std::string corpus;
 
-    // Мой файл тут: "/home/semleks/CLionProjects/SemleksAI/Merges/dataset.txt"
-
-    // TODO: Считать весь текст максимально эффективно и поставить в переменную corpus
+    size_t size = std::filesystem::file_size("/home/semleks/CLionProjects/SemleksAI/Merges/dataset.txt");
+    std::ifstream file("/home/semleks/CLionProjects/SemleksAI/Merges/dataset.txt");
+    corpus.resize(size);
+    file.read(&corpus[0], size);
+    file.close();
 
     std::vector<std::string_view> words = LookForBoardersWords(corpus);
 
@@ -22,7 +25,7 @@ void Merges::GetWords() {
     }
 }
 
-std::vector<std::string_view> Merges::LookForBoardersWords(std::string& corpus) {
+std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corpus) {
     bool inWord = false;
     size_t start_index = 0;
 
@@ -55,5 +58,5 @@ Merges::~Merges() {
 }
 
 Merges::Merges() {
-    std::cout << "The \"Merges\" component has been launched successfully.";
+    std::cout << "The \"Merges\" component has been launched successfully." << std::endl;
 }
