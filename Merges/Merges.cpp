@@ -3,7 +3,14 @@
 #include <fstream>
 #include <filesystem>
 #include <iostream>
+#include <unordered_map>
 #include <vector>
+#include <cstdint>
+
+struct WordState {
+    std::vector<uint32_t> tokens;
+    size_t count = 0;
+};
 
 void Merges::GetWords() {
     // Тут Split на стероидах, оптимизирован под большие данные.
@@ -20,8 +27,31 @@ void Merges::GetWords() {
 
     std::vector<std::string_view> words = LookForBoardersWords(corpus);
 
+    std::vector<WordState> active_words;
+
+    std::unordered_map<std::string_view, size_t> word_counts;
     for (int i = 0; i < words.size(); i++) {
-        std::cout << words[i] << std::endl;
+        word_counts[words[i]]++;
+    }
+
+    for (auto word : word_counts) {
+        std::vector<uint32_t> tokens;
+
+        for (auto l : word.first) {
+            tokens.push_back(l);
+        }
+
+        WordState state(tokens, word.second);
+        active_words.push_back(state);
+    }
+
+    for (auto a: active_words) {
+        std::cout << a.count << " <- count. Tokens: ";
+        for (int i = 0; i < a.tokens.size(); i++) {
+            std::cout << a.tokens[i] << "(" << (char)a.tokens[i] << ") ";
+        }
+
+        std::cout << std::endl;
     }
 }
 
@@ -31,7 +61,8 @@ std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corp
 
     std::vector<std::string_view> vector;
     for (size_t i = 0; i < corpus.length(); i++) {
-        if ((corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] == ';' || corpus[i] == '?' || corpus[i] == '!') && inWord) {
+        if ((corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] == ';' || corpus[
+                 i] == '?' || corpus[i] == '!') && inWord) {
             // Слово окончилось.
 
             std::string_view stringView(&corpus[start_index], i - start_index);
@@ -39,7 +70,8 @@ std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corp
             inWord = false;
         }
 
-        if (!inWord && !(corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] == ';' || corpus[i] == '?' || corpus[i] == '!')) {
+        if (!inWord && !(corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
+                         ';' || corpus[i] == '?' || corpus[i] == '!')) {
             inWord = true;
             start_index = i;
         }
