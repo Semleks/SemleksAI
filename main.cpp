@@ -1,4 +1,6 @@
 #include <iostream>
+#include <algorithm>
+
 #include "semleks/Tokenizer.h"
 
 #include "../Merges/Merges.h"
@@ -22,7 +24,15 @@ int main() {
         for (int i = 0; i < v.size(); i++) {
             std::cout << v[i] << " ";
         }
+        std::cout << std::endl;
 
+        std::string decodedResult = tokenizer.decode(v);
+        std::cout << "DEBUG: " << decodedResult << std::endl;
+
+        std::replace(decodedResult.begin(), decodedResult.end(), '\x1F', ' ');
+        decodedResult.erase(std::remove(decodedResult.begin(), decodedResult.end(), '|'), decodedResult.end());
+
+        std::cout << "For User: " << decodedResult << std::endl;
         std::cout << std::endl;
     }
 }

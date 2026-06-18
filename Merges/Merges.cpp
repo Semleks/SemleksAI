@@ -7,6 +7,8 @@
 #include <vector>
 #include <cstdint>
 
+const char SpaceSymbol = '\x1F';
+
 struct WordState {
     std::vector<uint32_t> tokens;
     size_t count = 0;
@@ -27,7 +29,7 @@ void Merges::GetWords() {
 
     for (char &c : corpus) {
         if (c == ' ')
-            c = '_';
+            c = SpaceSymbol;
     }
 
     std::vector<std::string_view> words = LookForBoardersWords(corpus);
@@ -54,10 +56,11 @@ void Merges::GetWords() {
     std::ofstream merges_file("/home/semleks/CLionProjects/SemleksAI/Merges/merges.txt");
     std::ofstream vocab_file("/home/semleks/CLionProjects/SemleksAI/Merges/vocab.txt");
 
-    std::vector<std::string> vocab(256);
+    std::vector<std::string> vocab;
+    vocab.reserve(32000);
 
     for (int i = 0; i < 256; i++) {
-        vocab[i] = (char) i;
+        vocab.push_back(std::string(1, static_cast<unsigned char>(i)));
     }
 
     uint32_t next_token_id = 256;
@@ -118,7 +121,7 @@ void Merges::GetWords() {
             break;
     }
 
-    for (int i = 0; i < vocab.size(); i++) {
+    for (int i = 256; i < vocab.size(); i++) {
         vocab_file << i << " " << vocab[i] << "\n";
     }
 
@@ -131,17 +134,28 @@ std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corp
 
     std::vector<std::string_view> vector;
     for (size_t i = 0; i < corpus.length(); i++) {
-        if ((corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] == ';' || corpus[
-                 i] == '?' || corpus[i] == '!') && inWord) { // Hello,
+        if ((corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] == ';' || corpus[
+                 i] == '?' || corpus[i] == '!') && inWord) {
             // Слово окончилось.
 
-            std::string_view stringView(&corpus[start_index], i - start_index);
+            std::string_view stringView(&corpus[start_index], i - start_index + 1);
 
             vector.push_back(stringView);
             inWord = false;
         }
 
-        if (!inWord && !(corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
+        if (corpus[i] == SpaceSymbol) {
+            if (inWord) {
+                std::string_view stringView(&corpus[start_index], i - start_index);
+                vector.push_back(stringView);
+            }
+
+            start_index = i;
+            inWord = true;
+            continue;
+        }
+
+        if (!inWord && !(corpus[i] == SpaceSymbol || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
                          ';' || corpus[i] == '?' || corpus[i] == '!')) {
             inWord = true;
             start_index = i;

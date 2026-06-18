@@ -4,18 +4,43 @@
 #include <iostream>
 #include <ranges>
 
+const char SpaceSymbol = '\x1F';
+
+std::string Tokenizer::decode(std::vector<uint32_t> vec) {
+    // Пока-что строка: TOKEN|TOKEN|TOKEN|
+    std::string result = "";
+
+    for (int i = 0; i < vec.size(); i++) {
+        if (vec[i] < 256) {
+            result += (char) vec[i];
+            result += "|";
+        } else
+            result += id_to_token[vec[i]] + "|";
+    }
+
+    return result;
+}
+
 std::vector<uint32_t> Tokenizer::encode(std::string_view text) {
-    std::vector<std::string_view> words = LookForBoardersWords(text);
     std::vector<uint32_t> final_tokens;
 
-    for (std::string_view word : words) {
+    std::string modified_text(text);
+    for (char &c: modified_text) {
+        if (c == ' ') {
+            c = SpaceSymbol;
+        }
+    }
+
+    std::vector<std::string_view> words = LookForBoardersWords(modified_text);
+
+    for (std::string_view word: words) {
         if (word.empty()) {
             continue;
         }
 
         std::vector<uint32_t> current_tokens;
         current_tokens.reserve(word.size());
-        for (char c : word) {
+        for (char c: word) {
             current_tokens.push_back(static_cast<uint8_t>(c));
         }
 
@@ -55,7 +80,8 @@ std::vector<uint32_t> Tokenizer::encode(std::string_view text) {
             merged_tokens.reserve(current_tokens.size());
             size_t j = 0;
             while (j < current_tokens.size()) {
-                if (j + 1 < current_tokens.size() && current_tokens[j] == best_left && current_tokens[j + 1] == best_right) {
+                if (j + 1 < current_tokens.size() && current_tokens[j] == best_left && current_tokens[j + 1] ==
+                    best_right) {
                     merged_tokens.push_back(merged_id);
                     j += 2;
                 } else {
@@ -77,6 +103,11 @@ Tokenizer::Tokenizer() {
 
     if (file.is_open()) {
         std::string line;
+
+        for (int i = 0; i < 256; i++) {
+            id_to_token.push_back(std::to_string((char) i));
+            token_to_id[std::to_string(char(i))] = id_to_token.size() - 1;
+        }
 
         while (std::getline(file, line)) {
             auto words = line | std::views::split(' ') | std::views::drop(1);
@@ -114,20 +145,32 @@ std::vector<std::string_view> Tokenizer::LookForBoardersWords(std::string_view c
 
     std::vector<std::string_view> vector;
     for (size_t i = 0; i < corpus.length(); i++) {
-        if ((corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] == ';' || corpus[
+        if ((corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] == ';' || corpus[
                  i] == '?' || corpus[i] == '!') && inWord) {
             // Слово окончилось.
 
-            std::string_view stringView(&corpus[start_index], i - start_index);
+            std::string_view stringView(&corpus[start_index], i - start_index + 1);
+
             vector.push_back(stringView);
             inWord = false;
-                 }
+        }
 
-        if (!inWord && !(corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
+        if (corpus[i] == SpaceSymbol) {
+            if (inWord) {
+                std::string_view stringView(&corpus[start_index], i - start_index);
+                vector.push_back(stringView);
+            }
+
+            start_index = i;
+            inWord = true;
+            continue;
+        }
+
+        if (!inWord && !(corpus[i] == SpaceSymbol || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
                          ';' || corpus[i] == '?' || corpus[i] == '!')) {
             inWord = true;
             start_index = i;
-                         }
+        }
     }
 
     if (inWord) {

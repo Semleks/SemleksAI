@@ -16,6 +16,7 @@ private:
     std::vector<std::string_view> LookForBoardersWords(std::string_view corpus);
 public:
     std::vector<uint32_t> encode(std::string_view text);
+    std::string decode(std::vector<uint32_t> vec);
 
     Tokenizer();
     ~Tokenizer();
