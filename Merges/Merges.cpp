@@ -25,6 +25,11 @@ void Merges::GetWords() {
     file.read(&corpus[0], size);
     file.close();
 
+    for (char &c : corpus) {
+        if (c == ' ')
+            c = '_';
+    }
+
     std::vector<std::string_view> words = LookForBoardersWords(corpus);
 
     std::vector<WordState> active_words;
@@ -34,10 +39,10 @@ void Merges::GetWords() {
         word_counts[words[i]]++;
     }
 
-    for (auto word : word_counts) {
+    for (auto word: word_counts) {
         std::vector<uint32_t> tokens;
 
-        for (auto l : word.first) {
+        for (auto l: word.first) {
             tokens.push_back(l);
         }
 
@@ -52,13 +57,13 @@ void Merges::GetWords() {
     std::vector<std::string> vocab(256);
 
     for (int i = 0; i < 256; i++) {
-        vocab[i] = (char)i;
+        vocab[i] = (char) i;
     }
 
     uint32_t next_token_id = 256;
     while (next_token_id < 32000) {
         std::unordered_map<uint64_t, int> pair_counts;
-        for (auto word : active_words) {
+        for (auto word: active_words) {
             if (word.tokens.size() < 2)
                 continue;
 
@@ -71,7 +76,7 @@ void Merges::GetWords() {
         // Победители
         int max_count = 0;
         uint64_t best_pair_key = 0;
-        for (const auto& [key, count] : pair_counts) {
+        for (const auto &[key, count]: pair_counts) {
             if (count > max_count) {
                 max_count = count;
                 best_pair_key = key;
@@ -83,12 +88,14 @@ void Merges::GetWords() {
         uint32_t restored_right = best_pair_key & 0xFFFFFFFF;
 
         // Слияние и сохрание
-        for (auto& word : active_words) {
+        for (auto &word: active_words) {
             std::vector<uint32_t> new_tokens;
 
             int i = 0;
             while (i < word.tokens.size()) {
-                if (i + 1 < word.tokens.size() && word.tokens[i] == restored_left && word.tokens[i + 1] == restored_right) {
+                if (i + 1 < word.tokens.size() &&
+                    word.tokens[i] == restored_left &&
+                    word.tokens[i + 1] == restored_right) {
                     new_tokens.push_back(next_token_id);
                     i += 2;
                     continue;
@@ -125,10 +132,11 @@ std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corp
     std::vector<std::string_view> vector;
     for (size_t i = 0; i < corpus.length(); i++) {
         if ((corpus[i] == ' ' || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] == ';' || corpus[
-                 i] == '?' || corpus[i] == '!') && inWord) {
+                 i] == '?' || corpus[i] == '!') && inWord) { // Hello,
             // Слово окончилось.
 
             std::string_view stringView(&corpus[start_index], i - start_index);
+
             vector.push_back(stringView);
             inWord = false;
         }
