@@ -11,6 +11,13 @@ add_executable(SemleksAI
         include/semleks/Tokenizer.h
         Merges/Merges.cpp
         Merges/Merges.h
+        src/Matrix/Matrix.cpp
+        include/semleks/Matrix/Matrix.h
+        src/Embedding/Embedding.cpp
+        include/semleks/Embedding/Embedding.h
+        src/Math.cpp
+        include/semleks/Math.h
+        include/semleks/Common.h
 )
 
 target_include_directories(SemleksAI PRIVATE

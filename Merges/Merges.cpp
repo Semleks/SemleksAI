@@ -7,7 +7,7 @@
 #include <vector>
 #include <cstdint>
 
-const char SpaceSymbol = '\x1F';
+#include <semleks/Common.h>
 
 struct WordState {
     std::vector<uint32_t> tokens;
@@ -29,7 +29,7 @@ void Merges::GetWords() {
 
     for (char &c : corpus) {
         if (c == ' ')
-            c = SpaceSymbol;
+            c = Config::SpaceSymbol;
     }
 
     std::vector<std::string_view> words = LookForBoardersWords(corpus);
@@ -144,7 +144,7 @@ std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corp
             inWord = false;
         }
 
-        if (corpus[i] == SpaceSymbol) {
+        if (corpus[i] == Config::SpaceSymbol) {
             if (inWord) {
                 std::string_view stringView(&corpus[start_index], i - start_index);
                 vector.push_back(stringView);
@@ -155,7 +155,7 @@ std::vector<std::string_view> Merges::LookForBoardersWords(std::string_view corp
             continue;
         }
 
-        if (!inWord && !(corpus[i] == SpaceSymbol || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
+        if (!inWord && !(corpus[i] == Config::SpaceSymbol || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
                          ';' || corpus[i] == '?' || corpus[i] == '!')) {
             inWord = true;
             start_index = i;

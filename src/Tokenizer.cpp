@@ -4,7 +4,7 @@
 #include <iostream>
 #include <ranges>
 
-const char SpaceSymbol = '\x1F';
+#include <semleks/Common.h>
 
 std::string Tokenizer::decode(std::vector<uint32_t> vec) {
     // Пока-что строка: TOKEN|TOKEN|TOKEN|
@@ -27,7 +27,7 @@ std::vector<uint32_t> Tokenizer::encode(std::string_view text) {
     std::string modified_text(text);
     for (char &c: modified_text) {
         if (c == ' ') {
-            c = SpaceSymbol;
+            c = Config::SpaceSymbol;
         }
     }
 
@@ -155,7 +155,7 @@ std::vector<std::string_view> Tokenizer::LookForBoardersWords(std::string_view c
             inWord = false;
         }
 
-        if (corpus[i] == SpaceSymbol) {
+        if (corpus[i] == Config::SpaceSymbol) {
             if (inWord) {
                 std::string_view stringView(&corpus[start_index], i - start_index);
                 vector.push_back(stringView);
@@ -166,7 +166,7 @@ std::vector<std::string_view> Tokenizer::LookForBoardersWords(std::string_view c
             continue;
         }
 
-        if (!inWord && !(corpus[i] == SpaceSymbol || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
+        if (!inWord && !(corpus[i] == Config::SpaceSymbol || corpus[i] == ',' || corpus[i] == '.' || corpus[i] == ':' || corpus[i] ==
                          ';' || corpus[i] == '?' || corpus[i] == '!')) {
             inWord = true;
             start_index = i;
