@@ -20,3 +20,24 @@ Embedding::Embedding() {
         }
     }
 }
+
+Matrix Embedding::forward(std::vector<uint32_t> tokens) {
+    size_t seq_len = tokens.size();
+
+    Matrix outputMatrix(seq_len, hidden_dim);
+
+    for (size_t i = 0; i < seq_len; i++) {
+        int token_id = tokens[i];
+
+        if (token_id < 0 || token_id >= vocab_size) {
+            token_id = 1;
+        }
+
+        const float* src_ptr = weights.get_row_ptr(token_id);
+        float* dest_ptr = outputMatrix.get_row_ptr(i);
+
+        std::copy(src_ptr, src_ptr + hidden_dim, dest_ptr);
+    }
+
+    return outputMatrix;
+}

@@ -24,6 +24,14 @@ public:
 
     size_t get_rows() const { return rows; }
     size_t get_cols() const { return cols; }
+
+    float* get_row_ptr(size_t r) {
+        return &data[r * cols];
+    }
+
+    const float* get_row_ptr(size_t r) const {
+        return &data[r * cols];
+    }
 };
 
 

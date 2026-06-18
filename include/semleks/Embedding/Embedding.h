@@ -4,6 +4,7 @@
 
 #ifndef SEMLEKSAI_EMBEDDING_H
 #define SEMLEKSAI_EMBEDDING_H
+#include <cstdint>
 #include <vector>
 #include <semleks/Common.h>
 
@@ -16,7 +17,8 @@ public:
 
     Matrix weights{vocab_size, hidden_dim};
     Embedding();
-    Matrix forward(const std::vector<int>& tokens);
+
+    Matrix forward(std::vector<uint32_t> tokens);
 };
 
 
