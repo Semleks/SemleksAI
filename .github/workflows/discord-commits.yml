@@ -1,0 +1,28 @@
+name: Discord Push Notification
+
+on:
+  push:
+    branches:
+      - '*'
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Send custom message to Discord
+        uses: appleboy/discord-action@v1.2.0
+        with:
+          webhook_url: ${{ secrets.DISCORD_WEBHOOK }}
+          message: |
+            **Новый пуш в репозитории ${{ github.repository }}!**
+            **Ветка:** `${{ github.ref_name }}`
+            **Автор:** ${{ github.actor }}
+            **Ссылка на коммит:** ${{ github.event.head_commit.url }}
+            
+            **Полное сообщение коммита:**
+            ```
+            ${{ github.event.head_commit.message }}
+            ```
