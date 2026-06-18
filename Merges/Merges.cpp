@@ -121,8 +121,22 @@ void Merges::GetWords() {
             break;
     }
 
-    for (int i = 256; i < vocab.size(); i++) {
-        vocab_file << i << " " << vocab[i] << "\n";
+    for (int i = 256; i < (int)vocab.size(); i++) {
+        std::string escaped;
+        escaped.reserve(vocab[i].size());
+        for (unsigned char c : vocab[i]) {
+            if (c == '\n')
+                escaped += "\\n";
+            else if (c == '\r')
+                escaped += "\\r";
+            else if (c == '\t')
+                escaped += "\\t";
+            else if (c == '\\')
+                escaped += "\\\\";
+            else
+                escaped += c;
+        }
+        vocab_file << i << " " << escaped << "\n";
     }
 
     std::cout << "Обучние прошло. Готово!" << std::endl;

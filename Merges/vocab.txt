@@ -12,9 +12,7 @@
 267 ing
 268 on
 269 h
-270 
-
-
+270 \n\n
 271 nd
 272 b
 273 re
@@ -41,9 +39,7 @@
 294 th
 295 arry
 296 l
-297 
-
-"
+297 \n\n"
 298 ly
 299 g
 300 p
@@ -108,14 +104,11 @@
 359 that
 360 ay
 361 ent
-362 
-t
+362 \nt
 363 ook
 364 ur
 365 S
-366 "
-
-
+366 "\n\n
 367 ter
 368 ould
 369 P
@@ -141,16 +134,13 @@ t
 389 ore
 390 rou
 391 and
-392 "
-
-"
+392 "\n\n"
 393 n't
 394 Harry
 395 un
 396 pe
 397 G
-398 
-w
+398 \nw
 399 out
 400 up
 401 ind
@@ -180,8 +170,7 @@ w
 425 ak
 426 ell
 427 le
-428 
-s
+428 \ns
 429 F
 430 hed
 431 ome
@@ -214,8 +203,7 @@ s
 458 bb
 459 ly.
 460 from
-461 
-b
+461 \nb
 462 alf
 463 C
 464 ood
@@ -232,8 +220,7 @@ b
 475 who
 476 qu
 477 ess
-478 
-"
+478 \n"
 479 Hermione
 480 been
 481 have
@@ -246,8 +233,7 @@ b
 488 ting
 489 so
 490 no
-491 
-the
+491 \nthe
 492 we
 493 ide
 494 li
@@ -255,8 +241,7 @@ the
 496 hart
 497 whe
 498 ockhart
-499 the
-
+499 the\n
 500 ous
 501 see
 502 B
@@ -268,8 +253,7 @@ the
 508 ice
 509 au
 510 ac
-511 
-h
+511 \nh
 512 ang
 513 r
 514 sp
@@ -315,13 +299,10 @@ h
 554 ull
 555 their
 556 way
-557 
-
-"W
+557 \n\n"W
 558 cl
 559 thou
-560 
-f
+560 \nf
 561 ost
 562 fe
 563 got
@@ -335,8 +316,7 @@ f
 571 Weasley
 572 any
 573 on't
-574 
-c
+574 \nc
 575 bl
 576 'll
 577 there
@@ -350,8 +330,7 @@ c
 585 pped
 586 down
 587 like
-588 
-d
+588 \nd
 589 reat
 590 ie
 591 umbled
@@ -374,28 +353,21 @@ d
 608 too
 609 get
 610 e.
-611 
-
-*
-612 
-
-"I
+611 \n\n*
+612 \n\n"I
 613 ure
 614 just
 615 looked
 616 ch
 617 ark
-618 
-p
+618 \np
 619 de
 620 tle
 621 if
 622 iddle
 623 Pot
 624 ound
-625 
-
-Harry
+625 \n\nHarry
 626 through
 627 're
 628 og
@@ -417,9 +389,7 @@ Harry
 644 again
 645 hand
 646 em
-647 -"
-
-"
+647 -"\n\n"
 648 ber
 649 your
 650 pl
@@ -440,8 +410,7 @@ Harry
 665 obby
 666 er,
 667 un
-668 
-m
+668 \nm
 669 pt
 670 But
 671 Dumbledore
@@ -467,16 +436,11 @@ m
 691 still
 692 more
 693 Harry's
-694 
-Harry
+694 \nHarry
 695 long
 696 don't
-697 "
-
-Harry
-698 
-
-The
+697 "\n\nHarry
+698 \n\nThe
 699 ive
 700 tw
 701 chool
@@ -495,8 +459,7 @@ The
 714 com
 715 Mr.
 716 right
-717 
-and
+717 \nand
 718 omething
 719 here
 720 voice
@@ -510,9 +473,7 @@ and
 728 ally
 729 looking
 730 room
-731 *
-
-
+731 *\n\n
 732 Slytherin
 733 sm
 734 let
@@ -559,8 +520,7 @@ and
 775 Ginn
 776 spe
 777 O
-778 
-l
+778 \nl
 779 orge
 780 Gon
 781 agall
@@ -589,15 +549,12 @@ l
 804 where
 805 ec
 806 Ron.
-807 
-g
+807 \ng
 808 last
 809 pe
 810 amber
 811 aw
-812 -"
-
-
+812 -"\n\n
 813 large
 814 even
 815 fter
@@ -608,10 +565,8 @@ g
 820 something
 821 away
 822 hat's
-823 
-st
-824 
-he
+823 \nst
+824 \nhe
 825 saw
 826 you,
 827 ful
@@ -633,8 +588,7 @@ he
 843 fr
 844 say
 845 Ron
-846 
-M
+846 \nM
 847 thing
 848 ople
 849 ade
@@ -661,18 +615,15 @@ M
 870 nt
 871 ily
 872 other
-873 
-H
+873 \nH
 874 ath
-875 
-th
+875 \nth
 876 McGonagall
 877 loud
 878 wa
 879 fi
 880 arm
-881 
-o
+881 \no
 882 under
 883 him,
 884 irst
@@ -691,10 +642,8 @@ o
 897 ouse
 898 It
 899 must
-900 
-was
-901 
-e
+900 \nwas
+901 \ne
 902 unn
 903 came
 904 ew
@@ -729,9 +678,7 @@ e
 933 early
 934 llow
 935 ee
-936 
-
-"S
+936 \n\n"S
 937 rtle
 938 wall
 939 attack
@@ -750,8 +697,7 @@ e
 952 ra
 953 sec
 954 front
-955 
-in
+955 \nin
 956 read
 957 pull
 958 And
@@ -809,22 +755,16 @@ in
 1010 toward
 1011 felt
 1012 ilch
-1013 "
-
-The
+1013 "\n\nThe
 1014 day
 1015 need
-1016 
-
-"A
+1016 \n\n"A
 1017 che
 1018 two
 1019 unt
 1020 are
 1021 his
-1022 
-
-"You
+1022 \n\n"You
 1023 Ar
 1024 ever
 1025 ached
@@ -835,9 +775,7 @@ The
 1030 found
 1031 rew
 1032 aught
-1033 
-
-A
+1033 \n\nA
 1034 ent
 1035 Perc
 1036 rabb
@@ -861,25 +799,21 @@ A
 1054 here
 1055 left
 1056 own
-1057 
-P
+1057 \nP
 1058 app
 1059 per
 1060 talk
 1061 ip
-1062 
-to
+1062 \nto
 1063 ac
 1064 them.
 1065 anything
 1066 fam
 1067 iff
 1068 feet
-1069 
-a
+1069 \na
 1070 outh
-1071 
-n
+1071 \nn
 1072 couldn't
 1073 rowd
 1074 Fred
@@ -893,9 +827,7 @@ n
 1082 utter
 1083 ose
 1084 much
-1085 "
-
-He
+1085 "\n\nHe
 1086 moment
 1087 res
 1088 con
@@ -904,23 +836,18 @@ He
 1091 over
 1092 av
 1093 dro
-1094 
-
-*1
+1094 \n\n*1
 1095 nc
 1096 gi
 1097 them,
-1098 
-The
+1098 \nThe
 1099 head
 1100 me,
 1101 ste
 1102 --
 1103 find
 1104 set
-1105 
-
-"N
+1105 \n\n"N
 1106 new
 1107 U
 1108 el
@@ -932,12 +859,9 @@ The
 1114 Malfoy,
 1115 lat
 1116 hy
-1117 
-
-"T
+1117 \n\n"T
 1118 ise
-1119 
-of
+1119 \nof
 1120 wait
 1121 smi
 1122 ents
@@ -953,8 +877,7 @@ of
 1132 sure
 1133 cr
 1134 cour
-1135 
-S
+1135 \nS
 1136 inut
 1137 seen
 1138 hear
@@ -971,9 +894,7 @@ S
 1149 sna
 1150 side
 1151 urs
-1152 
-
-"D
+1152 \n\n"D
 1153 olin
 1154 another
 1155 why
@@ -982,13 +903,10 @@ S
 1158 orridor
 1159 show
 1160 opened
-1161 
-
-"What
+1161 \n\n"What
 1162 li
 1163 pass
-1164 
-D
+1164 \nD
 1165 Nick
 1166 class
 1167 adam
@@ -1006,9 +924,7 @@ D
 1179 gave
 1180 k.
 1181 minut
-1182 
-
-"H
+1182 \n\n"H
 1183 ways
 1184 Quidd
 1185 gre
@@ -1028,32 +944,27 @@ D
 1199 house
 1200 beg
 1201 am
-1202 
-se
+1202 \nse
 1203 sign
 1204 Lockhart
 1205 erv
 1206 call
 1207 kill
 1208 few
-1209 
-
-"It
+1209 \n\n"It
 1210 word
 1211 pell
 1212 Then
 1213 rac
 1214 ecret
-1215 
-be
+1215 \nbe
 1216 table
 1217 breat
 1218 sur
 1219 jo
 1220 along
 1221 stair
-1222 
-W
+1222 \nW
 1223 sile
 1224 ember
 1225 reached
@@ -1068,9 +979,7 @@ W
 1234 sound
 1235 hadn't
 1236 corridor
-1237 
-
-M
+1237 \n\nM
 1238 ert
 1239 castle
 1240 spid
@@ -1089,9 +998,7 @@ M
 1253 "S
 1254 take
 1255 Pet
-1256 
-
-"The
+1256 \n\n"The
 1257 Ron's
 1258 ever,
 1259 stand
@@ -1114,22 +1021,16 @@ M
 1276 ower
 1277 ix
 1278 sel
-1279 
-
-"M
+1279 \n\n"M
 1280 glass
 1281 atching
 1282 ither
 1283 ib
-1284 
-
-He
+1284 \n\nHe
 1285 ized
 1286 home
-1287 
-k
-1288 
-with
+1287 \nk
+1288 \nwith
 1289 anc
 1290 mutter
 1291 straight
@@ -1145,17 +1046,14 @@ with
 1301 list
 1302 clear
 1303 Bl
-1304 
-you
+1304 \nyou
 1305 ird
 1306 he's
 1307 ia
 1308 pect
 1309 teacher
-1310 
-him
-1311 
-G
+1310 \nhim
+1311 \nG
 1312 fell
 1313 "T
 1314 amp
@@ -1167,8 +1065,7 @@ G
 1320 stood
 1321 Secret
 1322 magic
-1323 
-his
+1323 \nhis
 1324 udley
 1325 sir,
 1326 kes
@@ -1189,8 +1086,7 @@ his
 1341 supp
 1342 ions
 1343 team
-1344 
-had
+1344 \nhad
 1345 Ne
 1346 ching
 1347 pleas
@@ -1199,21 +1095,14 @@ had
 1350 fect
 1351 Quidditch
 1352 aning
-1353 "
-
-"W
-1354 
-
-"P
-1355 
-re
+1353 "\n\n"W
+1354 \n\n"P
+1355 \nre
 1356 omf
 1357 whis
 1358 oyle
 1359 ground
-1360 
-
-S
+1360 \n\nS
 1361 fire
 1362 most
 1363 there,
@@ -1227,9 +1116,7 @@ S
 1371 et.
 1372 ang
 1373 His
-1374 
-
-"We
+1374 \n\n"We
 1375 diary
 1376 Madam
 1377 hit
@@ -1237,24 +1124,18 @@ S
 1379 four
 1380 s'
 1381 stop
-1382 
-an
+1382 \nan
 1383 Vernon
-1384 "
-
-"I
+1384 "\n\n"I
 1385 real
 1386 atched
 1387 In
 1388 pre
 1389 Wood
 1390 Justin
-1391 
-
-"Well,
+1391 \n\n"Well,
 1392 air
-1393 
-Hermione
+1393 \nHermione
 1394 many
 1395 walked
 1396 Weasley,
@@ -1275,9 +1156,7 @@ Hermione
 1411 ale
 1412 tre
 1413 icul
-1414 
-
-"G
+1414 \n\n"G
 1415 sk
 1416 os
 1417 enough
@@ -1305,48 +1184,38 @@ Hermione
 1439 common
 1440 on.
 1441 ense
-1442 
-F
+1442 \nF
 1443 icked
 1444 Dark
 1445 in'
 1446 wond
-1447 
-
-*2
+1447 \n\n*2
 1448 both
 1449 broom
 1450 usu
 1451 unk
 1452 Bludg
-1453 
-sh
+1453 \nsh
 1454 on,
 1455 office
 1456 each
 1457 cas
 1458 anging
-1459 
-said
+1459 \nsaid
 1460 being
 1461 seat
 1462 anyone
 1463 fing
 1464 outside
-1465 
-
-"Oh,
+1465 \n\n"Oh,
 1466 cont
 1467 diff
 1468 ening
 1469 always
 1470 uri
-1471 
-
-H
+1471 \n\nH
 1472 making
-1473 
-ex
+1473 \nex
 1474 aken
 1475 rabbe
 1476 ied
@@ -1357,8 +1226,7 @@ ex
 1481 deep
 1482 past
 1483 king
-1484 
-them
+1484 \nthem
 1485 monst
 1486 hurried
 1487 thick
@@ -1367,9 +1235,7 @@ them
 1490 doing
 1491 ven't
 1492 "A
-1493 
-
-It
+1493 \n\nIt
 1494 those
 1495 ined
 1496 cold
@@ -1393,12 +1259,10 @@ It
 1514 ashed
 1515 forward
 1516 ret
-1517 
-they
+1517 \nthey
 1518 someone
 1519 earing
-1520 
-out
+1520 \nout
 1521 "And
 1522 girl
 1523 dr
@@ -1424,8 +1288,7 @@ out
 1543 nose
 1544 staring
 1545 wouldn't
-1546 
-on
+1546 \non
 1547 -f
 1548 does
 1549 rn
@@ -1436,9 +1299,7 @@ on
 1554 et,
 1555 laugh
 1556 Riddle
-1557 
-
-"O
+1557 \n\n"O
 1558 ict
 1559 "H
 1560 bo
@@ -1450,8 +1311,7 @@ on
 1566 ene
 1567 best
 1568 kept
-1569 
-at
+1569 \nat
 1570 Neville
 1571 OU
 1572 voice.
@@ -1473,22 +1333,18 @@ at
 1588 under
 1589 use
 1590 sne
-1591 
-were
+1591 \nwere
 1592 eared
 1593 As
-1594 the
-s
+1594 the\ns
 1595 urious
 1596 ek
 1597 Gilderoy
 1598 imp
 1599 caught
 1600 bad
-1601 
-as
-1602 
-I
+1601 \nas
+1602 \nI
 1603 What
 1604 ince
 1605 bright
@@ -1503,9 +1359,7 @@ I
 1614 lea
 1615 room.
 1616 imb
-1617 
-
-They
+1617 \n\nThey
 1618 train
 1619 hands
 1620 Lockhart's
@@ -1516,19 +1370,15 @@ They
 1625 won't
 1626 Pomfre
 1627 everyone
-1628 
-
-"C
+1628 \n\n"C
 1629 HE
 1630 clos
 1631 low
 1632 eye
-1633 
-for
+1633 \nfor
 1634 rnie
 1635 years
-1636 
-"I
+1636 \n"I
 1637 aring
 1638 gg
 1639 ru
@@ -1537,8 +1387,7 @@ for
 1642 top
 1643 ecause
 1644 dist
-1645 
-al
+1645 \nal
 1646 ened
 1647 ion,
 1648 rill
@@ -1551,9 +1400,7 @@ al
 1655 ought
 1656 now
 1657 heart
-1658 
-
-"L
+1658 \n\n"L
 1659 Crabbe
 1660 these
 1661 fully
@@ -1572,8 +1419,7 @@ al
 1674 stay
 1675 gh
 1676 George,
-1677 
-that
+1677 \nthat
 1678 ceil
 1679 Dudley
 1680 later,
@@ -1597,8 +1443,7 @@ that
 1698 coming
 1699 Riddle's
 1700 awkes
-1701 
-v
+1701 \nv
 1702 sever
 1703 inking
 1704 wide
@@ -1611,9 +1456,7 @@ v
 1711 orting
 1712 cat
 1713 everything
-1714 
-
-W
+1714 \n\nW
 1715 heav
 1716 alone
 1717 break
@@ -1629,16 +1472,11 @@ W
 1727 Norris
 1728 Dumbledore,
 1729 nearly
-1730 
-"W
+1730 \n"W
 1731 ooking
-1732 
-
-"What's
+1732 \n\n"What's
 1733 emort
-1734 
-
-Ron
+1734 \n\nRon
 1735 ize
 1736 fle
 1737 cou
@@ -1649,30 +1487,25 @@ Ron
 1742 rance
 1743 may
 1744 tri
-1745 
-T
+1745 \nT
 1746 lo
 1747 matter
 1748 Al
 1749 dec
 1750 par
 1751 quiet
-1752 
-
-"E
+1752 \n\n"E
 1753 Professor
 1754 rowing
 1755 dear
 1756 urst
-1757 the
-w
+1757 the\nw
 1758 2
 1759 idea
 1760 vis
 1761 explain
 1762 surpr
-1763 
-He
+1763 \nHe
 1764 standing
 1765 ean
 1766 Hall
@@ -1704,17 +1537,14 @@ He
 1792 sil
 1793 right,
 1794 leg
-1795 the
-c
+1795 the\nc
 1796 ject
 1797 aming
 1798 nerv
 1799 be
 1800 icking
 1801 exp
-1802 
-
-D
+1802 \n\nD
 1803 writ
 1804 sle
 1805 tear
@@ -1733,12 +1563,9 @@ D
 1818 move
 1819 jump
 1820 try
-1821 
-
-"It's
+1821 \n\n"It's
 1822 Id
-1823 of
-the
+1823 of\nthe
 1824 haven't
 1825 sor
 1826 eps
@@ -1751,18 +1578,14 @@ the
 1833 ided
 1834 watching
 1835 ed
-1836 
-it
+1836 \nit
 1837 so
-1838 
-
-"Harry
+1838 \n\n"Harry
 1839 igg
 1840 ertain
 1841 ity
 1842 ater
-1843 
-ne
+1843 \nne
 1844 aced
 1845 idden
 1846 arely
@@ -1778,10 +1601,8 @@ ne
 1856 excit
 1857 hope
 1858 head.
-1859 
-back
-1860 
-been
+1859 \nback
+1860 \nbeen
 1861 basilisk
 1862 "He
 1863 happened
@@ -1808,8 +1629,7 @@ been
 1884 walk
 1885 grabb
 1886 family
-1887 
-could
+1887 \ncould
 1888 How
 1889 St
 1890 bably
@@ -1861,29 +1681,21 @@ could
 1936 roar
 1937 telling
 1938 Tom
-1939 "
-"
+1939 "\n"
 1940 covered
 1941 im
 1942 silver
-1943 
-bl
+1943 \nbl
 1944 rans
 1945 shot
 1946 ers,
-1947 
-from
-1948 
-Lockhart
-1949 
-y
+1947 \nfrom
+1948 \nLockhart
+1949 \ny
 1950 entrance
 1951 exam
-1952 "
-
-A
-1953 
-Professor
+1952 "\n\nA
+1953 \nProfessor
 1954 sharp
 1955 ness
 1956 ork
@@ -1894,9 +1706,7 @@ Professor
 1961 -s
 1962 ob
 1963 red
-1964 
-
-T
+1964 \n\nT
 1965 lope
 1966 rive
 1967 Myrtle's
@@ -1924,9 +1734,7 @@ T
 1989 go,
 1990 lete
 1991 fact
-1992 "
-
-Ron
+1992 "\n\nRon
 1993 prefect
 1994 an.
 1995 icture
@@ -1950,15 +1758,10 @@ Ron
 2013 finished
 2014 bag
 2015 ub
-2016 
-C
+2016 \nC
 2017 hanging
-2018 
-
-"Y
-2019 "
-
-*
+2018 \n\n"Y
+2019 "\n\n*
 2020 ast,
 2021 breath
 2022 aged
@@ -1972,8 +1775,7 @@ C
 2030 spl
 2031 itc
 2032 huge
-2033 
-wh
+2033 \nwh
 2034 in.
 2035 saying
 2036 Hat
@@ -2005,15 +1807,12 @@ wh
 2062 down,
 2063 -born
 2064 rist
-2065 
-
-But
+2065 \n\nBut
 2066 rode
 2067 veryone
 2068 ily,
 2069 1
-2070 
-Malfoy
+2070 \nMalfoy
 2071 cept
 2072 quest
 2073 No
@@ -2026,39 +1825,30 @@ Malfoy
 2080 det
 2081 "G
 2082 aus
-2083 
-
-"But
+2083 \n\n"But
 2084 silent
-2085 
-look
+2085 \nlook
 2086 ash
 2087 Ernie
 2088 eren't
 2089 roll
 2090 kay
-2091 
-Ron
+2091 \nRon
 2092 thur
 2093 sub
 2094 ason
 2095 shaking
 2096 This
-2097 
-
-"And
+2097 \n\n"And
 2098 range
 2099 no
-2100 
-A
+2100 \nA
 2101 hospital
 2102 sho
 2103 fear
 2104 the
 2105 It's
-2106 
-
-"F
+2106 \n\n"F
 2107 fall
 2108 Moaning
 2109 eyes.
@@ -2087,21 +1877,16 @@ A
 2132 here.
 2133 between
 2134 osed
-2135 "
-said
+2135 "\nsaid
 2136 morn
 2137 met
 2138 dou
 2139 hundred
 2140 poss
 2141 having
-2142 "
-
-"T
+2142 "\n\n"T
 2143 unge
-2144 "
-
-M
+2144 "\n\nM
 2145 followed
 2146 noise
 2147 moment,
@@ -2116,27 +1901,22 @@ M
 2156 ogra
 2157 reature
 2158 Par
-2159 the
-d
+2159 the\nd
 2160 itchen
 2161 given
 2162 -bl
 2163 expell
 2164 unnel
 2165 same
-2166 
-Weasley
+2166 \nWeasley
 2167 check
 2168 ow.
 2169 Hedwig
-2170 
-sc
+2170 \nsc
 2171 loudly
 2172 of
-2173 
-.
-2174 the
-b
+2173 \n.
+2174 the\nb
 2175 ran
 2176 underst
 2177 monster
@@ -2148,8 +1928,7 @@ b
 2183 ext
 2184 tin
 2185 Dad
-2186 
-would
+2186 \nwould
 2187 aster
 2188 runn
 2189 age,
@@ -2168,8 +1947,7 @@ would
 2202 ottom
 2203 flying
 2204 picture
-2205 
-we
+2205 \nwe
 2206 hardly
 2207 Heir
 2208 echo
@@ -2191,10 +1969,8 @@ we
 2224 ued
 2225 gn
 2226 father
-2227 
-They
-2228 
-ar
+2227 \nThey
+2228 \nar
 2229 inning
 2230 soft
 2231 ike
@@ -2223,25 +1999,18 @@ ar
 2254 House
 2255 acc
 2256 azing
-2257 
-any
+2257 \nany
 2258 like
 2259 ann
-2260 
-ag
+2260 \nag
 2261 -p
 2262 itself
-2263 
-
-*3
+2263 \n\n*3
 2264 apped
 2265 chance
-2266 
-
-F
+2266 \n\nF
 2267 giving
-2268 
-up
+2268 \nup
 2269 kitchen
 2270 Who
 2271 ent.
@@ -2253,25 +2022,21 @@ up
 2277 knock
 2278 emer
 2279 arrow
-2280 
-do
+2280 \ndo
 2281 pi
 2282 shad
 2283 stret
 2284 gle
 2285 akes
 2286 heavy
-2287 -"
-
-"I
+2287 -"\n\n"I
 2288 "Harry
 2289 For
 2290 view
 2291 ufflepuff
 2292 van
 2293 otten
-2294 
-Dumbledore
+2294 \nDumbledore
 2295 eager
 2296 upid
 2297 toile
@@ -2287,22 +2052,16 @@ Dumbledore
 2307 fully.
 2308 such
 2309 or.
-2310 
-
-"B
+2310 \n\n"B
 2311 staircas
 2312 "C
 2313 back.
 2314 Snape,
-2315 "
-
-And
+2315 "\n\nAnd
 2316 head,
 2317 no,
 2318 supposed
-2319 
-
-"All
+2319 \n\n"All
 2320 window.
 2321 deal
 2322 wizards
@@ -2315,20 +2074,16 @@ And
 2329 Binn
 2330 seized
 2331 course
-2332 
-have
+2332 \nhave
 2333 secret
-2334 
-fl
+2334 \nfl
 2335 ingly
 2336 ristmas
-2337 
-her
+2337 \nher
 2338 yet
 2339 "F
 2340 Dean
-2341 
-un
+2341 \nun
 2342 round
 2343 life
 2344 trouble
@@ -2339,47 +2094,36 @@ un
 2349 cloak
 2350 Parsel
 2351 Mandra
-2352 
-something
+2352 \nsomething
 2353 knows
 2354 fain
 2355 stre
 2356 elp
 2357 tunnel
 2358 "B
-2359 
-
-G
+2359 \n\nG
 2360 swept
-2361 
-through
+2361 \nthrough
 2362 ment,
 2363 neck
 2364 empty
 2365 ercy
 2366 shook
-2367 
-there
-2368 *
-
-
+2367 \nthere
+2368 *\n\n
 2369 reeve
 2370 eas
 2371 alive
 2372 udbl
 2373 udblood
-2374 "
-
-S
+2374 "\n\nS
 2375 gain
 2376 teet
 2377 whisper
 2378 AR
-2379 
-all
+2379 \nall
 2380 Aragog
-2381 
-down
+2381 \ndown
 2382 J
 2383 rep
 2384 "O
@@ -2388,13 +2132,10 @@ down
 2387 ef
 2388 signed
 2389 short
-2390 -"
-
-Harry
+2390 -"\n\nHarry
 2391 irc
 2392 managed
-2393 a
-
+2393 a\n
 2394 ory,
 2395 ousand
 2396 climb
@@ -2424,9 +2165,7 @@ Harry
 2420 breakfast
 2421 here?
 2422 Lucius
-2423 "
-
-But
+2423 "\n\nBut
 2424 walls
 2425 broomstick
 2426 George.
@@ -2443,14 +2182,12 @@ But
 2437 catch
 2438 rop
 2439 Peeves
-2440 
-gl
+2440 \ngl
 2441 Ch
 2442 Muggle-born
 2443 -g
 2444 legs
-2445 
-one
+2445 \none
 2446 Hogwarts,
 2447 Minist
 2448 free
@@ -2460,9 +2197,7 @@ one
 2452 on.
 2453 difficul
 2454 rat
-2455 -"
-
-The
+2455 -"\n\nThe
 2456 ous.
 2457 running
 2458 lect
@@ -2482,25 +2217,15 @@ The
 2472 On
 2473 All
 2474 ink
-2475 
-
-"So
-2476 "
-
-"H
+2475 \n\n"So
+2476 "\n\n"H
 2477 closed
-2478 
-but
-2479 
-
-There
+2478 \nbut
+2479 \n\nThere
 2480 an,
-2481 Professor
-M
+2481 Professor\nM
 2482 -Who
-2483 
-
-	
+2483 \n\n\t
 2484 disg
 2485 shall
 2486 rifi
@@ -2515,8 +2240,7 @@ M
 2495 grabbed
 2496 anx
 2497 me?
-2498 
-into
+2498 \ninto
 2499 otter
 2500 Seam
 2501 ately
@@ -2524,8 +2248,7 @@ into
 2503 knocked
 2504 circ
 2505 rock
-2506 
-Harry's
+2506 \nHarry's
 2507 forehead
 2508 Potter?
 2509 Slytherin's
@@ -2534,8 +2257,7 @@ Harry's
 2512 fat
 2513 olid
 2514 Creeve
-2515 
-so
+2515 \nso
 2516 shouted
 2517 weak
 2518 remain
@@ -2562,15 +2284,11 @@ so
 2539 in.
 2540 diary,
 2541 face,
-2542 Professor
-McGonagall
+2542 Professor\nMcGonagall
 2543 power
 2544 this,
-2545 
-
-"He
-2546 
-fe
+2545 \n\n"He
+2546 \nfe
 2547 pap
 2548 ceiling.
 2549 year,
@@ -2590,9 +2308,7 @@ fe
 2563 other.
 2564 angri
 2565 garden
-2566 "
-
-"S
+2566 "\n\n"S
 2567 turning
 2568 Mum
 2569 bent
@@ -2601,23 +2317,18 @@ fe
 2572 Potions
 2573 funny
 2574 tail
-2575 
-sm
+2575 \nsm
 2576 en,
-2577 -"
-
-"W
+2577 -"\n\n"W
 2578 rait
-2579 
-how
+2579 \nhow
 2580 iece
 2581 clut
 2582 dungeon
 2583 hidden
 2584 arned
 2585 mess
-2586 "
-
+2586 "\n
 2587 tiny
 2588 amer
 2589 OR
@@ -2629,17 +2340,12 @@ how
 2595 her,
 2596 Gr
 2597 ves.
-2598 "
-
-"What
+2598 "\n\n"What
 2599 parch
-2600 
-
-"Not
+2600 \n\n"Not
 2601 ER
 2602 Chamber
-2603 
-ab
+2603 \nab
 2604 ug
 2605 No
 2606 le,
@@ -2650,23 +2356,19 @@ ab
 2611 zing
 2612 er
 2613 pink
-2614 
-
-And
+2614 \n\nAnd
 2615 der
 2616 door,
 2617 Fudge
 2618 said
 2619 fixed
 2620 creature
-2621 and
-
+2621 and\n
 2622 potion
 2623 smile.
 2624 stupid
 2625 fur
-2626 
-what
+2626 \nwhat
 2627 ransf
 2628 ount
 2629 iks
@@ -2675,10 +2377,8 @@ what
 2632 arl
 2633 owl
 2634 world
-2635 
-en
-2636 
-when
+2635 \nen
+2636 \nwhen
 2637 inch
 2638 plat
 2639 Slytherin,
@@ -2687,9 +2387,7 @@ when
 2642 sink
 2643 shop
 2644 eneath
-2645 
-
-"R
+2645 \n\n"R
 2646 coun
 2647 whose
 2648 fit
@@ -2698,8 +2396,7 @@ when
 2651 lip
 2652 month
 2653 oming
-2654 the
-Chamber
+2654 the\nChamber
 2655 -d
 2656 oward
 2657 voice,
@@ -2720,8 +2417,7 @@ Chamber
 2672 ise,
 2673 ait
 2674 icular
-2675 
-go
+2675 \ngo
 2676 middle
 2677 grow
 2678 Hufflepuff
@@ -2731,36 +2427,28 @@ go
 2682 well,
 2683 fac
 2684 Hermione
-2685 
-head
-2686 in
-the
+2685 \nhead
+2686 in\nthe
 2687 place.
 2688 wiks
 2689 expect
 2690 tong
 2691 fro
 2692 okay
-2693 "
-
-"The
+2693 "\n\n"The
 2694 Weasleys
 2695 witch
 2696 wikspell
-2697 
-
-As
+2697 \n\nAs
 2698 librar
-2699 
-him.
+2699 \nhim.
 2700 quill
 2701 Ministry
 2702 added
 2703 rang
 2704 understand
 2705 Snitch
-2706 -
-
+2706 -\n
 2707 oken
 2708 clearly
 2709 kin
@@ -2772,79 +2460,57 @@ him.
 2715 gri
 2716 wit
 2717 inted
-2718 the
-t
+2718 the\nt
 2719 used
 2720 cup
-2721 it
-was
+2721 it\nwas
 2722 furious
 2723 climbed
-2724 "
-
-"A
+2724 "\n\n"A
 2725 odd
 2726 erm
-2727 
-know
-2728 
-
-"I'm
+2727 \nknow
+2728 \n\n"I'm
 2729 shadow
-2730 
-around
+2730 \naround
 2731 doors
 2732 portrait
-2733 "
-
-There
+2733 "\n\nThere
 2734 cro
 2735 mur
 2736 faint
 2737 elie
 2738 les.
-2739 
-not
+2739 \nnot
 2740 pres
 2741 alle
 2742 stiff
 2743 `
-2744 
-
-Lockhart
-2745 into
-the
+2744 \n\nLockhart
+2745 into\nthe
 2746 ident
 2747 we're
 2748 thin
-2749 the
-f
+2749 the\nf
 2750 smiling
 2751 ucked
 2752 egg
 2753 famous
 2754 ortant
-2755 
-cl
+2755 \ncl
 2756 ured
 2757 except
 2758 iling
 2759 pulling
-2760 
-le
+2760 \nle
 2761 anted
 2762 broken
-2763 was
-s
+2763 was\ns
 2764 ghed
 2765 orrow
 2766 dread
-2767 
-
-"This
-2768 
-
-P
+2767 \n\n"This
+2768 \n\nP
 2769 pu
 2770 appro
 2771 roat
@@ -2865,14 +2531,11 @@ P
 2786 amm
 2787 forgotten
 2788 rel
-2789 "
-
-"But
+2789 "\n\n"But
 2790 amera
 2791 conf
 2792 ongb
-2793 
-"T
+2793 \n"T
 2794 led,
 2795 lead
 2796 vering
@@ -2881,21 +2544,16 @@ P
 2799 eah,
 2800 seven
 2801 cut
-2802 
-
-"My
+2802 \n\n"My
 2803 ouch
 2804 bell
 2805 jumped
 2806 around.
-2807 
-"S
+2807 \n"S
 2808 bang
 2809 least
 2810 away.
-2811 
-
-"That
+2811 \n\n"That
 2812 headmaster
 2813 numb
 2814 buy
@@ -2934,8 +2592,7 @@ P
 2847 usu
 2848 practice
 2849 fast
-2850 
-under
+2850 \nunder
 2851 Snape's
 2852 ING
 2853 step
@@ -2950,26 +2607,20 @@ under
 2862 young
 2863 mirr
 2864 bon
-2865 
-
-"There
+2865 \n\n"There
 2866 ilt
 2867 ister
 2868 spot
 2869 inc
 2870 ca
-2871 0*
-
-
+2871 0*\n\n
 2872 pale
 2873 icularly
 2874 ressing
 2875 ested
 2876 Hogwarts.
 2877 ately,
-2878 "
-
-"You
+2878 "\n\n"You
 2879 o'
 2880 est,
 2881 pipe
@@ -2985,21 +2636,16 @@ under
 2891 me!
 2892 ange
 2893 aped
-2894 
-ch
-2895 
-their
+2894 \nch
+2895 \ntheir
 2896 icent
 2897 bow
-2898 
-this
+2898 \nthis
 2899 int
 2900 ium
 2901 avo
 2902 oring
-2903 
-
-"No,
+2903 \n\n"No,
 2904 that
 2905 certain
 2906 attacks
@@ -3022,15 +2668,11 @@ this
 2923 ass,
 2924 sing
 2925 worst
-2926 
-
-"Good
+2926 \n\n"Good
 2927 ottle
 2928 retend
 2929 n'
-2930 
-
-Hermione
+2930 \n\nHermione
 2931 lyjuice
 2932 not
 2933 13
@@ -3040,27 +2682,20 @@ Hermione
 2937 arf
 2938 whether
 2939 rubb
-2940 *
-
-Harry
-2941 "
-
-"No,
+2940 *\n\nHarry
+2941 "\n\n"No,
 2942 passed
 2943 cellent
 2944 olyjuice
 2945 irth
 2946 Potter.
-2947 
-off
+2947 \noff
 2948 camera
 2949 ).
 2950 squeal
 2951 stat
 2952 hurt
-2953 6*
-
-
+2953 6*\n\n
 2954 ong,
 2955 please
 2956 dull
@@ -3068,8 +2703,7 @@ off
 2958 ongbottom
 2959 aven
 2960 decided
-2961 
-"H
+2961 \n"H
 2962 feast
 2963 small,
 2964 edge
@@ -3098,16 +2732,12 @@ off
 2987 moved
 2988 whispered
 2989 "This
-2990 
-toward
+2990 \ntoward
 2991 do.
 2992 luck
-2993 
-
-Mr.
+2993 \n\nMr.
 2994 one,
-2995 
-j
+2995 \nj
 2996 pix
 2997 once,
 2998 used
@@ -3116,8 +2746,7 @@ j
 3001 pleas
 3002 later
 3003 Gryffindor,
-3004 
-more
+3004 \nmore
 3005 aren't
 3006 ograph
 3007 -?
@@ -3126,8 +2755,7 @@ more
 3010 fingers
 3011 Slytherins
 3012 anything,
-3013 the
-p
+3013 the\np
 3014 tight
 3015 cu
 3016 patch
@@ -3137,8 +2765,7 @@ p
 3020 McGonagall,
 3021 forward,
 3022 enty
-3023 the
-st
+3023 the\nst
 3024 note
 3025 usually
 3026 frown
@@ -3157,8 +2784,7 @@ st
 3039 ories
 3040 otted
 3041 first.
-3042 
-"You
+3042 \n"You
 3043 Crabbe's
 3044 Sir
 3045 pillow
@@ -3168,49 +2794,38 @@ st
 3049 growing
 3050 aned
 3051 gul
-3052 
-sec
+3052 \nsec
 3053 rust
 3054 mother
-3055 
-like
+3055 \nlike
 3056 visibil
 3057 letchley
 3058 inch-
 3059 ressed
 3060 snow
 3061 difficult
-3062 
-
-"If
+3062 \n\n"If
 3063 izz
-3064 
-hand
+3064 \nhand
 3065 scene
 3066 feather
 3067 bran
 3068 sick
 3069 =
 3070 avencl
-3071 
-thought
+3071 \nthought
 3072 ello,
 3073 killed
 3074 oot
 3075 roared
 3076 desert
 3077 robes,
-3078 
-Harry.
-3079 "
-
-"Oh,
-3080 
-op
+3078 \nHarry.
+3079 "\n\n"Oh,
+3080 \nop
 3081 Filch,
 3082 "We'll
-3083 
-where
+3083 \nwhere
 3084 pid
 3085 ment.
 3086 holiday
@@ -3220,8 +2835,7 @@ where
 3090 eight
 3091 avenclaw
 3092 led.
-3093 
-Harry,
+3093 \nHarry,
 3094 oween
 3095 agon
 3096 off,
@@ -3232,22 +2846,17 @@ Harry,
 3101 castle,
 3102 inch
 3103 you!
-3104 
-dis
+3104 \ndis
 3105 hoen
 3106 hoenix
-3107 
-Muggle
+3107 \nMuggle
 3108 Pat
 3109 purp
 3110 prom
 3111 hast
 3112 lop
-3113 "
-
-They
-3114 
-O
+3113 "\n\nThey
+3114 \nO
 3115 eled
 3116 shri
 3117 Granger
@@ -3264,16 +2873,12 @@ O
 3128 repe
 3129 fist
 3130 listening
-3131 
-seem
-3132 1*
-
-
+3131 \nseem
+3132 1*\n\n
 3133 sank
 3134 brain
 3135 That's
-3136 
-never
+3136 \nnever
 3137 we'd
 3138 footst
 3139 ollow
@@ -3283,39 +2888,29 @@ never
 3143 lod
 3144 spread
 3145 echoing
-3146 
-didn't
+3146 \ndidn't
 3147 not,
-3148 
-over
+3148 \nover
 3149 hours
-3150 
-because
-3151 
-small
+3150 \nbecause
+3151 \nsmall
 3152 "N
 3153 ixt
 3154 atur
 3155 inary
 3156 below
 3157 ood,
-3158 his
-w
-3159 
-who
+3158 his\nw
+3159 \nwho
 3160 mit
 3161 alent
-3162 "
-
-"Y
-3163 a
-b
+3162 "\n\n"Y
+3163 a\nb
 3164 sing
 3165 Flit
 3166 Flitw
 3167 Flitwick
-3168 
-another
+3168 \nanother
 3169 favor
 3170 page
 3171 by
@@ -3329,8 +2924,7 @@ another
 3179 anyway
 3180 gulp
 3181 After
-3182 
-is
+3182 \nis
 3183 slipped
 3184 gainst
 3185 ugly
@@ -3352,8 +2946,7 @@ is
 3201 greatest
 3202 air.
 3203 let's
-3204 
-again
+3204 \nagain
 3205 visibility
 3206 aybe
 3207 resh
@@ -3367,9 +2960,7 @@ again
 3215 blue
 3216 LD
 3217 gent
-3218 "
-
-It
+3218 "\n\nIt
 3219 bathroom.
 3220 curious
 3221 ets
@@ -3395,9 +2986,7 @@ It
 3241 mely
 3242 remely
 3243 bars
-3244 
-
-I
+3244 \n\nI
 3245 "I'll
 3246 vel
 3247 ature
@@ -3420,16 +3009,13 @@ I
 3264 opy
 3265 joined
 3266 Herbo
-3267 
-which
+3267 \nwhich
 3268 azed
-3269 of
-S
+3269 of\nS
 3270 ent,
 3271 irty
 3272 save
-3273 and
-s
+3273 and\ns
 3274 "Who
 3275 thunder
 3276 mouth.
@@ -3448,17 +3034,12 @@ s
 3289 broke
 3290 Uncle
 3291 curt
-3292 
-
-C
+3292 \n\nC
 3293 uffs
 3294 entered
 3295 thud
-3296 "
-
-"C
-3297 
-"What
+3296 "\n\n"C
+3297 \n"What
 3298 ibly
 3299 atic
 3300 loudly.
@@ -3466,9 +3047,7 @@ C
 3302 stairs,
 3303 Seek
 3304 wildly
-3305 
-
-"No
+3305 \n\n"No
 3306 ckon
 3307 speed
 3308 una
@@ -3477,37 +3056,26 @@ C
 3311 halfway
 3312 pillar
 3313 Transfig
-3314 4*
-
-
+3314 4*\n\n
 3315 falling
 3316 medi
 3317 finger
-3318 
-
-Professor
+3318 \n\nProfessor
 3319 add
-3320 7*
-
-
+3320 7*\n\n
 3321 raft
 3322 reading
 3323 pleasant
 3324 ents.
-3325 "
-
-"And
+3325 "\n\n"And
 3326 he's
 3327 new
-3328 
-
-"That's
+3328 \n\n"That's
 3329 Colin,
 3330 erce
 3331 fierce
 3332 laughed
-3333 
-get
+3333 \nget
 3334 Know-Who
 3335 afterno
 3336 drop
@@ -3523,15 +3091,12 @@ get
 3346 Exp
 3347 "b
 3348 bew
-3349 "
-
-W
+3349 "\n\nW
 3350 ground,
 3351 flower
 3352 magical
 3353 Most
-3354 
-wizard
+3354 \nwizard
 3355 pitch
 3356 left,
 3357 stead
@@ -3543,8 +3108,7 @@ wizard
 3363 vern
 3364 post
 3365 Transfigur
-3366 and
-m
+3366 and\nm
 3367 ball
 3368 what
 3369 mus
@@ -3555,18 +3119,12 @@ m
 3374 yelled,
 3375 come
 3376 throw
-3377 
-
-"Come
+3377 \n\n"Come
 3378 form
-3379 5*
-
-
+3379 5*\n\n
 3380 greenh
-3381 
-te
-3382 his
-
+3381 \nte
+3382 his\n
 3383 ='
 3384 blank
 3385 zk
@@ -3574,8 +3132,7 @@ te
 3387 aughter
 3388 vo
 3389 hollow
-3390 a
-l
+3390 a\nl
 3391 Wh
 3392 shoulder.
 3393 unch
@@ -3586,18 +3143,13 @@ l
 3398 Invisibility
 3399 sit
 3400 reason
-3401 
-start
-3402 
-Hogwart
+3401 \nstart
+3402 \nHogwart
 3403 ton
-3404 
-about
+3404 \nabout
 3405 aut
 3406 Oli
-3407 
-
-"Are
+3407 \n\n"Are
 3408 fan
 3409 punish
 3410 '
@@ -3616,19 +3168,15 @@ about
 3423 Gringott
 3424 whispered.
 3425 sleep
-3426 
-just
+3426 \njust
 3427 Very
-3428 
-"C
+3428 \n"C
 3429 adv
 3430 hissed
 3431 ooch
 3432 "I've
 3433 Then,
-3434 
-
-"Get
+3434 \n\n"Get
 3435 happy
 3436 isted
 3437 case
@@ -3646,11 +3194,9 @@ just
 3449 do?
 3450 clicking
 3451 wrote
-3452 
-Hagrid
+3452 \nHagrid
 3453 minute
-3454 to
-do
+3454 to\ndo
 3455 foul
 3456 eart
 3457 powers
@@ -3665,19 +3211,16 @@ do
 3466 drew
 3467 yes,
 3468 ueling
-3469 
-turn
+3469 \nturn
 3470 together.
 3471 "I'm
 3472 house.
 3473 desk,
-3474 
-"R
+3474 \n"R
 3475 Harry!
 3476 illed
 3477 ann
-3478 
-cle
+3478 \ncle
 3479 that.
 3480 angrily.
 3481 Longbottom
@@ -3692,9 +3235,7 @@ cle
 3490 open,
 3491 Secrets.
 3492 size
-3493 
-
-"Don't
+3493 \n\n"Don't
 3494 ear.
 3495 Herbolog
 3496 listen
@@ -3727,43 +3268,31 @@ cle
 3523 stretched
 3524 lege
 3525 twenty
-3526 
-George
+3526 \nGeorge
 3527 inded
 3528 sixt
-3529 to
-the
+3529 to\nthe
 3530 known
-3531 
-
-"How
+3531 \n\n"How
 3532 "They
 3533 Mason
 3534 longer
 3535 ass
 3536 Hooch
-3537 "
-
-"L
+3537 "\n\n"L
 3538 are,
 3539 You-
-3540 
-
-.
+3540 \n\n.
 3541 must've
-3542 the
-H
+3542 the\nH
 3543 sight,
 3544 plant
 3545 limp
 3546 say,
 3547 UT
-3548 
-
-"Ex
+3548 \n\n"Ex
 3549 expelled
-3550 
-room
+3550 \nroom
 3551 fight
 3552 you'll
 3553 smoke
@@ -3780,30 +3309,22 @@ room
 3564 ounced
 3565 apart
 3566 ob
-3567 
-
-*14
+3567 \n\n*14
 3568 ground
 3569 missed
-3570 
-
-E
+3570 \n\nE
 3571 surpris
 3572 upstairs
 3573 izing
 3574 orth
-3575 -"
-
-"T
+3575 -"\n\n"T
 3576 picked
 3577 ank
 3578 tap
-3579 
-almost
+3579 \nalmost
 3580 *
 3581 staff
-3582 his
-f
+3582 his\nf
 3583 ils
 3584 "and
 3585 tree
@@ -3813,15 +3334,13 @@ f
 3589 grim
 3590 pr
 3591 elcome
-3592 
-Snape
+3592 \nSnape
 3593 initely
 3594 ref
 3595 IR
 3596 any
 3597 extra
-3598 
-ey
+3598 \ney
 3599 Fudge,
 3600 aled
 3601 ("
@@ -3829,31 +3348,24 @@ ey
 3603 -blood
 3604 Riddle's
 3605 innig
-3606 
-caught
+3606 \ncaught
 3607 swung
-3608 
-think
+3608 \nthink
 3609 clutching
 3610 issing
 3611 ey
-3612 
-Filch
-3613 
-pe
+3612 \nFilch
+3613 \npe
 3614 Every
-3615 
-year
+3615 \nyear
 3616 simple
 3617 shouted.
-3618 
-E
+3618 \nE
 3619 written
 3620 terrible
 3621 ouldn't
 3622 "Dobby
-3623 
-second
+3623 \nsecond
 3624 Witch
 3625 Voldemort
 3626 usual
@@ -3862,41 +3374,30 @@ second
 3629 belie
 3630 ains
 3631 board
-3632 "
-
-"It
-3633 
-even
-3634 "
-
-C
+3632 "\n\n"It
+3633 \neven
+3634 "\n\nC
 3635 this?
 3636 uffled
 3637 aying
-3638 "
-
-Lockhart
+3638 "\n\nLockhart
 3639 fright
 3640 arse
 3641 imbus
 3642 UU
 3643 ot.
-3644 
-too
-3645 
-no
+3644 \ntoo
+3645 \nno
 3646 cheerful
 3647 strang
 3648 Gryffindor
 3649 def
 3650 mass
-3651 
-couldn't
+3651 \ncouldn't
 3652 late
 3653 she
 3654 still,
-3655 
-Dobby
+3655 \nDobby
 3656 arming
 3657 legend
 3658 ue.
@@ -3913,8 +3414,7 @@ Dobby
 3669 parchment
 3670 favorite
 3671 govern
-3672 
-tw
+3672 \ntw
 3673 fully,
 3674 anymore
 3675 packed
@@ -3922,9 +3422,7 @@ tw
 3677 wish
 3678 Cl
 3679 ortun
-3680 
-
-Then
+3680 \n\nThen
 3681 Tow
 3682 did,
 3683 ald
@@ -3936,13 +3434,11 @@ Then
 3689 classroom
 3690 Millicent
 3691 surprised
-3692 the
-m
+3692 the\nm
 3693 somewhere
 3694 amaz
 3695 serv
-3696 
-Th
+3696 \nTh
 3697 cer
 3698 raz
 3699 waving
@@ -3968,14 +3464,12 @@ Th
 3719 Finch-Fletchley
 3720 reen
 3721 twelve
-3722 
-"D
+3722 \n"D
 3723 sending
 3724 burned
 3725 shoulder
 3726 "All
-3727 the
-D
+3727 the\nD
 3728 cleared
 3729 Seamus
 3730 glad
@@ -3985,8 +3479,7 @@ D
 3734 loak
 3735 agging
 3736 adium
-3737 
-Potter
+3737 \nPotter
 3738 inside.
 3739 stairs.
 3740 wheel
@@ -4006,15 +3499,12 @@ Potter
 3754 You're
 3755 end,
 3756 enormous
-3757 "
-
-Harry's
+3757 "\n\nHarry's
 3758 suspicious
 3759 isf
 3760 Squib
 3761 gnom
-3762 
-fr
+3762 \nfr
 3763 ness,
 3764 fresh
 3765 nice
@@ -4025,29 +3515,21 @@ fr
 3770 look.
 3771 great,
 3772 strid
-3773 
-
-"What?
+3773 \n\n"What?
 3774 blow
 3775 horr
 3776 obviously
 3777 eks
-3778 -"
-
-"You
+3778 -"\n\n"You
 3779 seat,
-3780 
-Gryffindor
-3781 "
-
-Harry
+3780 \nGryffindor
+3781 "\n\nHarry
 3782 y?
 3783 hall,
 3784 clapped
 3785 hastily
 3786 Petunia,
-3787 
-There
+3787 \nThere
 3788 six
 3789 Dobby.
 3790 Wood,
@@ -4071,8 +3553,7 @@ There
 3808 handed
 3809 sight.
 3810 come.
-3811 
-knew
+3811 \nknew
 3812 ison
 3813 fee
 3814 elpiece
@@ -4083,38 +3564,30 @@ knew
 3819 McGonagall's
 3820 ague
 3821 sir!
-3822 
-some
+3822 \nsome
 3823 tall
 3824 third
 3825 Cloak
-3826 
-sp
+3826 \nsp
 3827 rivet
 3828 faul
 3829 rit
 3830 ine,
 3831 One
-3832 said
-Hermione
+3832 said\nHermione
 3833 terr
 3834 touch
 3835 umped
 3836 "w
-3837 
-
-"They
+3837 \n\n"They
 3838 clock
 3839 lifted
 3840 disappear
 3841 today,
 3842 how
-3843 
-"L
+3843 \n"L
 3844 eye.
-3845 "
-
-Mr.
+3845 "\n\nMr.
 3846 otting
 3847 triumph
 3848 Errol
@@ -4122,9 +3595,7 @@ Mr.
 3850 thrown
 3851 food
 3852 rive.
-3853 "
-
-"G
+3853 "\n\n"G
 3854 mirror
 3855 etter
 3856 Let's
@@ -4134,14 +3605,10 @@ Mr.
 3860 sion
 3861 losing
 3862 yet,
-3863 
-
-"Professor
-3864 on
-the
+3863 \n\n"Professor
+3864 on\nthe
 3865 warm
-3866 
-them.
+3866 \nthem.
 3867 early
 3868 they'll
 3869 del
@@ -4151,28 +3618,21 @@ them.
 3873 Be-
 3874 Be-N
 3875 Not-
-3876 
-
-Dobby
+3876 \n\nDobby
 3877 Dobby's
 3878 turn
 3879 nockturn
-3880 
-"The
+3880 \n"The
 3881 ord
 3882 spir
 3883 visible
 3884 und
-3885 "
-
-*1
+3885 "\n\n*1
 3886 oon
 3887 ens
 3888 Finnig
-3889 
-Y
-3890 
-cont
+3889 \nY
+3890 \ncont
 3891 teach
 3892 fail
 3893 fil
@@ -4188,9 +3648,7 @@ cont
 3903 vi
 3904 rust
 3905 idence
-3906 
-
-*16
+3906 \n\n*16
 3907 thank
 3908 its
 3909 breathed
@@ -4201,20 +3659,14 @@ cont
 3914 serpent
 3915 oss
 3916 tic
-3917 
-
-2
+3917 \n\n2
 3918 key
-3919 
-
-She
+3919 \n\nShe
 3920 answer.
-3921 
-before
+3921 \nbefore
 3922 pinc
 3923 Sc
-3924 
-see
+3924 \nsee
 3925 o'clock
 3926 Must
 3927 iced
@@ -4224,62 +3676,43 @@ see
 3931 vio
 3932 arms
 3933 Wood.
-3934 8*
-
-
+3934 8*\n\n
 3935 ately.
-3936 
-squ
+3936 \nsqu
 3937 RR
-3938 
-
-THE
-3939 
-r
+3938 \n\nTHE
+3939 \nr
 3940 pel
 3941 muttered.
 3942 elling
 3943 rolled
-3944 
-stand
+3944 \nstand
 3945 tem
 3946 memory
-3947 
-
-Hagrid
+3947 \n\nHagrid
 3948 ubb
-3949 
-left
+3949 \nleft
 3950 photograph
-3951 
-
-"Ron
+3951 \n\n"Ron
 3952 tomorrow
-3953 his
-b
-3954 
-pulled
+3953 his\nb
+3954 \npulled
 3955 rand
 3956 conc
 3957 ames
 3958 tone
-3959 2*
-
-
+3959 2*\n\n
 3960 knocking
 3961 ame.
 3962 "that
-3963 "
-
-"D
+3963 "\n\n"D
 3964 twisted
 3965 library,
 3966 oting
 3967 corridors
 3968 LE
 3969 "is
-3970 
-att
+3970 \natt
 3971 deserted
 3972 ST
 3973 unl
@@ -4296,13 +3729,11 @@ att
 3984 Floo
 3985 discover
 3986 eve
-3987 
-himself
+3987 \nhimself
 3988 rows
 3989 h-
 3990 poor
-3991 
-here
+3991 \nhere
 3992 breaking
 3993 dod
 3994 -Not-Be-N
@@ -4310,23 +3741,16 @@ here
 3996 normal
 3997 ILL
 3998 collect
-3999 a
-p
+3999 a\np
 4000 irrit
 4001 Fe
 4002 gap
 4003 "Of
 4004 Arg
-4005 -"
-
-"He
-4006 
-
-"Ah,
-4007 the
-g
-4008 
-rem
+4005 -"\n\n"He
+4006 \n\n"Ah,
+4007 the\ng
+4008 \nrem
 4009 -faced
 4010 sugg
 4011 invis
@@ -4336,13 +3760,10 @@ rem
 4015 ucius,
 4016 puzz
 4017 fire.
-4018 
-
-"We're
+4018 \n\n"We're
 4019 Le
 4020 second,
-4021 
-sw
+4021 \nsw
 4022 flood
 4023 guard
 4024 firew
@@ -4355,9 +3776,7 @@ sw
 4031 yourself
 4032 top
 4033 stare
-4034 
-
-For
+4034 \n\nFor
 4035 eep
 4036 imm
 4037 rified.
@@ -4366,20 +3785,13 @@ For
 4040 headed
 4041 mantelpiece
 4042 acle
-4043 "
-
-D
+4043 "\n\nD
 4044 stamm
 4045 ple
 4046 deli
-4047 
-B
-4048 "
-
-Harry,
-4049 
-
-Mrs.
+4047 \nB
+4048 "\n\nHarry,
+4049 \n\nMrs.
 4050 ier
 4051 tray
 4052 agre
@@ -4396,8 +3808,7 @@ Mrs.
 4063 imes
 4064 flat
 4065 sky
-4066 
-everyone
+4066 \neveryone
 4067 rum
 4068 grabbing
 4069 OT
@@ -4405,25 +3816,19 @@ everyone
 4071 ati
 4072 ained
 4073 onest
-4074 
-stood
+4074 \nstood
 4075 val
 4076 CK
-4077 -"
-
-*
+4077 -"\n\n*
 4078 consid
 4079 alive.
 4080 breath,
 4081 hell
-4082 "
-
-"He
+4082 "\n\n"He
 4083 Art
 4084 dozen
 4085 mention
-4086 
-voice
+4086 \nvoice
 4087 front.
 4088 fact,
 4089 bother
@@ -4433,14 +3838,10 @@ voice
 4093 priv
 4094 corner.
 4095 night.
-4096 "
-
-Dobby
+4096 "\n\nDobby
 4097 imm
 4098 Nothing
-4099 
-
-At
+4099 \n\nAt
 4100 -H
 4101 floating
 4102 showed
@@ -4453,14 +3854,12 @@ At
 4109 abbing
 4110 attered
 4111 bbing
-4112 the
-Gryffindor
+4112 the\nGryffindor
 4113 split
 4114 he'll
 4115 dream
 4116 opposite
-4117 he
-was
+4117 he\nwas
 4118 evening
 4119 before.
 4120 'S
@@ -4474,19 +3873,16 @@ was
 4128 Herbology
 4129 "So
 4130 worth
-4131 and
-Hermione
+4131 and\nHermione
 4132 suspend
 4133 irling
 4134 dark,
 4135 dormitory,
 4136 hurrying
 4137 Wizard
-4138 
-But
+4138 \nBut
 4139 ony
-4140 
-done
+4140 \ndone
 4141 shining
 4142 throwing
 4143 treat
@@ -4496,36 +3892,27 @@ done
 4147 hiding
 4148 higher
 4149 He'd
-4150 
-though
+4150 \nthough
 4151 cauldron.
-4152 
-someone
+4152 \nsomeone
 4153 shoulders
 4154 direction
 4155 striding
-4156 -"
-
-He
+4156 -"\n\nHe
 4157 girls'
 4158 himself,
 4159 umbling
 4160 hitting
 4161 walls.
 4162 elbow
-4163 
-pl
+4163 \npl
 4164 AVE
 4165 reg
 4166 fingers.
 4167 anger
-4168 "
-
-"That's
+4168 "\n\n"That's
 4169 bidden
-4170 9*
-
-
+4170 9*\n\n
 4171 hesit
 4172 ress.
 4173 straightened
@@ -4538,9 +3925,7 @@ pl
 4180 trolley
 4181 one's
 4182 within
-4183 
-
-"Can
+4183 \n\n"Can
 4184 air.
 4185 okay?
 4186 fiI
@@ -4559,20 +3944,14 @@ pl
 4199 wondered
 4200 zed
 4201 harm
-4202 -"
-
-They
+4202 -"\n\nThey
 4203 yes
-4204 
-"Harry
+4204 \n"Harry
 4205 beamed
-4206 
-
-"Yes,
+4206 \n\n"Yes,
 4207 ine.
 4208 weakly.
-4209 
-she
+4209 \nshe
 4210 lowered
 4211 classes
 4212 keeping
@@ -4582,8 +3961,7 @@ she
 4216 upset
 4217 alone,
 4218 toilet.
-4219 
-(
+4219 \n(
 4220 empt
 4221 seen,
 4222 "That
@@ -4592,17 +3970,13 @@ she
 4225 dust
 4226 aun
 4227 question
-4228 
-turned
+4228 \nturned
 4229 weird
 4230 admit
 4231 phan
 4232 Lucius,
-4233 
-
-B
-4234 the
-S
+4233 \n\nB
+4234 the\nS
 4235 wound
 4236 unpleasant
 4237 wanting
@@ -4629,25 +4003,19 @@ S
 4258 help,
 4259 dungeons.
 4260 control
-4261 *
-
-"I
+4261 *\n\n"I
 4262 Thousand
 4263 ven
 4264 hum
 4265 brown
-4266 
-
-*15
+4266 \n\n*15
 4267 shin
-4268 of
-m
+4268 of\nm
 4269 alongside
 4270 definitely
 4271 fangs
 4272 pant
-4273 
-imp
+4273 \nimp
 4274 ies,
 4275 powd
 4276 cold,
@@ -4665,10 +4033,8 @@ imp
 4288 -Must
 4289 plann
 4290 expelled,
-4291 
-sounded
-4292 
-hadn't
+4291 \nsounded
+4292 \nhadn't
 4293 "R
 4294 louder
 4295 Thom
@@ -4676,22 +4042,18 @@ hadn't
 4297 oak
 4298 st.
 4299 ilib
-4300 his
-wand
+4300 his\nwand
 4301 ago,
 4302 apping
 4303 ccas
 4304 ilibuster
-4305 
-moment
-4306 
-am
+4305 \nmoment
+4306 \nam
 4307 trembling
 4308 dining
 4309 among
 4310 ently,
-4311 
-gave
+4311 \ngave
 4312 -Must-Not-Be-N
 4313 Er
 4314 tightly
@@ -4705,12 +4067,10 @@ gave
 4322 lem
 4323 ze
 4324 Everyone
-4325 the
-do
+4325 the\ndo
 4326 ning
 4327 piders
-4328 
-by
+4328 \nby
 4329 Father
 4330 Instead
 4331 tast
@@ -4719,22 +4079,18 @@ by
 4334 ex
 4335 orridge
 4336 bowl
-4337 his
-p
+4337 his\np
 4338 able,
 4339 double
 4340 -to
 4341 attacked.
 4342 copy
-4343 had
-been
-4344 
-follow
+4343 had\nbeen
+4344 \nfollow
 4345 firm
 4346 -by
 4347 stairs
-4348 
-seemed
+4348 \nseemed
 4349 wiping
 4350 use
 4351 ev
@@ -4747,61 +4103,44 @@ seemed
 4358 tling
 4359 sad
 4360 ompan
-4361 "
-
-"We
+4361 "\n\n"We
 4362 nearer
-4363 
-if
+4363 \nif
 4364 clicked
 4365 done,
 4366 click
-4367 "
-
-She
+4367 "\n\nShe
 4368 jug
-4369 
-people
+4369 \npeople
 4370 nodded
 4371 trun
 4372 counter
-4373 
-looking
+4373 \nlooking
 4374 arlock
 4375 swift
 4376 son
 4377 rib
-4378 
-came
-4379 
-car
+4378 \ncame
+4379 \ncar
 4380 porridge
-4381 
-
-*17
+4381 \n\n*17
 4382 froz
-4383 
-"O
+4383 \n"O
 4384 Restrict
-4385 
-can
+4385 \ncan
 4386 Express
 4387 bull
 4388 ind
 4389 ually
 4390 path
 4391 aving
-4392 
-
-*18
+4392 \n\n*18
 4393 arrived
 4394 brother
 4395 ograp
 4396 ame,
 4397 ered,
-4398 
-
-O
+4398 \n\nO
 4399 reckon
 4400 ering.
 4401 join
@@ -4816,24 +4155,21 @@ O
 4410 gamekeep
 4411 earth
 4412 nine
-4413 
-behind
+4413 \nbehind
 4414 ether
 4415 leep
 4416 hands.
-4417 		
+4417 \t\t
 4418 now?
 4419 growled
 4420 attacking
 4421 ime,
 4422 antly.
 4423 massive
-4424 	W
+4424 \tW
 4425 ces
 4426 meaning
-4427 -"
-
-But
+4427 -"\n\nBut
 4428 eleven
 4429 mile
 4430 ission
@@ -4844,8 +4180,7 @@ But
 4435 final
 4436 shrill
 4437 asilisk
-4438 
-anything
+4438 \nanything
 4439 siz
 4440 Secrets,
 4441 cupboard
@@ -4855,16 +4190,11 @@ anything
 4445 hoarse
 4446 te
 4447 ection
-4448 
-feel
+4448 \nfeel
 4449 Alb
-4450 "
-
-"What's
+4450 "\n\n"What's
 4451 rified,
-4452 
-
-"I'll
+4452 \n\n"I'll
 4453 From
 4454 "He's
 4455 filled
@@ -4872,8 +4202,7 @@ feel
 4457 born
 4458 lad
 4459 prit
-4460 
-now,
+4460 \nnow,
 4461 awk
 4462 shak
 4463 str
@@ -4884,14 +4213,10 @@ now,
 4468 box
 4469 themselves
 4470 powder
-4471 
-sl
-4472 
-clo
+4471 \nsl
+4472 \nclo
 4473 -st
-4474 
-
-Riddle
+4474 \n\nRiddle
 4475 oomed
 4476 effect
 4477 echoed
@@ -4901,8 +4226,7 @@ Riddle
 4481 bounced
 4482 ounding
 4483 Yes,
-4484 
-"A
+4484 \n"A
 4485 bedroom
 4486 scram
 4487 ED
@@ -4912,9 +4236,7 @@ Riddle
 4491 exch
 4492 exchanged
 4493 going,
-4494 
-
-`
+4494 \n\n`
 4495 omfort
 4496 winking
 4497 venom
@@ -4922,9 +4244,7 @@ Riddle
 4499 eeves
 4500 al,
 4501 Tom,
-4502 
-
-"D'you
+4502 \n\n"D'you
 4503 appear
 4504 oh,
 4505 Next
@@ -4932,12 +4252,10 @@ Riddle
 4507 somebody
 4508 glow
 4509 slide
-4510 the
-l
+4510 the\nl
 4511 wishing
 4512 pixies
-4513 of
-
+4513 of\n
 4514 prodd
 4515 prodding
 4516 greet
@@ -4951,8 +4269,7 @@ l
 4524 satisf
 4525 sear
 4526 hungry
-4527 
-ke
+4527 \nke
 4528 ist.
 4529 aunt
 4530 cried
@@ -4964,24 +4281,17 @@ ke
 4536 "but
 4537 crowded
 4538 eded
-4539 
-Lockhart's
+4539 \nLockhart's
 4540 h?
 4541 ooden
-4542 
-You
-4543 "
-he
+4542 \nYou
+4543 "\nhe
 4544 Privet
 4545 passageway
 4546 Alley,
-4547 "
-
-"How
+4547 "\n\n"How
 4548 vague
-4549 -"
-
-"S
+4549 -"\n\n"S
 4550 Un
 4551 platform
 4552 glasses.
@@ -4990,60 +4300,44 @@ he
 4555 chant
 4556 tur
 4557 repeated
-4558 
-
-"Hermione
-4559 
-
-Harry,
+4558 \n\n"Hermione
+4559 \n\nHarry,
 4560 family,
 4561 Kwikspell
 4562 stunn
-4563 the
-h
+4563 the\nh
 4564 aces
 4565 saying,
 4566 craft
 4567 yrtle
 4568 worse
-4569 
-want
+4569 \nwant
 4570 either.
 4571 serious
 4572 ribb
 4573 an'
 4574 ness.
 4575 stack
-4576 
-
-"You're
+4576 \n\n"You're
 4577 wis
 4578 doing?
 4579 grab
-4580 
-N
+4580 \nN
 4581 "No
 4582 dance
-4583 "
-
-"R
+4583 "\n\n"R
 4584 flight
 4585 lawn
 4586 beak
 4587 hedu
-4588 
-
-"Er
+4588 \n\n"Er
 4589 minutes,
 4590 street
 4591 skin
-4592 -"
-
-"But
+4592 -"\n\n"But
 4593 beating
 4594 grinn
-4595 he
-had
+4595 he\nhad
 4596 move.
 4597 leaned
 4598 doubt
@@ -5053,22 +4347,17 @@ had
 4602 Mandrakes
 4603 blink
 4604 playing
-4605 
-front
+4605 \nfront
 4606 inc
 4607 TH
 4608 bag.
 4609 she'd
 4610 saved
-4611 "
-
-Hermione
+4611 "\n\nHermione
 4612 catching
-4613 
-went
+4613 \nwent
 4614 worried
-4615 
-"Oh,
+4615 \n"Oh,
 4616 reach
 4617 ban
 4618 aim
@@ -5076,13 +4365,11 @@ went
 4620 doing,
 4621 field,
 4622 together,
-4623 
-away
+4623 \naway
 4624 est.
 4625 col
 4626 stall
-4627 
-watching
+4627 \nwatching
 4628 changing
 4629 chamber
 4630 -magic
@@ -5092,9 +4379,7 @@ watching
 4634 immedi
 4635 breathing
 4636 cauldron
-4637 
-
-*19
+4637 \n\n*19
 4638 Potter's
 4639 mean?
 4640 lake
@@ -5111,8 +4396,7 @@ watching
 4651 Both
 4652 -of
 4653 man.
-4654 
-time
+4654 \ntime
 4655 notice
 4656 bigg
 4657 day.
@@ -5125,10 +4409,8 @@ time
 4664 maybe
 4665 was,
 4666 abrupt
-4667 
-
-*21
-4668 	
+4667 \n\n*21
+4668 \t
 4669 pumpkin
 4670 bul
 4671 send
@@ -5141,23 +4423,19 @@ time
 4678 "How
 4679 slammed
 4680 Ravenclaw
-4681 was
-p
+4681 was\np
 4682 shone
-4683 
-expect
+4683 \nexpect
 4684 voices
 4685 surprise.
 4686 rophe
 4687 raining
 4688 stopping
-4689 
-Defense
+4689 \nDefense
 4690 lunch
 4691 horrible
 4692 Gringotts
-4693 
-Then
+4693 \nThen
 4694 burning
 4695 You-Know-Who
 4696 leaning
@@ -5165,19 +4443,14 @@ Then
 4698 engine
 4699 barrier
 4700 carefully
-4701 
-
-Percy
+4701 \n\nPercy
 4702 gone.
 4703 spect
 4704 spectac
 4705 Professor,
 4706 Lucius
-4707 
-trying
-4708 -"
-
-Ron
+4707 \ntrying
+4708 -"\n\nRon
 4709 determ
 4710 Sprout.
 4711 happening
@@ -5192,8 +4465,7 @@ Ron
 4720 woke
 4721 paused
 4722 hat,
-4723 
-exp
+4723 \nexp
 4724 yer
 4725 wands
 4726 hard.
@@ -5216,12 +4488,8 @@ exp
 4743 Granger,
 4744 homew
 4745 else.
-4746 
-
-Snape
-4747 
-
-Dumbledore
+4746 \n\nSnape
+4747 \n\nDumbledore
 4748 cat!
 4749 slowly,
 4750 ignoring
@@ -5244,9 +4512,7 @@ Dumbledore
 4767 ettle
 4768 const
 4769 'mon,
-4770 
-
-"-
+4770 \n\n"-
 4771 noc
 4772 chuck
 4773 self
@@ -5255,9 +4521,7 @@ Dumbledore
 4776 p.
 4777 ages,
 4778 marched
-4779 "
-
-G
+4779 "\n\nG
 4780 IC
 4781 all,
 4782 yond
@@ -5270,10 +4534,8 @@ G
 4789 sand
 4790 sandw
 4791 added,
-4792 
-Head
-4793 Nearly
-Head
+4792 \nHead
+4793 Nearly\nHead
 4794 olly,
 4795 pper
 4796 dimly
@@ -5289,10 +4551,8 @@ Head
 4806 beetle
 4807 beard
 4808 swell
-4809 
-Mrs.
-4810 to
-be
+4809 \nMrs.
+4810 to\nbe
 4811 Seeker
 4812 fourth
 4813 forest.
@@ -5305,30 +4565,21 @@ be
 4820 untid
 4821 sens
 4822 To
-4823 
-half
+4823 \nhalf
 4824 hovering
 4825 ge.
 4826 closing
 4827 ill
 4828 glittering
-4829 
-opened
-4830 "
-
-Malfoy
-4831 the
-Dursley
-4832 
-
-Ginny
+4829 \nopened
+4830 "\n\nMalfoy
+4831 the\nDursley
+4832 \n\nGinny
 4833 shi
 4834 crying
 4835 annoy
 4836 rules,
-4837 
-
-"Well
+4837 \n\n"Well
 4838 oked
 4839 Pince
 4840 accident
@@ -5337,62 +4588,46 @@ Ginny
 4843 udding
 4844 heavily
 4845 Neville,
-4846 
-
-"K
+4846 \n\n"K
 4847 remained
 4848 strangely
 4849 red,
 4850 much,
 4851 ear,
-4852 
-
-*11
+4852 \n\n*11
 4853 juice
 4854 warned
-4855 
-des
+4855 \ndes
 4856 bottom
 4857 ccasion
 4858 Vamp
-4859 
-school
-4860 
-
-*24
+4859 \nschool
+4860 \n\n*24
 4861 -and
 4862 mouth
-4863 
-open
+4863 \nopen
 4864 -like
-4865 
-Mr.
+4865 \nMr.
 4866 icia
 4867 followed,
 4868 Filibuster
 4869 lenty
 4870 ill,
 4871 puff
-4872 was
-c
+4872 was\nc
 4873 living
-4874 
-say
+4874 \nsay
 4875 he,
 4876 blur
 4877 ded
 4878 publ
-4879 "
-
-Dumbledore
-4880 
-will
+4879 "\n\nDumbledore
+4880 \nwill
 4881 cance
 4882 trees.
 4883 "said
 4884 knees
-4885 
-make
+4885 \nmake
 4886 keeps
 4887 fascin
 4888 prec
@@ -5404,21 +4639,15 @@ make
 4894 hoped
 4895 ner
 4896 during
-4897 
-point
-4898 
-
-His
+4897 \npoint
+4898 \n\nHis
 4899 orange
 4900 osit
 4901 year
 4902 Mas
-4903 
-sto
-4904 
-let
-4905 
-hu
+4903 \nsto
+4904 \nlet
+4905 \nhu
 4906 upon
 4907 business
 4908 cry
@@ -5428,11 +4657,8 @@ hu
 4912 orphan
 4913 Hunt
 4914 halt
-4915 
-attack
-4916 -"
-
-"A
+4915 \nattack
+4916 -"\n\n"A
 4917 further
 4918 Qu
 4919 ilence
@@ -5443,25 +4669,20 @@ attack
 4924 blind
 4925 ins
 4926 adding
-4927 
-your
+4927 \nyour
 4928 vent
 4929 comm
 4930 seems
 4931 ouses
 4932 drink
 4933 ta
-4934 
-mean
+4934 \nmean
 4935 M.
 4936 bitter
 4937 inf
-4938 
-
-"St
+4938 \n\n"St
 4939 ago
-4940 
-only
+4940 \nonly
 4941 gather
 4942 concern
 4943 sense
@@ -5473,17 +4694,13 @@ only
 4949 fal
 4950 rass
 4951 could've
-4952 
-dormit
+4952 \ndormit
 4953 op.
 4954 shee
 4955 ars
 4956 makes
-4957 
-
-Malfoy
-4958 
-Fang
+4957 \n\nMalfoy
+4958 \nFang
 4959 pearly
 4960 ish.
 4961 grown
@@ -5494,14 +4711,11 @@ Fang
 4966 play
 4967 feathers
 4968 oday
-4969 
-between
+4969 \nbetween
 4970 includ
 4971 stream
 4972 fellow
-4973 
-
-"Who
+4973 \n\n"Who
 4974 ling.
 4975 ago.
 4976 ulous
@@ -5514,32 +4728,25 @@ between
 4983 mout
 4984 opened.
 4985 cheek
-4986 
-Slytherin
-4987 "
-
-"P
+4986 \nSlytherin
+4987 "\n\n"P
 4988 I'd
 4989 inform
 4990 ometimes
 4991 go!
 4992 chocol
 4993 asted
-4994 
-
-"Read
+4994 \n\n"Read
 4995 ious.
 4996 Drive.
 4997 sneak
 4998 wolf
 4999 "In
 5000 urely
-5001 
-ho
+5001 \nho
 5002 choice
 5003 tired
-5004 a
-st
+5004 a\nst
 5005 ACK
 5006 ifting
 5007 flicked
@@ -5552,22 +4759,18 @@ st
 5014 scree
 5015 rthur
 5016 -year
-5017 
-right
+5017 \nright
 5018 scra
 5019 butt
 5020 terror
 5021 determined
 5022 Cle
-5023 
-wor
-5024 the
-wind
+5023 \nwor
+5024 the\nwind
 5025 Defense
 5026 cent
 5027 homework.
-5028 a
-c
+5028 a\nc
 5029 4*
 5030 uncomfort
 5031 ood.
@@ -5576,29 +4779,21 @@ c
 5034 yelp
 5035 support
 5036 attack,
-5037 "
-
-"I'm
+5037 "\n\n"I'm
 5038 vanishing
-5039 
-di
+5039 \ndi
 5040 uttered
 5041 wom
 5042 Bur
-5043 "
-
-"N
+5043 "\n\n"N
 5044 lease
 5045 poison
 5046 fu
 5047 worri
 5048 King
-5049 
-app
+5049 \napp
 5050 line
-5051 
-
-he
+5051 \n\nhe
 5052 corner,
 5053 guess
 5054 stern
@@ -5609,88 +4804,63 @@ he
 5059 threatening
 5060 helping
 5061 stretch
-5062 
-cour
-5063 
-sna
+5062 \ncour
+5063 \nsna
 5064 parents
 5065 rouble
 5066 steering
-5067 
-pro
-5068 
-I'm
+5067 \npro
+5068 \nI'm
 5069 uf
 5070 ving.
-5071 -"
-
-S
-5072 "
-"Oh,
+5071 -"\n\nS
+5072 "\n"Oh,
 5073 record
-5074 
-
-"You've
+5074 \n\n"You've
 5075 apes
 5076 muffled
-5077 
-me
+5077 \nme
 5078 something.
 5079 hands,
 5080 explod
-5081 
-
-"Very
+5081 \n\n"Very
 5082 vaul
 5083 view,
 5084 rib
 5085 pouring
 5086 ictim
 5087 eating
-5088 
-
-p
-5089 
-
-*30
+5088 \n\np
+5089 \n\n*30
 5090 suddenly,
 5091 esting
-5092 "
-
-F
+5092 "\n\nF
 5093 isten
 5094 fiercely.
-5095 
-heard
+5095 \nheard
 5096 par
 5097 inny,
 5098 curiously.
 5099 liked
 5100 istant
-5101 
-themselves
+5101 \nthemselves
 5102 enjoyed
 5103 irt
-5104 
-
-"I've
+5104 \n\n"I've
 5105 examine
 5106 vac
 5107 banging
-5108 
-Gilderoy
+5108 \nGilderoy
 5109 stri
 5110 suit
 5111 curly
 5112 down.
 5113 aph
-5114 
-enough
+5114 \nenough
 5115 -face
 5116 face-to-face
 5117 gan
-5118 and
-was
+5118 and\nwas
 5119 "Well,
 5120 brisk
 5121 ready.
@@ -5698,22 +4868,19 @@ was
 5123 cc
 5124 aturday
 5125 aloud
-5126 
-began
+5126 \nbegan
 5127 right?
 5128 "'
 5129 hid
 5130 powerful
 5131 People
 5132 TO
-5133 
-next
+5133 \nnext
 5134 Parselmouth
 5135 club
 5136 safely
 5137 sounds
-5138 
-magic
+5138 \nmagic
 5139 ffice
 5140 ments
 5141 year.
@@ -5722,54 +4889,38 @@ magic
 5144 5
 5145 plum
 5146 trut
-5147 "
-
-H
+5147 "\n\nH
 5148 daring
 5149 skin,
 5150 sleeve
 5151 forehead.
-5152 "
-
-When
-5153 
-rep
+5152 "\n\nWhen
+5153 \nrep
 5154 happily
-5155 
-
-1
+5155 \n\n1
 5156 alentine
-5157 
-than
+5157 \nthan
 5158 everywhere
 5159 murm
 5160 gra
 5161 grunt
 5162 sal
-5163 
-
-"Why
+5163 \n\n"Why
 5164 deeply
-5165 Nearly
-Headless
+5165 Nearly\nHeadless
 5166 ines
 5167 loose
 5168 gy
 5169 anna
 5170 ompanied
-5171 were
-b
+5171 were\nb
 5172 pecial
 5173 Mandrake
-5174 of
-Secret
+5174 of\nSecret
 5175 OY
-5176 "
-
-"That
+5176 "\n\n"That
 5177 count
-5178 
-however,
+5178 \nhowever,
 5179 ogether
 5180 everyone's
 5181 squealed
@@ -5778,24 +4929,18 @@ however,
 5184 gloom
 5185 busines
 5186 vegetable
-5187 "
-
-Professor
+5187 "\n\nProfessor
 5188 angerous
 5189 omeone's
-5190 
-
-"Wh
+5190 \n\n"Wh
 5191 arently
 5192 doorway
 5193 ogn
 5194 saf
 5195 oh,
-5196 s
-were
+5196 s\nwere
 5197 rank
-5198 
-"We
+5198 \n"We
 5199 wheeled
 5200 wave
 5201 clue
@@ -5813,26 +4958,18 @@ were
 5213 neath
 5214 certainly
 5215 Is
-5216 
-got
-5217 
-
-"Harry,
+5216 \ngot
+5217 \n\n"Harry,
 5218 goal
-5219 to
-b
+5219 to\nb
 5220 ree,
 5221 statue
 5222 feeble
-5223 
-its
-5224 
-
-"U
+5223 \nits
+5224 \n\n"U
 5225 erved
 5226 hint
-5227 seemed
-to
+5227 seemed\nto
 5228 boom
 5229 means
 5230 strong
@@ -5840,9 +4977,7 @@ to
 5232 squee
 5233 Parseltongue
 5234 ugged
-5235 
-
-*20
+5235 \n\n*20
 5236 pure-blood
 5237 envelope,
 5238 sob
@@ -5851,8 +4986,7 @@ to
 5241 amped
 5242 acew
 5243 scut
-5244 
-put
+5244 \nput
 5245 trunks
 5246 lightning
 5247 awful
@@ -5860,9 +4994,7 @@ put
 5249 sweet
 5250 shake
 5251 own.
-5252 
-
-"Let
+5252 \n\n"Let
 5253 laughter
 5254 hello,
 5255 darkness
@@ -5874,8 +5006,7 @@ put
 5261 lease,
 5262 Voldemort's
 5263 sneaking
-5264 
-"Harry,
+5264 \n"Harry,
 5265 drove
 5266 corridor,
 5267 neither
@@ -5891,11 +5022,8 @@ put
 5277 forever
 5278 permission
 5279 Kwikspell
-5280 of
-them
-5281 
-
-With
+5280 of\nthem
+5281 \n\nWith
 5282 semb
 5283 expel
 5284 somehow
@@ -5918,15 +5046,12 @@ With
 5301 pajam
 5302 oyages
 5303 tears.
-5304 
-
-"Let's
+5304 \n\n"Let's
 5305 underneath
 5306 croaked
 5307 length
 5308 journey
-5309 
-"N
+5309 \n"N
 5310 9*
 5311 surely
 5312 next,
@@ -5942,18 +5067,14 @@ With
 5322 frowning
 5323 father's
 5324 brand
-5325 the
-school
+5325 the\nschool
 5326 pin
-5327 and
-his
+5327 and\nhis
 5328 uncertain
 5329 late.
 5330 dry,
 5331 sorcer
-5332 
-
-When
+5332 \n\nWhen
 5333 mod
 5334 fool
 5335 high,
@@ -5965,54 +5086,40 @@ When
 5341 "Professor
 5342 went,
 5343 posit
-5344 
-large
+5344 \nlarge
 5345 socks
-5346 in
-t
+5346 in\nt
 5347 miss
 5348 fer
 5349 she'll
 5350 furiously
-5351 
-ro
+5351 \nro
 5352 Lee
-5353 "
-Harry
+5353 "\nHarry
 5354 Percy.
-5355 
-
-In
+5355 \n\nIn
 5356 good.
 5357 silently
-5358 at
-the
-5359 
-V
+5358 at\nthe
+5359 \nV
 5360 home.
-5361 
-
-"Now,
+5361 \n\n"Now,
 5362 Hall,
 5363 non
 5364 Under
 5365 coldly.
 5366 figure
 5367 on'
-5368 in
-front
+5368 in\nfront
 5369 activ
-5370 
-wouldn't
+5370 \nwouldn't
 5371 pillowcas
 5372 clock
 5373 crooked
 5374 Prophe
 5375 emerging
 5376 greenhouse
-5377 
-
-"So,
+5377 \n\n"So,
 5378 though,
 5379 er,
 5380 teacher.
@@ -6020,8 +5127,7 @@ wouldn't
 5382 grinned
 5383 Dobby!
 5384 remaining
-5385 and
-Harry
+5385 and\nHarry
 5386 Ghoul
 5387 governors
 5388 awk
@@ -6031,9 +5137,7 @@ Harry
 5392 Vampires
 5393 ever.
 5394 whatever
-5395 
-
-"We'll
+5395 \n\n"We'll
 5396 monsters
 5397 OO
 5398 arted
@@ -6050,14 +5154,10 @@ Harry
 5409 Now
 5410 jet
 5411 days,
-5412 
-
-	"
+5412 \n\n\t"
 5413 shouting,
 5414 fire,
-5415 
-
-4
+5415 \n\n4
 5416 late,
 5417 else,
 5418 arter
@@ -6066,8 +5166,7 @@ Harry
 5421 pressing
 5422 shel
 5423 arms.
-5424 
-ear
+5424 \near
 5425 upt
 5426 gone,
 5427 gift
@@ -6075,9 +5174,7 @@ ear
 5429 uddy
 5430 blazing
 5431 treacle
-5432 "
-
-As
+5432 "\n\nAs
 5433 keen
 5434 articularly
 5435 dash
@@ -6086,16 +5183,13 @@ As
 5438 Goyle,
 5439 EN
 5440 deathday
-5441 
-pass
+5441 \npass
 5442 eh?
 5443 calmly.
 5444 leav
-5445 as
-though
+5445 as\nthough
 5446 Sl
-5447 
-should
+5447 \nshould
 5448 years,
 5449 them;
 5450 sid
@@ -6110,8 +5204,7 @@ should
 5459 ances
 5460 remark
 5461 loads
-5462 
-L
+5462 \nL
 5463 "said
 5464 olut
 5465 dragon
@@ -6143,8 +5236,7 @@ L
 5491 "It'll
 5492 Gryffindor.
 5493 Weasleys,
-5494 Harry
-and
+5494 Harry\nand
 5495 Transfiguration.
 5496 trace
 5497 simply
@@ -6164,21 +5256,14 @@ and
 5511 seeing
 5512 You'll
 5513 free.
-5514 
-tell
-5515 
-
-the
+5514 \ntell
+5515 \n\nthe
 5516 passing
-5517 
-
-"Excellent
+5517 \n\n"Excellent
 5518 coll
 5519 flow
 5520 roomstick
-5521 
-
-"Ron!
+5521 \n\n"Ron!
 5522 dirty
 5523 Creevey,
 5524 pillars
@@ -6196,12 +5281,10 @@ the
 5536 seizing
 5537 Dad's
 5538 fingerna
-5539 
-ing
+5539 \ning
 5540 yawn
 5541 fif
-5542 
-outside
+5542 \noutside
 5543 FOR
 5544 ife.
 5545 wife
@@ -6209,18 +5292,14 @@ outside
 5547 manor
 5548 triumphant
 5549 bringing
-5550 
-bus
+5550 \nbus
 5551 igned
 5552 brooms
 5553 non-magic
-5554 the
-k
-5555 
-looked
+5554 the\nk
+5555 \nlooked
 5556 omb
-5557 
-feet
+5557 \nfeet
 5558 ground.
 5559 magic.
 5560 emerged
@@ -6230,20 +5309,16 @@ feet
 5564 ducked
 5565 sternly.
 5566 ragog
-5567 around
-the
+5567 around\nthe
 5568 easily
 5569 often
 5570 We'll
 5571 aunched
 5572 nothing.
-5573 
-
-"Hagrid
+5573 \n\n"Hagrid
 5574 horror
 5575 conne
-5576 
-His
+5576 \nHis
 5577 aunt
 5578 dare
 5579 bol
@@ -6263,16 +5338,14 @@ His
 5593 urrying
 5594 lessons
 5595 cabinet
-5596 
-disapp
+5596 \ndisapp
 5597 arm,
 5598 counting
 5599 mustn't
 5600 well.
 5601 build
 5602 rum
-5603 for
-the
+5603 for\nthe
 5604 ravels
 5605 crashing
 5606 report
@@ -6286,16 +5359,14 @@ the
 5614 explo
 5615 acks
 5616 spinning
-5617 
-mo
+5617 \nmo
 5618 Muggles,
 5619 cage
 5620 fascinating
 5621 "She
 5622 ched.
 5623 oos
-5624 
-"G
+5624 \n"G
 5625 library
 5626 team,
 5627 wished
@@ -6314,13 +5385,9 @@ mo
 5640 loping
 5641 greenish
 5642 quiver
-5643 the
-re
-5644 
-Quidditch
-5645 "
-
-*2
+5643 the\nre
+5644 \nQuidditch
+5645 "\n\n*2
 5646 murmur
 5647 erfect
 5648 phone
@@ -6339,19 +5406,15 @@ Quidditch
 5661 cat.
 5662 ludg
 5663 bank
-5664 
-
-6
-5665 by
-the
+5664 \n\n6
+5665 by\nthe
 5666 vy
 5667 tucked
 5668 flown
 5669 minds
 5670 slope
 5671 soot
-5672 
-ord
+5672 \nord
 5673 fort
 5674 ely
 5675 orry
@@ -6362,9 +5425,7 @@ ord
 5680 place
 5681 Blott
 5682 mount
-5683 -"
-
-"D
+5683 -"\n\n"D
 5684 tonight.
 5685 roved
 5686 ooll
@@ -6379,28 +5440,20 @@ ord
 5695 choked
 5696 oned
 5697 scratched
-5698 Gryffindor
-T
-5699 
-forward
+5698 Gryffindor\nT
+5699 \nforward
 5700 remo
-5701 
-underst
+5701 \nunderst
 5702 UD
-5703 
-kind
+5703 \nkind
 5704 chest
-5705 
-dinn
-5706 have
-been
+5705 \ndinn
+5706 have\nbeen
 5707 prog
 5708 ribly
 5709 ady
-5710 
-trouble
-5711 
-friend
+5710 \ntrouble
+5711 \nfriend
 5712 others
 5713 lebr
 5714 ad,
@@ -6411,45 +5464,35 @@ friend
 5719 actually
 5720 hes,
 5721 ons,
-5722 
-effect
+5722 \neffect
 5723 "Sh
 5724 happened?
 5725 main
 5726 really,
 5727 us!
-5728 of
-Secrets
+5728 of\nSecrets
 5729 interrupt
 5730 omplete
-5731 
-team
+5731 \nteam
 5732 jaw
 5733 bac
 5734 everal
 5735 discovered
 5736 sons
 5737 urbed
-5738 -"
-
-"H
-5739 they
-were
+5738 -"\n\n"H
+5739 they\nwere
 5740 violent
-5741 
-`
+5741 \n`
 5742 ook,
 5743 atically.
 5744 ransform
-5745 
-fam
+5745 \nfam
 5746 hound
 5747 hetic
 5748 time?
-5749 
-Malfoy.
-5750 
-very
+5749 \nMalfoy.
+5750 \nvery
 5751 Dursleys'
 5752 library.
 5753 itted
@@ -6459,11 +5502,9 @@ very
 5757 pages
 5758 ches.
 5759 bowed
-5760 the
-head
+5760 the\nhead
 5761 it'd
-5762 and
-d
+5762 and\nd
 5763 suspect
 5764 shooting
 5765 sticking
@@ -6480,13 +5521,11 @@ d
 5776 de-g
 5777 de-gn
 5778 persu
-5779 
-det
+5779 \ndet
 5780 Fi
 5781 is.
 5782 ow!
-5783 
-"P
+5783 \n"P
 5784 fish
 5785 prot
 5786 arrass
@@ -6494,8 +5533,7 @@ det
 5788 Alicia
 5789 firework
 5790 gnomes
-5791 
-asked
+5791 \nasked
 5792 king.
 5793 clever
 5794 fant
@@ -6507,18 +5545,15 @@ asked
 5800 ourish
 5801 Flourish
 5802 hates
-5803 
-"And
+5803 \n"And
 5804 inny!
 5805 steam
 5806 watched,
-5807 
-wasn't
+5807 \nwasn't
 5808 reading
 5809 handing
 5810 Things
-5811 
-par
+5811 \npar
 5812 bedside
 5813 closed,
 5814 Restricted
@@ -6541,154 +5576,115 @@ par
 5831 mor
 5832 ids
 5833 ast
-5834 
-doesn't
+5834 \ndoesn't
 5835 thump
 5836 press
 5837 7
-5838 
-
-"He's
+5838 \n\n"He's
 5839 rever
 5840 air,
-5841 
-high
+5841 \nhigh
 5842 ransp
 5843 twisting
 5844 low,
-5845 
-him,
+5845 \nhim,
 5846 cing
 5847 3*
 5848 whispered,
 5849 Patrick's
 5850 hist
-5851 
-hands
-5852 
-
-"Hello,
+5851 \nhands
+5852 \n\n"Hello,
 5853 who,
 5854 orneli
 5855 seriously
-5856 
-remember
+5856 \nremember
 5857 rent
 5858 rot
-5859 
-every
+5859 \nevery
 5860 wol
 5861 arre
 5862 Howler
-5863 a
-m
+5863 a\nm
 5864 delight
 5865 suggest
 5866 till
-5867 
-Wood
+5867 \nWood
 5868 rag
-5869 
-walked
+5869 \nwalked
 5870 snake,
 5871 open-mouthed
-5872 
-teacher
+5872 \nteacher
 5873 him?
 5874 opening
 5875 Office
 5876 ates
-5877 
-Riddle
-5878 to
-see
+5877 \nRiddle
+5878 to\nsee
 5879 died.
 5880 picking
 5881 In
 5882 love
-5883 
-wond
-5884 
-teet
+5883 \nwond
+5884 \nteet
 5885 murder
 5886 "Ex
 5887 planning
 5888 ate.
-5889 
-we're
+5889 \nwe're
 5890 transform
 5891 object
 5892 Diagon
 5893 You've
-5894 
-stopped
+5894 \nstopped
 5895 shrie
-5896 
-still
+5896 \nstill
 5897 dawn
 5898 a!
-5899 
-did
+5899 \ndid
 5900 Filch.
 5901 eyeing
 5902 le-
-5903 
-must
+5903 \nmust
 5904 gloss
 5905 reflect
 5906 angu
 5907 langu
 5908 street.
-5909 
-beneath
-5910 
-YOU
-5911 
-
-"Pre
-5912 the
-li
+5909 \nbeneath
+5910 \nYOU
+5911 \n\n"Pre
+5912 the\nli
 5913 cloak,
 5914 sobb
 5915 rong
-5916 
-saw
+5916 \nsaw
 5917 annah
 5918 Hannah
-5919 
-word
+5919 \nword
 5920 Vernon.
 5921 hand
 5922 Charms
 5923 escaped
 5924 things.
-5925 
-
-"When
+5925 \n\n"When
 5926 bubb
 5927 rating
 5928 scribb
 5929 vers
 5930 underground
-5931 
-
-"Ooo
+5931 \n\n"Ooo
 5932 Hedwig,
 5933 ACK!
 5934 sword,
 5935 closer
-5936 
-
-Lucius
-5937 
-
-"Oh
+5936 \n\nLucius
+5937 \n\n"Oh
 5938 marching
 5939 regret
 5940 creeping
 5941 ice
-5942 had
-
+5942 had\n
 5943 ST
 5944 disappeared
 5945 incred
@@ -6700,12 +5696,9 @@ Lucius
 5951 lessly
 5952 cream
 5953 lunged
-5954 
-other
-5955 
-ru
-5956 
-dou
+5954 \nother
+5955 \nru
+5956 \ndou
 5957 emb
 5958 utter
 5959 BIR
@@ -6720,16 +5713,14 @@ dou
 5968 allowed
 5969 grou
 5970 group
-5971 
-qu
+5971 \nqu
 5972 fifth
 5973 taught
 5974 spellb
 5975 -w
 5976 quoise
 5977 hairy
-5978 
-being
+5978 \nbeing
 5979 infirm
 5980 laughing.
 5981 plan
@@ -6737,9 +5728,7 @@ being
 5983 Aragog,
 5984 mil
 5985 esay
-5986 
-
-"Open
+5986 \n\n"Open
 5987 AN
 5988 fortun
 5989 awkes,
@@ -6754,40 +5743,31 @@ being
 5998 21
 5999 LE
 6000 awake,
-6001 
-
-"Dobby
+6001 \n\n"Dobby
 6002 avoiding
 6003 LY
 6004 tower
 6005 world.
-6006 
-side
+6006 \nside
 6007 jerked
 6008 sneered
 6009 poisonous
 6010 Stand
 6011 somewhat
-6012 
-we've
+6012 \nwe've
 6013 rustling
 6014 Azkaban
-6015 
-Ch
-6016 
-fin
-6017 
-again.
+6015 \nCh
+6016 \nfin
+6017 \nagain.
 6018 Weasleys'
 6019 Before
 6020 ingredi
 6021 erp
-6022 
-exactly
+6022 \nexactly
 6023 onor
 6024 arhound
-6025 
-inside
+6025 \ninside
 6026 Saturday
 6027 backing
 6028 wings
@@ -6797,8 +5777,7 @@ inside
 6032 acmillan
 6033 gid
 6034 rigid
-6035 
-don't
+6035 \ndon't
 6036 series
 6037 panic
 6038 bookshe
@@ -6809,15 +5788,11 @@ don't
 6043 sixteen
 6044 That
 6045 dev
-6046 
-Malfoy,
+6046 \nMalfoy,
 6047 knot
-6048 
-Myrtle
+6048 \nMyrtle
 6049 othes
-6050 
-
-Fawkes
+6050 \n\nFawkes
 6051 alarm
 6052 ved.
 6053 he?
@@ -6825,59 +5800,45 @@ Fawkes
 6055 mel
 6056 ught
 6057 bald
-6058 at
-Harry.
+6058 at\nHarry.
 6059 appre
 6060 hoping
 6061 uc
 6062 wore
 6063 shelf
-6064 
-Fred
+6064 \nFred
 6065 inkling
-6066 
-supp
-6067 an
-un
+6066 \nsupp
+6067 an\nun
 6068 shade
 6069 Hagrid?
 6070 potion.
-6071 the
-door
+6071 the\ndoor
 6072 uished
 6073 Bill
 6074 ied.
-6075 6
-
-
+6075 6\n\n
 6076 ened,
-6077 
-"Remember
+6077 \n"Remember
 6078 decent
 6079 stuck
 6080 ghosts
 6081 Burrow
-6082 if
-you
+6082 if\nyou
 6083 antly
 6084 Thomas,
-6085 of
-f
+6085 of\nf
 6086 innoc
-6087 
-last
+6087 \nlast
 6088 brass
 6089 ering,
 6090 doin'
 6091 chair
 6092 armchair
 6093 survived
-6094 
-tried
+6094 \ntried
 6095 exams
-6096 
-
-12
+6096 \n\n12
 6097 two.
 6098 spite
 6099 -up
@@ -6891,21 +5852,16 @@ tried
 6107 even
 6108 ocking
 6109 photographs
-6110 "
-
-Ginny
+6110 "\n\nGinny
 6111 imagine
 6112 alone.
 6113 acing
 6114 wither
 6115 Argus
 6116 anywhere
-6117 
-won't
-6118 
-along
-6119 
-or
+6117 \nwon't
+6118 \nalong
+6119 \nor
 6120 vinced
 6121 while
 6122 happy.
@@ -6919,19 +5875,16 @@ or
 6130 frowning.
 6131 canceled
 6132 deadly
-6133 
-he'd
+6133 \nhe'd
 6134 inctly
 6135 distinctly
 6136 outed
 6137 sooner
 6138 urry
-6139 
-told
+6139 \ntold
 6140 ounce
 6141 mine
-6142 a
-small
+6142 a\nsmall
 6143 warning
 6144 felt.
 6145 ortunately,
@@ -6952,11 +5905,9 @@ small
 6160 orough
 6161 AG
 6162 -P
-6163 the
-ho
+6163 the\nho
 6164 searching
-6165 
-Moaning
+6165 \nMoaning
 6166 Award
 6167 larg
 6168 excitedly.
@@ -6968,56 +5919,38 @@ Moaning
 6174 ending
 6175 rolling
 6176 music
-6177 
-
-(
+6177 \n\n(
 6178 hour,
 6179 unlocked
 6180 shield
 6181 "You've
-6182 
-
-"Just
-6183 
-watch
-6184 
-followed
+6182 \n\n"Just
+6183 \nwatch
+6184 \nfollowed
 6185 along,
 6186 som
 6187 wrest
-6188 "
-
-"B
+6188 "\n\n"B
 6189 camera.
 6190 killing
 6191 faces
-6192 
-wanted
-6193 
-dangerous
+6192 \nwanted
+6193 \ndangerous
 6194 10
 6195 footstep
 6196 ir
 6197 drawer
 6198 osters
-6199 "
-
-"Right,
+6199 "\n\n"Right,
 6200 band
-6201 
-R
-6202 
-
-8
+6201 \nR
+6202 \n\n8
 6203 tern
 6204 teas
-6205 
-
-"Have
+6205 \n\n"Have
 6206 chocolate
 6207 them?
-6208 Harry
-Potter
+6208 Harry\nPotter
 6209 sprang
 6210 bear
 6211 trembl
@@ -7050,8 +5983,7 @@ Potter
 6238 it;
 6239 shouldn't
 6240 daresay
-6241 and
-t
+6241 and\nt
 6242 dog
 6243 Voyages
 6244 there?
@@ -7071,35 +6003,25 @@ t
 6258 asking
 6259 dwarf,
 6260 frying
-6261 -"
-
-"No
-6262 
-It
+6261 -"\n\n"No
+6262 \nIt
 6263 Now,
 6264 cheer
 6265 Norris.
 6266 examining
-6267 they
-had
-6268 
-good
-6269 "
-
-"So
+6267 they\nhad
+6268 \ngood
+6269 "\n\n"So
 6270 other,
 6271 good-bye
-6272 "
-S
+6272 "\nS
 6273 urgently.
 6274 eptember
 6275 Ghouls
-6276 
-Weasley's
+6276 \nWeasley's
 6277 stars
 6278 tunnel.
-6279 
-reach
+6279 \nreach
 6280 erely
 6281 glinting
 6282 sock,
@@ -7116,10 +6038,8 @@ reach
 6293 dragged
 6294 jerking
 6295 last.
-6296 had
-never
-6297 
-unt
+6296 had\nnever
+6297 \nunt
 6298 elting
 6299 thumb
 6300 vegetable
@@ -7127,11 +6047,8 @@ unt
 6302 lacew
 6303 ernon,
 6304 sentence
-6305 
-
-Uncle
-6306 
-dro
+6305 \n\nUncle
+6306 \ndro
 6307 IT
 6308 needs
 6309 short,
@@ -7146,11 +6063,8 @@ dro
 6318 ulf
 6319 raise
 6320 answer
-6321 
-
-*10
-6322 of
-Slytherin
+6321 \n\n*10
+6322 of\nSlytherin
 6323 men
 6324 grew
 6325 fried
@@ -7159,8 +6073,7 @@ Slytherin
 6328 dam
 6329 finished.
 6330 it,
-6331 
-pale
+6331 \npale
 6332 deliver
 6333 welcome
 6334 We're
@@ -7176,8 +6089,7 @@ pale
 6344 twice
 6345 nervously.
 6346 heard,
-6347 was
-sure
+6347 was\nsure
 6348 waste
 6349 hes.
 6350 immediately
@@ -7186,28 +6098,23 @@ sure
 6353 connect
 6354 fed
 6355 Oliver
-6356 
-going
+6356 \ngoing
 6357 swinging
 6358 acting
 6359 on!
 6360 listened
 6361 aughter.
-6362 "
-
-"I've
+6362 "\n\n"I've
 6363 biting
 6364 artment,
 6365 roots
 6366 More
 6367 wizard's
 6368 ie,
-6369 at
-Hogwart
+6369 at\nHogwart
 6370 umpled
 6371 erable
-6372 
-black
+6372 \nblack
 6373 valu
 6374 valuable
 6375 legs,
@@ -7220,9 +6127,7 @@ black
 6382 folded
 6383 Galle
 6384 monster,
-6385 
-
-Madam
+6385 \n\nMadam
 6386 stayed
 6387 -cold
 6388 black,
@@ -7233,18 +6138,11 @@ Madam
 6393 "What's
 6394 Willow
 6395 chestra
-6396 "
-
-"Yeah,
-6397 
-
-"Because
+6396 "\n\n"Yeah,
+6397 \n\n"Because
 6398 flick
-6399 
-past
-6400 "
-
-"M
+6399 \npast
+6400 "\n\n"M
 6401 "We're
 6402 Hat,
 6403 thought,
@@ -7252,14 +6150,10 @@ past
 6405 rope
 6406 spare
 6407 direction.
-6408 
-kn
-6409 
-ac
+6408 \nkn
+6409 \nac
 6410 pile
-6411 
-
-"Do
+6411 \n\n"Do
 6412 clouds
 6413 up?
 6414 miles
@@ -7280,8 +6174,7 @@ ac
 6429 bad,
 6430 apt
 6431 forward.
-6432 
-"That
+6432 \n"That
 6433 ".
 6434 Severus,
 6435 feast,
@@ -7291,9 +6184,7 @@ ac
 6439 Seamus.
 6440 pincers
 6441 nearer,
-6442 
-
-Wood
+6442 \n\nWood
 6443 corners
 6444 alive,
 6445 matter?
@@ -7306,8 +6197,7 @@ Wood
 6452 facing
 6453 -w
 6454 wizards,
-6455 a
-d
+6455 a\nd
 6456 whisper.
 6457 George's
 6458 teap
@@ -7319,34 +6209,26 @@ d
 6464 shifting
 6465 ph
 6466 ordinary
-6467 
-gr
+6467 \ngr
 6468 teeth.
 6469 launched
 6470 IS
-6471 
-
-*29
-6472 "
-They
+6471 \n\n*29
+6472 "\nThey
 6473 blasted
-6474 of
-his
+6474 of\nhis
 6475 times,
 6476 Have
 6477 greeted
 6478 scru
-6479 
-
-*33
+6479 \n\n*33
 6480 blame
 6481 accompanied
 6482 sweater
 6483 tapped
 6484 answ
 6485 leading
-6486 
-getting
+6486 \ngetting
 6487 sandwic
 6488 secrets
 6489 aved
@@ -7362,29 +6244,24 @@ getting
 6499 chill
 6500 Headmaster,
 6501 muddy
-6502 the
-M
+6502 the\nM
 6503 sign,
-6504 
-loud
+6504 \nloud
 6505 private
 6506 first,
 6507 pause
 6508 students.
 6509 drenched
 6510 stood,
-6511 he
-heard
+6511 he\nheard
 6512 Parseltongue.
-6513 
-hat
+6513 \nhat
 6514 imag
 6515 transp
 6516 sneaked
 6517 ety
 6518 tipping
-6519 her
-
+6519 her\n
 6520 wandered
 6521 company
 6522 asper
@@ -7396,19 +6273,16 @@ hat
 6528 uft
 6529 tuft
 6530 ish,
-6531 
-warm
+6531 \nwarm
 6532 beckon
 6533 Misuse
 6534 played
-6535 
-che
+6535 \nche
 6536 ball
 6537 Several
 6538 goodness
 6539 story,
-6540 
-taken
+6540 \ntaken
 6541 pointing.
 6542 embod
 6543 omework
@@ -7425,18 +6299,14 @@ taken
 6554 stuff.
 6555 sharply
 6556 tart
-6557 
-hand,
+6557 \nhand,
 6558 ha
-6559 
-
-"But,
+6559 \n\n"But,
 6560 shed
 6561 Artif
 6562 Artifact
 6563 Mudbloods
-6564 
-rules
+6564 \nrules
 6565 windows,
 6566 arrived,
 6567 Bludg
@@ -7451,21 +6321,17 @@ rules
 6576 least,
 6577 gasped
 6578 reluct
-6579 
-clean
+6579 \nclean
 6580 streaking
-6581 
-already
+6581 \nalready
 6582 compost
 6583 shelves
 6584 TS
 6585 uttering
 6586 helpings
-6587 
-long,
+6587 \nlong,
 6588 bask
-6589 
-talk
+6589 \ntalk
 6590 bright,
 6591 EC
 6592 owering
@@ -7482,31 +6348,22 @@ talk
 6603 rumors
 6604 "You'd
 6605 amed,
-6606 on
-t
+6606 on\nt
 6607 learn
 6608 awake.
 6609 nothing,
 6610 panick
 6611 icious
 6612 AND
-6613 
-
-
-
+6613 \n\n\n
 6614 minute,
-6615 
-"It's
+6615 \n"It's
 6616 shimm
-6617 
-Ron's
+6617 \nRon's
 6618 ignore
 6619 bomb
-6620 
-ext
-6621 "
-
-"Yes,
+6620 \next
+6621 "\n\n"Yes,
 6622 struck,
 6623 8
 6624 furiously,
@@ -7519,30 +6376,22 @@ ext
 6631 UIR
 6632 QUIR
 6633 Book
-6634 -"
-
-"We
+6634 -"\n\n"We
 6635 case
 6636 -moon
-6637 Professor
-McGonagall.
+6637 Professor\nMcGonagall.
 6638 ridicul
-6639 and
-start
-6640 
-
-*5
+6639 and\nstart
+6640 \n\n*5
 6641 ankles
 6642 trouble,
-6643 
-hor
+6643 \nhor
 6644 shop.
 6645 emerged,
 6646 yard,
 6647 nesday
 6648 Love
-6649 to
-t
+6649 to\nt
 6650 rounded
 6651 DI
 6652 rie
@@ -7555,28 +6404,22 @@ t
 6659 headmaster,
 6660 knuck
 6661 "Now,
-6662 the
-windshield
+6662 the\nwindshield
 6663 Mar
 6664 attic
 6665 a-
 6666 Moste
 6667 glimp
 6668 weap
-6669 
-
-"Ginny,
+6669 \n\n"Ginny,
 6670 thinking,
 6671 rewed
-6672 the
-mar
-6673 
-contin
+6672 the\nmar
+6673 \ncontin
 6674 ently.
 6675 painfully
 6676 horiz
-6677 
-tre
+6677 \ntre
 6678 pri
 6679 word,
 6680 opsided
@@ -7588,38 +6431,29 @@ tre
 6686 meas
 6687 while,
 6688 aky
-6689 and
-st
+6689 and\nst
 6690 bit
 6691 attacks,
 6692 Frid
 6693 gasped.
 6694 "What're
 6695 elf's
-6696 to
-p
+6696 to\np
 6697 cursed
-6698 -"
-
-Hagrid
+6698 -"\n\nHagrid
 6699 hoarsely,
 6700 forgot.
 6701 "t
 6702 milk
-6703 
-
-"We'd
+6703 \n\n"We'd
 6704 cage,
 6705 glist
 6706 vib
 6707 Mum!
 6708 clutched
-6709 head
-and
-6710 the
-sub
-6711 the
-subject
+6709 head\nand
+6710 the\nsub
+6711 the\nsubject
 6712 gobl
 6713 poured
 6714 anut
@@ -7629,15 +6463,12 @@ subject
 6718 Minister
 6719 thanks,
 6720 raised,
-6721 he
-said
+6721 he\nsaid
 6722 "Riddle
-6723 was
-sh
+6723 was\nsh
 6724 page.
 6725 swarming
-6726 
-Hermione's
+6726 \nHermione's
 6727 whom
 6728 ented
 6729 breathlessly.
@@ -7653,21 +6484,14 @@ Hermione's
 6739 ske
 6740 dangerous.
 6741 gentlemen,
-6742 
-
-"As
-6743 "
-
-P
+6742 \n\n"As
+6743 "\n\nP
 6744 reci
 6745 homework
 6746 will,
 6747 sive
-6748 Crabbe
-and
-6749 
-
-"Look
+6748 Crabbe\nand
+6749 \n\n"Look
 6750 rounded
 6751 squeak
 6752 birthday,
@@ -7680,50 +6504,40 @@ and
 6759 Jun
 6760 coughed
 6761 wiped
-6762 
-Even
+6762 \nEven
 6763 shocked.
 6764 ings.
 6765 ulfill
 6766 AY
 6767 omed
-6768 
-Nearly
+6768 \nNearly
 6769 carefully,
 6770 ages.
-6771 
-unpleasant
+6771 \nunpleasant
 6772 Spellot
 6773 sword.
 6774 Mrs.
 6775 so.
 6776 flu
-6777 
-
-Not
+6777 \n\nNot
 6778 ingredients.
 6779 Solut
 6780 ended
-6781 
-my
+6781 \nmy
 6782 needing
 6783 rout
-6784 
-heir
-6785 Slytherin's
-heir
+6784 \nheir
+6785 Slytherin's\nheir
 6786 beat
 6787 Snitch.
 6788 Ad
 6789 rotection
 6790 ial
-6791 Two
-Th
+6791 Two\nTh
 6792 ompletely
 6793 Mandrak
 6794 darker
-6795 his
-wife
+6795 his\nwife
 6796 NC
 6797 Sp
 6798 GHT
@@ -7736,26 +6550,21 @@ wife
 6805 Houses
 6806 usually
 6807 him;
-6808 Two
-Thousand
+6808 Two\nThousand
 6809 Hagrid's,
 6810 countless
 6811 fulfill
-6812 
-
-"What're
+6812 \n\n"What're
 6813 desperately,
 6814 stiffly.
 6815 much.
 6816 flames
-6817 Harry
-saw
+6817 Harry\nsaw
 6818 knees.
 6819 cannot
 6820 reply.
 6821 pit
-6822 looked
-at
+6822 looked\nat
 6823 aston
 6824 astonish
 6825 eah
@@ -7766,20 +6575,15 @@ at
 6830 flooding
 6831 blaze
 6832 "Honestly,
-6833 Harry
-could
-6834 
-
-"She
+6833 Harry\ncould
+6834 \n\n"She
 6835 sneer
 6836 center
-6837 
-Peeves
+6837 \nPeeves
 6838 paused,
 6839 died,
 6840 uty
-6841 He
-was
+6841 He\nwas
 6842 mud.
 6843 swelled
 6844 heard.
@@ -7793,12 +6597,10 @@ was
 6852 lasted
 6853 advice
 6854 trying,
-6855 
-"They
+6855 \n"They
 6856 speak,
 6857 thinking.
-6858 
-"How
+6858 \n"How
 6859 jumping
 6860 jump.
 6861 stances
@@ -7807,9 +6609,7 @@ was
 6864 izzling
 6865 squashed
 6866 squinted
-6867 
-
-"It'll
+6867 \n\n"It'll
 6868 rush
 6869 andeli
 6870 andelier
@@ -7824,8 +6624,7 @@ was
 6879 stage
 6880 dreadful
 6881 Trying
-6882 "
-He
+6882 "\nHe
 6883 field.
 6884 red.
 6885 useless
@@ -7834,9 +6633,7 @@ He
 6888 Its
 6889 difficult.
 6890 cially
-6891 
-
-By
+6891 \n\nBy
 6892 anyway?
 6893 fully
 6894 tripping
@@ -7847,57 +6644,42 @@ By
 6899 remove
 6900 open-mouthed,
 6901 pelting
-6902 spot
-where
+6902 spot\nwhere
 6903 hearty
 6904 eekly
 6905 eekly's
 6906 Weekly's
-6907 
-"If
+6907 \n"If
 6908 aud
 6909 fingernails
 6910 called,
 6911 outta
 6912 Nick!
-6913 
-right,
+6913 \nright,
 6914 ashes.
-6915 the
-marble
-6916 
-
-"Can't
+6915 the\nmarble
+6916 \n\n"Can't
 6917 big,
 6918 when,
 6919 bound
 6920 chanted
 6921 sembled
 6922 candles,
-6923 
-
-All
+6923 \n\nAll
 6924 cloud,
 6925 clever,
-6926 she
-said
+6926 she\nsaid
 6927 position
 6928 gaped
 6929 rogue
-6930 to
-look
+6930 to\nlook
 6931 motionless
 6932 turns
-6933 
-coming
+6933 \ncoming
 6934 fa
 6935 "Let
-6936 "
-
-At
-6937 
-
-"Maybe
+6936 "\n\nAt
+6937 \n\n"Maybe
 6938 attacker
 6939 taller
 6940 Hufflepuff,
@@ -7913,18 +6695,13 @@ At
 6950 though?
 6951 wash
 6952 falling,
-6953 
-shoulder.
-6954 
-dra
+6953 \nshoulder.
+6954 \ndra
 6955 quietly.
 6956 what're
-6957 
-
-Several
+6957 \n\nSeveral
 6958 repl
-6959 
-Hogwarts
+6959 \nHogwarts
 6960 plunged
 6961 wizard.
 6962 checking
@@ -7942,8 +6719,7 @@ Hogwarts
 6974 vious
 6975 quarter
 6976 Bulstrode's
-6977 back
-into
+6977 back\ninto
 6978 redit
 6979 uggage
 6980 unny
@@ -7953,11 +6729,9 @@ into
 6984 chandelier
 6985 ury.
 6986 Myrtle!
-6987 
-stud
+6987 \nstud
 6988 Longbottom's
-6989 
-"My
+6989 \n"My
 6990 -time
 6991 forward;
 6992 oily
@@ -7968,14 +6742,10 @@ stud
 6997 spectacles.
 6998 Warlock
 6999 blinked.
-7000 
-
-"Hang
+7000 \n\n"Hang
 7001 darted
 7002 amazed.
-7003 "
-
-"As
+7003 "\n\n"As
 7004 Borgin.
 7005 boy!
 7006 stuffing
@@ -7987,34 +6757,27 @@ stud
 7012 shock,
 7013 passed.
 7014 ose.
-7015 
-both
+7015 \nboth
 7016 Let
 7017 understood
 7018 darkly.
 7019 pounding
-7020 about
-the
+7020 about\nthe
 7021 snort
 7022 horse
-7023 into
-her
+7023 into\nher
 7024 shop,
-7025 a
-n
+7025 a\nn
 7026 hing.
 7027 Quidditch.
-7028 
-"Not
+7028 \n"Not
 7029 uggles
 7030 parchment,
 7031 broomstick.
 7032 lump
 7033 uly
-7034 
-"b
-7035 
-"because
+7034 \n"b
+7035 \n"because
 7036 ucking
 7037 study
 7038 bewitched
@@ -8022,8 +6785,7 @@ n
 7040 haust
 7041 attention
 7042 sacked
-7043 
-"Come
+7043 \n"Come
 7044 Voldemort,
 7045 piping
 7046 high-p
@@ -8033,28 +6795,20 @@ n
 7050 torch
 7051 bulging
 7052 thing.
-7053 
-
-Gilderoy
+7053 \n\nGilderoy
 7054 spun
 7055 heard
 7056 page,
 7057 smirked
-7058 "
-
-"It's
+7058 "\n\n"It's
 7059 pudding.
-7060 
-
-"Yeh
+7060 \n\n"Yeh
 7061 Y'S
 7062 ese
 7063 don'
 7064 platform.
 7065 road
-7066 E
-
-THE
+7066 E\n\nTHE
 7067 washed
 7068 Mer
 7069 acking
@@ -8062,28 +6816,22 @@ THE
 7071 cop
 7072 plants
 7073 elf.
-7074 from
-the
+7074 from\nthe
 7075 continued,
-7076 RR		
+7076 RR\t\t
 7077 activit
-7078 the
-way
+7078 the\nway
 7079 this;
-7080 and
-George
+7080 and\nGeorge
 7081 sorcerer
 7082 therefore
 7083 fighting
 7084 brandishing
 7085 couple
 7086 "Because
-7087 
-
-"In
+7087 \n\n"In
 7088 someone,
-7089 
-power
+7089 \npower
 7090 Oh,
 7091 require
 7092 gulped.
@@ -8099,14 +6847,12 @@ power
 7102 solved
 7103 broomsticks
 7104 ns
-7105 Harry
-had
+7105 Harry\nhad
 7106 tergeist
 7107 eggs.
 7108 mysterious
 7109 loomed
-7110 the
-wall
+7110 the\nwall
 7111 hollow,
 7112 windows.
 7113 treated
@@ -8127,46 +6873,34 @@ wall
 7128 impatiently,
 7129 word.
 7130 telephone
-7131 
-"I'll
-7132 to
-l
+7131 \n"I'll
+7132 to\nl
 7133 through.
 7134 irritably.
-7135 -"
-
-"O
+7135 -"\n\n"O
 7136 Right
 7137 tering,
 7138 'y
 7139 metal
 7140 Four
-7141 
-pumpkin
+7141 \npumpkin
 7142 thundered
-7143 3*
-
-
+7143 3*\n\n
 7144 built
 7145 vacation
 7146 read,
 7147 lest
 7148 noticing
 7149 failed
-7150 
-
-"Pass
+7150 \n\n"Pass
 7151 player
 7152 truly
 7153 happened,
 7154 anyway.
 7155 whip
-7156 the
-bathroom
+7156 the\nbathroom
 7157 velve
-7158 
-
-".
+7158 \n\n".
 7159 Forbidden
 7160 booked
 7161 suspiciously.
@@ -8181,27 +6915,20 @@ bathroom
 7170 uncle
 7171 mind.
 7172 one!
-7173 I
-was
-7174 sat
-down
+7173 I\nwas
+7174 sat\ndown
 7175 popp
 7176 Petunia.
 7177 far,
 7178 Seeker,
-7179 
-
-Before
-7180 
-
-Harry's
+7179 \n\nBefore
+7180 \n\nHarry's
 7181 rage.
 7182 finished,
 7183 thundering
 7184 Myrtle?
 7185 ful.
-7186 
-sitting
+7186 \nsitting
 7187 foul,
 7188 "Is
 7189 pan.
@@ -8212,40 +6939,29 @@ sitting
 7194 HAT
 7195 polished
 7196 tired,
-7197 the
-tre
+7197 the\ntre
 7198 slipping
 7199 offering
-7200 
-
-An
+7200 \n\nAn
 7201 walls,
 7202 dashboard.
 7203 uffing
 7204 RE
-7205 
-
-Three
+7205 \n\nThree
 7206 chest.
 7207 deepest
-7208 
-When
-7209 
-"But
-7210 
-calm
+7208 \nWhen
+7209 \n"But
+7210 \ncalm
 7211 present,
 7212 angry.
-7213 
-come
+7213 \ncome
 7214 scrubbing
-7215 to
-f
+7215 to\nf
 7216 -foot
 7217 -footed
 7218 ounge
-7219 
-enormous
+7219 \nenormous
 7220 drip
 7221 hat.
 7222 Vernon,
@@ -8255,25 +6971,19 @@ enormous
 7226 creaking
 7227 shouting
 7228 ffe
-7229 
-cr
+7229 \ncr
 7230 met.
 7231 ume
 7232 shapes
-7233 
-huge
-7234 with
-f
+7233 \nhuge
+7234 with\nf
 7235 etak
 7236 team.
-7237 "
-
-"I'll
+7237 "\n\n"I'll
 7238 sniff
 7239 disgust.
 7240 "You're
-7241 
-before.
+7241 \nbefore.
 7242 serve
 7243 upboard
 7244 elf,
@@ -8282,14 +6992,10 @@ before.
 7247 photograp
 7248 fret
 7249 thoughtfully.
-7250 but
-he
+7250 but\nhe
 7251 urpl
-7252 
-
-What
-7253 
-happ
+7252 \n\nWhat
+7253 \nhapp
 7254 rothed
 7255 frothed
 7256 hissing
@@ -8304,12 +7010,8 @@ happ
 7265 say.
 7266 "Expell
 7267 identical
-7268 
-
-"'
-7269 
-
-"Harry!
+7268 \n\n"'
+7269 \n\n"Harry!
 7270 ossibly
 7271 lab
 7272 celebr
@@ -8323,33 +7025,23 @@ happ
 7280 enthusi
 7281 book,
 7282 oops
-7283 s
-on
+7283 s\non
 7284 Dursleys.
 7285 Bludgers
 7286 Cour
 7287 irritable
-7288 
-again,
+7288 \nagain,
 7289 soared
-7290 
-bit
-7291 to
-have
+7290 \nbit
+7291 to\nhave
 7292 cise
 7293 talk.
-7294 "
-
-So
+7294 "\n\nSo
 7295 Sh
 7296 heaved
-7297 
-too,
-7298 a
-second
-7299 "
-
-L
+7297 \ntoo,
+7298 a\nsecond
+7299 "\n\nL
 7300 doubled
 7301 useful
 7302 mies
@@ -8359,20 +7051,16 @@ L
 7306 servant
 7307 ',
 7308 ished.
-7309 
-
-"On
+7309 \n\n"On
 7310 appeared,
-7311 
-Hermione.
+7311 \nHermione.
 7312 ite,
 7313 prefect.
 7314 out?
 7315 Fudge.
 7316 ook.
 7317 dashing
-7318 his
-head
+7318 his\nhead
 7319 overhead,
 7320 year?
 7321 bout
@@ -8385,8 +7073,7 @@ head
 7328 ructions
 7329 ward
 7330 sky.
-7331 
-inc
+7331 \ninc
 7332 alley
 7333 fine,
 7334 evening,
@@ -8400,8 +7087,7 @@ inc
 7342 WL
 7343 slope,
 7344 hank
-7345 
-mind
+7345 \nmind
 7346 -fac
 7347 sell
 7348 asleep,
@@ -8412,17 +7098,13 @@ mind
 7353 ading
 7354 lee
 7355 overed
-7356 "
-
-"O
+7356 "\n\n"O
 7357 _
 7358 atically
 7359 Neville's
 7360 -size
-7361 
-Goyle
-7362 
-hold
+7361 \nGoyle
+7362 \nhold
 7363 ash
 7364 past,
 7365 umbled,
@@ -8431,14 +7113,12 @@ hold
 7368 immed
 7369 ational
 7370 gamekeeper,
-7371 
-noticed
+7371 \nnoticed
 7372 ater,
 7373 tooth
 7374 "Wh
 7375 Gilderoy,
-7376 their
-f
+7376 their\nf
 7377 rubber
 7378 isk.
 7379 aff
@@ -8448,19 +7128,14 @@ f
 7383 hurry.
 7384 cealed
 7385 lder
-7386 -"
-
-W
+7386 -"\n\nW
 7387 ter.
 7388 Solution
 7389 ha,
 7390 while,
-7391 
-
-*28
+7391 \n\n*28
 7392 Hogwarts?
-7393 
-across
+7393 \nacross
 7394 ate,
 7395 plump
 7396 whimp
@@ -8469,30 +7144,20 @@ across
 7399 onsense,
 7400 risk
 7401 Draught
-7402 
-
--
-7403 and
-g
+7402 \n\n-
+7403 and\ng
 7404 schedule
 7405 bang,
 7406 finish
-7407 
-until
+7407 \nuntil
 7408 missing
 7409 golf
 7410 edic
-7411 
-
-"Is
+7411 \n\n"Is
 7412 retched
 7413 stop,
-7414 -"
-
-"Oh,
-7415 
-
-"That,
+7414 -"\n\n"Oh,
+7415 \n\n"That,
 7416 business,
 7417 bal
 7418 andon
@@ -8504,29 +7169,22 @@ until
 7424 T.
 7425 amazem
 7426 dent
-7427 "
-
-.
+7427 "\n\n.
 7428 "d
 7429 fists
 7430 ames.
 7431 improved
-7432 
-
-*23
+7432 \n\n*23
 7433 acl
 7434 rubbed
 7435 gel
 7436 ime.
 7437 armed
 7438 refect
-7439 
-voice.
-7440 
-Madam
+7439 \nvoice.
+7440 \nMadam
 7441 Ru
-7442 
-kept
+7442 \nkept
 7443 course.
 7444 Nick.
 7445 knuckles
@@ -8543,16 +7201,12 @@ kept
 7456 disarm
 7457 welling
 7458 considered
-7459 
-
-"Wait
+7459 \n\n"Wait
 7460 withered
 7461 decor
 7462 eave
 7463 valentine
-7464 
-
-"Right,
+7464 \n\n"Right,
 7465 -Smi
 7466 -Smile
 7467 14
@@ -8560,8 +7214,7 @@ kept
 7469 rapid
 7470 reas
 7471 m.
-7472 
-green
+7472 \ngreen
 7473 valiant
 7474 medd
 7475 murmured,
@@ -8571,15 +7224,11 @@ green
 7479 jerk
 7480 warlock
 7481 ordinary
-7482 
-"E
-7483 
-Dumbledore.
+7482 \n"E
+7483 \nDumbledore.
 7484 inside,
 7485 half-
-7486 1
-
-
+7486 1\n\n
 7487 natur
 7488 Something
 7489 Dueling
@@ -8590,40 +7239,29 @@ Dumbledore.
 7494 outline
 7495 cough
 7496 acted
-7497 to
-
+7497 to\n
 7498 athetic
 7499 innocent.
 7500 sy
-7501 
-
-"Precise
+7501 \n\n"Precise
 7502 drown
 7503 drowned
 7504 sou
-7505 
-
-Then,
+7505 \n\nThen,
 7506 lesh-
 7507 loop
-7508 
-belie
-7509 and
-cl
+7508 \nbelie
+7509 and\ncl
 7510 midnight
 7511 agreed.
-7512 
-
-"Okay,
-7513 
-scar
+7512 \n\n"Okay,
+7513 \nscar
 7514 glistening
 7515 owl,
 7516 bow
 7517 careful
 7518 happily.
-7519 
-house
+7519 \nhouse
 7520 list,
 7521 bookshel
 7522 drift
@@ -8642,9 +7280,7 @@ house
 7535 settled
 7536 iest
 7537 hard,
-7538 
-
-Y
+7538 \n\nY
 7539 fireplace
 7540 Banshee
 7541 wo
@@ -8665,9 +7301,7 @@ Y
 7556 nice,
 7557 curled
 7558 guessed
-7559 
-
-"She's
+7559 \n\n"She's
 7560 ries
 7561 handle
 7562 chest
@@ -8682,30 +7316,23 @@ Y
 7571 who'd
 7572 gigg
 7573 future,
-7574 
-"F
+7574 \n"F
 7575 Ancient
 7576 interrupted
-7577 of
-their
-7578 
-Draco
+7577 of\ntheir
+7578 \nDraco
 7579 smoot
 7580 veins
-7581 Ron
-and
-7582 "
-It
+7581 Ron\nand
+7582 "\nIt
 7583 web
 7584 lacewings
 7585 No,
 7586 clamped
 7587 ilence!
 7588 soul
-7589 
-bathroom
-7590 Myrtle's
-bathroom
+7589 \nbathroom
+7590 Myrtle's\nbathroom
 7591 uel
 7592 Ron?
 7593 ragged
@@ -8715,37 +7342,30 @@ bathroom
 7597 ck.
 7598 "you
 7599 Potion,
-7600 the
-hospital
+7600 the\nhospital
 7601 answering
 7602 storm
 7603 daz
 7604 confidence
-7605 
-expression
+7605 \nexpression
 7606 ce.
 7607 cutting
 7608 Hooch's
 7609 "Maybe
 7610 temp
 7611 repeat
-7612 
-work
+7612 \nwork
 7613 ripping
 7614 BIRD!
 7615 unlike
 7616 assistant
-7617 
-
-and
+7617 \n\nand
 7618 sounding
-7619 -"
-"S
+7619 -"\n"S
 7620 blundered
 7621 train?
 7622 forest,
-7623 was
-a
+7623 was\na
 7624 Draco's
 7625 ossible
 7626 6
@@ -8755,8 +7375,7 @@ a
 7630 dueling
 7631 owly
 7632 excellent
-7633 
-old
+7633 \nold
 7634 unnatur
 7635 acc
 7636 SME
@@ -8766,68 +7385,52 @@ old
 7640 exist.
 7641 wings,
 7642 crumpled
-7643 
-
-"Professor,
+7643 \n\n"Professor,
 7644 shabby
 7645 caretak
 7646 of,
 7647 carved
-7648 "
-
-"Dobby
+7648 "\n\n"Dobby
 7649 icy
 7650 coursing
 7651 ranged
-7652 
-furious
+7652 \nfurious
 7653 checked
 7654 ateway
 7655 truth
 7656 Standard
 7657 En
 7658 protect
-7659 
-
-"Did
+7659 \n\n"Did
 7660 letters.
 7661 appy
 7662 iven
 7663 Only
 7664 nobody's
-7665 
-
-3
+7665 \n\n3
 7666 clouds.
 7667 nake
-7668 
-without
+7668 \nwithout
 7669 wooll
 7670 locker
 7671 magic,
 7672 vibrating
 7673 hide
-7674 
-staring
+7674 \nstaring
 7675 grass.
 7676 black-and
 7677 rong,
 7678 disturbed
 7679 muttering,
-7680 
-too.
+7680 \ntoo.
 7681 station
 7682 careful,
-7683 "
-And
+7683 "\nAnd
 7684 Macmillan
 7685 stadium.
-7686 -"
-
-"M
+7686 -"\n\n"M
 7687 foot,
-7688 
-".
+7688 \n".
 7689 shrugg
 7690 elb
 7691 cowering
@@ -8837,19 +7440,15 @@ And
 7695 high-pitched
 7696 loding
 7697 econd
-7698 
-explain
-7699 
-
-"Hermione,
+7698 \nexplain
+7699 \n\n"Hermione,
 7700 wavy
 7701 dissol
 7702 om,
 7703 afterward
 7704 board,
 7705 three,
-7706 was
-
+7706 was\n
 7707 human.
 7708 sensation
 7709 Surely
@@ -8857,28 +7456,22 @@ explain
 7711 plenty
 7712 fru
 7713 breathed.
-7714 
-Gadding
+7714 \nGadding
 7715 umb
 7716 Pomfrey,
 7717 subd
 7718 decis
-7719 
-mis
-7720 
-finish
+7719 \nmis
+7720 \nfinish
 7721 orns
 7722 lung
-7723 
-pointed
-7724 
-sign
+7723 \npointed
+7724 \nsign
 7725 sizzling
 7726 fantastic
 7727 Percy's
 7728 shaken
-7729 ing
-his
+7729 ing\nhis
 7730 haunt
 7731 oad
 7732 expanded
@@ -8887,12 +7480,9 @@ his
 7735 je
 7736 closet
 7737 Troll
-7738 and
-p
+7738 and\np
 7739 autom
-7740 -"
-
-"It
+7740 -"\n\n"It
 7741 y;
 7742 mat
 7743 Arm
@@ -8900,27 +7490,21 @@ p
 7745 blushing
 7746 mother's
 7747 aclav
-7748 
-Ron.
+7748 \nRon.
 7749 "U
-7750 
-In
+7750 \nIn
 7751 steaming
 7752 rat
 7753 ake.
 7754 ations,
-7755 
-need
+7755 \nneed
 7756 gathered
 7757 leec
-7758 the
-corridor
+7758 the\ncorridor
 7759 raveling
-7760 
-mention
+7760 \nmention
 7761 mopped
-7762 of
-w
+7762 of\nw
 7763 duel
 7764 ping
 7765 spitting
@@ -8934,23 +7518,18 @@ w
 7773 Nick's
 7774 wasting
 7775 apparently
-7776 
-seized
+7776 \nseized
 7777 -great
 7778 beam
-7779 
-standing
+7779 \nstanding
 7780 lightly
 7781 ric
 7782 explaining
 7783 what,
 7784 Act
 7785 photos,
-7786 -"
-
-"Y
-7787 the
-other
+7786 -"\n\n"Y
+7787 the\nother
 7788 crackling
 7789 arrest
 7790 Very
@@ -8960,18 +7539,14 @@ other
 7794 wizard,
 7795 victim
 7796 roared.
-7797 -
-bl
+7797 -\nbl
 7798 thro
 7799 clattering
-7800 
-pushed
-7801 who
-was
+7800 \npushed
+7801 who\nwas
 7802 embarrass
 7803 did.
-7804 
-"M
+7804 \n"M
 7805 tearing
 7806 crack,
 7807 dying
@@ -8985,30 +7560,23 @@ was
 7815 be,
 7816 Unbeliev
 7817 hamm
-7818 
-backward
+7818 \nbackward
 7819 smirking
 7820 introduce
 7821 rows.
-7822 
-new
+7822 \nnew
 7823 -t
 7824 magine
-7825 
-students
-7826 
-deal
-7827 a
-
-
+7825 \nstudents
+7826 \ndeal
+7827 a\n\n
 7828 inist
 7829 teen
 7830 Crabbe,
 7831 gripped
 7832 Special
 7833 ues.
-7834 
-moment,
+7834 \nmoment,
 7835 beckoned
 7836 bes
 7837 unk,
@@ -9020,54 +7588,38 @@ moment,
 7843 robe
 7844 true,
 7845 groaned.
-7846 out
-of
+7846 out\nof
 7847 fir
 7848 backfir
 7849 bend
-7850 
-near
-7851 
-dinner.
+7850 \nnear
+7851 \ndinner.
 7852 ods
 7853 trail
 7854 disbelie
-7855 
-closing
+7855 \nclosing
 7856 goble
-7857 
-most
+7857 \nmost
 7858 eyebrows
-7859 
-
-f
-7860 
-perm
+7859 \n\nf
+7860 \nperm
 7861 asting
 7862 obbled
-7863 
--
+7863 \n-
 7864 squeezing
-7865 Myrtle's
-bathroom.
+7865 Myrtle's\nbathroom.
 7866 FAT
 7867 could
-7868 
-arm
+7868 \narm
 7869 hrough
-7870 
-
-"Al
+7870 \n\n"Al
 7871 abulous
-7872 the
-Slytherin
+7872 the\nSlytherin
 7873 embodied
 7874 mug
-7875 
-spl
+7875 \nspl
 7876 domed
-7877 
-	
+7877 \n\t
 7878 Fang's
 7879 sandwiches
 7880 snap
@@ -9082,29 +7634,20 @@ spl
 7889 splinter
 7890 26
 7891 out-of
-7892 
-eyes
+7892 \neyes
 7893 cabb
 7894 indeed
 7895 stole
 7896 WA
-7897 
-
-"Sir
+7897 \n\n"Sir
 7898 shifted
 7899 born,
-7900 "
-
-Ron's
-7901 
-Voldemort
+7900 "\n\nRon's
+7901 \nVoldemort
 7902 ously,
 7903 slang
-7904 
-knock
-7905 
-
-"Kill
+7904 \nknock
+7905 \n\n"Kill
 7906 laz
 7907 ped
 7908 teachers,
@@ -9114,28 +7657,20 @@ knock
 7912 gen
 7913 soon,
 7914 Yet
-7915 
-Muggle-born
+7915 \nMuggle-born
 7916 tar
 7917 scowl
 7918 although
-7919 "
-
-Wood
+7919 "\n\nWood
 7920 lesson.
-7921 
-onto
+7921 \nonto
 7922 Gl
 7923 spend
 7924 evidence
-7925 
-wind
-7926 
-window
+7925 \nwind
+7926 \nwindow
 7927 SE
-7928 "
-
-"Not
+7928 "\n\n"Not
 7929 expect
 7930 time!
 7931 surrounded
@@ -9145,8 +7680,7 @@ window
 7935 twig
 7936 stretching
 7937 prun
-7938 Hedwig's
-c
+7938 Hedwig's\nc
 7939 dressed
 7940 mirror.
 7941 nap
@@ -9154,31 +7688,23 @@ c
 7943 ned
 7944 sess
 7945 hero
-7946 
-"No,
+7946 \n"No,
 7947 anned
 7948 Father's
 7949 better,
 7950 anymore.
 7951 teachers'
 7952 strutting
-7953 
-
-"Yeah,
+7953 \n\n"Yeah,
 7954 oroughly
 7955 lopsided
-7956 "
-
-"Why
+7956 "\n\n"Why
 7957 mort
 7958 greenhous
 7959 overc
-7960 
-
-"There's
+7960 \n\n"There's
 7961 mentioned
-7962 pair
-of
+7962 pair\nof
 7963 ors,
 7964 everybody
 7965 ithering
@@ -9189,19 +7715,15 @@ of
 7970 signature
 7971 had
 7972 Corneli
-7973 -"
-
-"B
+7973 -"\n\n"B
 7974 respect
 7975 ugly,
 7976 rich
-7977 
-nerv
+7977 \nnerv
 7978 ended
 7979 boys
 7980 born
-7981 
-Ernie
+7981 \nErnie
 7982 pay
 7983 steadily
 7984 sogg
@@ -9209,23 +7731,18 @@ Ernie
 7986 about?
 7987 agh
 7988 allen
-7989 "
-The
+7989 "\nThe
 7990 resp
 7991 connected
 7992 buck
 7993 For
 7994 IS
-7995 
-anyway
+7995 \nanyway
 7996 (he
 7997 hudd
-7998 
-used
+7998 \nused
 7999 Someone
-8000 
-
-Ernie
+8000 \n\nErnie
 8001 "Haven't
 8002 "Who's
 8003 urd
@@ -9234,54 +7751,41 @@ Ernie
 8006 powers,
 8007 beds
 8008 ase
-8009 
-well
+8009 \nwell
 8010 care,
 8011 abruptly
-8012 
-Filch's
+8012 \nFilch's
 8013 suspicion.
-8014 Uncle
-V
+8014 Uncle\nV
 8015 pillowcase.
-8016 	What
+8016 \tWhat
 8017 grounds,
-8018 
-aloud
+8018 \naloud
 8019 Ske
 8020 Skele-G
 8021 Skele-Gro
 8022 Skele-Gro.
 8023 tugg
-8024 
-Pomfre
-8025 Madam
-Pomfre
-8026 Madam
-Pomfrey
+8024 \nPomfre
+8025 Madam\nPomfre
+8026 Madam\nPomfrey
 8027 curtain
-8028 
-stomach
+8028 \nstomach
 8029 mend
 8030 tid
-8031 
-Dumbledore,
+8031 \nDumbledore,
 8032 er's
 8033 lawn,
-8034 
-Then,
+8034 \nThen,
 8035 mustache
-8036 
-help
+8036 \nhelp
 8037 eah.
 8038 HA
 8039 sneered.
 8040 ls
-8041 the
-Bludg
+8041 the\nBludg
 8042 FATHER
-8043 to
-a
+8043 to\na
 8044 said:
 8045 Once
 8046 Ministry's
@@ -9291,14 +7795,10 @@ a
 8050 difference
 8051 Mum,
 8052 speech
-8053 "
-
-"Ex
-8054 the
-sp
+8053 "\n\n"Ex
+8054 the\nsp
 8055 recipe
-8056 at
-school
+8056 at\nschool
 8057 sul
 8058 copies
 8059 defeat
@@ -9309,18 +7809,14 @@ school
 8064 hing,
 8065 feared
 8066 gloo
-8067 
-hung
+8067 \nhung
 8068 tomorrow.
 8069 showering
 8070 yet.
 8071 aces.
-8072 
-hear
+8072 \nhear
 8073 aper
-8074 
-
-"Percy
+8074 \n\n"Percy
 8075 YOU,
 8076 round,
 8077 scen
@@ -9328,61 +7824,46 @@ hear
 8079 Rube
 8080 rig
 8081 yeah,
-8082 
-call
-8083 
-
-"Now
-8084 "
-
-In
+8082 \ncall
+8083 \n\n"Now
+8084 "\n\nIn
 8085 eting
 8086 faces.
-8087 
-
-"We've
-8088 
-course
+8087 \n\n"We've
+8088 \ncourse
 8089 dusty
 8090 services
 8091 circumstances
 8092 dizz
 8093 twin
 8094 sea
-8095 
-Mum
+8095 \nMum
 8096 child
 8097 rapt
-8098 Hedwig's
-cage
+8098 Hedwig's\ncage
 8099 poking
 8100 tragic
-8101 
-glittering
+8101 \nglittering
 8102 uing
 8103 Minerva,
 8104 umbrell
 8105 20
 8106 orry,
 8107 'T
-8108 
-
-"Dunno
+8108 \n\n"Dunno
 8109 dragging
 8110 village
 8111 ednesday
 8112 half-moon
 8113 gloomi
 8114 straw
-8115 
-turning
+8115 \nturning
 8116 doors,
 8117 news
 8118 enthusiastic
 8119 ious,
 8120 wolves
-8121 
-whe
+8121 \nwhe
 8122 ceiling,
 8123 Finch-Fletchley,
 8124 staircase,
@@ -9400,40 +7881,31 @@ whe
 8136 portraits
 8137 classes.
 8138 12
-8139 	said
+8139 \tsaid
 8140 undertone
-8141 a
-v
+8141 a\nv
 8142 itching
 8143 enchanted
 8144 mantelpiece,
-8145 
-day
+8145 \nday
 8146 ah,
 8147 gliding
-8148 years
-ag
+8148 years\nag
 8149 hidden,
 8150 complicated
 8151 HAVE
 8152 boiling
 8153 noticed,
 8154 pock
-8155 
-
-st
+8155 \n\nst
 8156 dodgy
 8157 subdued
 8158 swing
-8159 
-Dudley
-8160 
-
-So
+8159 \nDudley
+8160 \n\nSo
 8161 grinning.
 8162 toast
-8163 "
-But
+8163 "\nBut
 8164 basin.
 8165 enough,
 8166 OULD
@@ -9443,49 +7915,33 @@ But
 8170 5*
 8171 pajamas.
 8172 "Look
-8173 -"
-
-"Harry
+8173 -"\n\n"Harry
 8174 tensely.
 8175 yesterday,
-8176 the
-Chamber?
+8176 the\nChamber?
 8177 shut.
 8178 sources
 8179 coldly
-8180 the
-school.
+8180 the\nschool.
 8181 amazement,
-8182 
-
-"Miss
+8182 \n\n"Miss
 8183 catch.
 8184 dead.
 8185 Mandrakes.
-8186 the
-sun
-8187 
-honest
-8188 
-
-"Potter
+8186 the\nsun
+8187 \nhonest
+8188 \n\n"Potter
 8189 below,
-8190 Harry
-
-*14
+8190 Harry\n\n*14
 8191 brack
-8192 could
-see
+8192 could\nsee
 8193 shout,
 8194 voice:
 8195 phant
 8196 phantom,
-8197 
-
-"Please,
+8197 \n\n"Please,
 8198 What's
-8199 
-"Let's
+8199 \n"Let's
 8200 hurriedly,
 8201 astonishment,
 8202 "Which
@@ -9500,13 +7956,10 @@ see
 8211 clipping
 8212 anyone,
 8213 heavily,
-8214 
-"Very
-8215 eyes
-were
+8214 \n"Very
+8215 eyes\nwere
 8216 slapping
-8217 and
-began
+8217 and\nbegan
 8218 grinning,
 8219 bated
 8220 ledge
@@ -9514,85 +7967,65 @@ began
 8222 lurid
 8223 cat,
 8224 misty
-8225 of
-fury.
+8225 of\nfury.
 8226 ankles.
 8227 Nearly
 8228 clear,
 8229 boots
 8230 Squib.
-8231 
-"They're
+8231 \n"They're
 8232 morose
 8233 morosely
-8234 
-As
-8235 in
-a
+8234 \nAs
+8235 in\na
 8236 tober
 8237 ctober
 8238 moonlight.
-8239 has
-been
+8239 has\nbeen
 8240 brown.
 8241 detention.
 8242 hissed.
 8243 voice!
-8244 the
-Halloween
+8244 the\nHalloween
 8245 does,
 8246 magic!
 8247 Got
-8248 
-"No
+8248 \n"No
 8249 tie,
-8250 "
-
-N
+8250 "\n\nN
 8251 sunset.
 8252 yourself,
 8253 We've
 8254 Charm,
-8255 that
-this
-8256 "
-
-"Come
+8255 that\nthis
+8256 "\n\n"Come
 8257 banshee
 8258 givin'
 8259 backfired.
-8260 
-loudly
+8260 \nloudly
 8261 rier
 8262 raged.
 8263 outraged.
 8264 sweaty.
 8265 plucked
-8266 of
-Lockhart's
-8267 a
-ch
-8268 "
-So
+8266 of\nLockhart's
+8267 a\nch
+8268 "\nSo
 8269 merri
 8270 shrieked,
 8271 am!
-8272 have
-p
+8272 have\np
 8273 nearest,
 8274 belching
 8275 Ron!
-8276 
-sending
+8276 \nsending
 8277 val
 8278 smoothly.
 8279 smug
 8280 1*
 8281 Pomfrey.
 8282 infirmary
-8283 "
-
-All
+8283 "\n\nAll
 8284 whir
 8285 whirled
 8286 founders
@@ -9614,34 +8047,25 @@ All
 8302 whenever
 8303 progress
 8304 shadow.
-8305 
-ann
+8305 \nann
 8306 shimmering
 8307 shrieked
 8308 Leag
 8309 teams
-8310 end
-of
+8310 end\nof
 8311 aking.
 8312 Capt
 8313 happening.
 8314 -well,
-8315 
-Kwikspell
+8315 \nKwikspell
 8316 thrill
-8317 said
-Professor
+8317 said\nProfessor
 8318 rein
-8319 -"
-
-"He'll
+8319 -"\n\n"He'll
 8320 pixies,
-8321 the
-cl
+8321 the\ncl
 8322 spat,
-8323 
-
-"At
+8323 \n\n"At
 8324 League,
 8325 lie
 8326 dunno
@@ -9654,8 +8078,7 @@ cl
 8333 familiar,
 8334 collecting
 8335 legend,
-8336 on
-top
+8336 on\ntop
 8337 sides
 8338 ieve
 8339 opinion,
@@ -9663,38 +8086,26 @@ top
 8341 Third
 8342 parchment.
 8343 career
-8344 Draco
-Malfoy.
+8344 Draco\nMalfoy.
 8345 fiIled
 8346 swirling
-8347 
-
-"Weasley
+8347 \n\n"Weasley
 8348 sniggering
-8349 "
-
-"You're
+8349 "\n\n"You're
 8350 RT
 8351 roaring
 8352 explosion
 8353 pause.
 8354 tone,
-8355 
-
-
-
-Mrs.
+8355 \n\n\n\nMrs.
 8356 furiously.
-8357 
-faces
+8357 \nfaces
 8358 diagram
 8359 summer,
 8360 bangs
 8361 Fawkes's
 8362 sharply,
-8363 -"
-
-"-
+8363 -"\n\n"-
 8364 scuttled
 8365 ercise
 8366 Travels
@@ -9707,10 +8118,8 @@ faces
 8373 plumed
 8374 could,
 8375 ours,
-8376 
-fours,
-8377 all
-fours,
+8376 \nfours,
+8377 all\nfours,
 8378 power.
 8379 "Yeah,
 8380 pass.
@@ -9726,22 +8135,17 @@ fours,
 8390 orative
 8391 repotting
 8392 feast?
-8393 
-glanced
-8394 He
-glanced
-8395 I
-came
+8393 \nglanced
+8394 He\nglanced
+8395 I\ncame
 8396 life.
 8397 monstrous
 8398 orld
-8399 the
-world
+8399 the\nworld
 8400 punched
 8401 Parselmouth.
 8402 sunlight
-8403 
-"Well,
+8403 \n"Well,
 8404 drawn
 8405 runt
 8406 disgrunt
@@ -9755,13 +8159,11 @@ world
 8414 friendly
 8415 partn
 8416 esk
-8417 
-moving
+8417 \nmoving
 8418 deserved
 8419 abble
 8420 veral
-8421 He
-tried
+8421 He\ntried
 8422 RING
 8423 WE
 8424 Petrified.
@@ -9774,38 +8176,31 @@ tried
 8431 Howler,
 8432 son,
 8433 "There's
-8434 called
-through
-8435 
-effectively
-8436 He
-w
+8434 called\nthrough
+8435 \neffectively
+8436 He\nw
 8437 jug.
 8438 'Cour
 8439 You-Know-Who.
 8440 "have
 8441 melt
 8442 violently
-8443 the
-o
+8443 the\no
 8444 ART
 8445 CKH
 8446 CKHART
 8447 OCKHART
 8448 LOCKHART
-8449 
-"Dumbledore
+8449 \n"Dumbledore
 8450 Dean.
 8451 hin
 8452 rhin
 8453 letter,
-8454 to
-get
+8454 to\nget
 8455 directed
 8456 expelled.
 8457 dribbled
-8458 
-believed
+8458 \nbelieved
 8459 attle
 8460 reluctantly.
 8461 slightly,
@@ -9818,13 +8213,11 @@ believed
 8468 path.
 8469 subject,
 8470 vision
-8471 glaring
-at
+8471 glaring\nat
 8472 lap.
 8473 families
 8474 cabin.
-8475 to
-find
+8475 to\nfind
 8476 word?
 8477 soaring
 8478 owl?
@@ -9842,26 +8235,21 @@ find
 8490 top,
 8491 ithful
 8492 faithful
-8493 was
-saying
+8493 was\nsaying
 8494 lap
 8495 choose
-8496 
-"He
+8496 \n"He
 8497 "he's
-8498 
-(S
+8498 \n(S
 8499 liked
 8500 disliked
 8501 arc
 8502 backward;
 8503 dwell
-8504 the
-staff
+8504 the\nstaff
 8505 drinking
 8506 hushed
-8507 
-up,
+8507 \nup,
 8508 it.
 8509 decision
 8510 obile
@@ -9877,8 +8265,7 @@ up,
 8520 moaned
 8521 almight
 8522 woe
-8523 
-rum
+8523 \nrum
 8524 talking,
 8525 STOP
 8526 patch,
@@ -9891,47 +8278,39 @@ rum
 8533 eware.
 8534 clunk,
 8535 face
-8536 
-gazing
+8536 \ngazing
 8537 ointment
 8538 lake,
 8539 dashboard
-8540 an
-dra
+8540 an\ndra
 8541 Stars
 8542 erupted.
 8543 pretended
 8544 winding
-8545 
-appear
+8545 \nappear
 8546 sliding
 8547 toy
 8548 arther
 8549 everyone
 8550 stop.
-8551 the
-Kwikspell
+8551 the\nKwikspell
 8552 laugh;
 8553 plan
 8554 skimmed
 8555 kitchen,
 8556 rooms.
-8557 
-
-"Why,
+8557 \n\n"Why,
 8558 gy.
 8559 oggy.
 8560 times.
-8561 the
-moment
+8561 the\nmoment
 8562 bodile
 8563 bodiless
 8564 "Where
 8565 pressed
 8566 whining
 8567 myself.
-8568 
-revol
+8568 \nrevol
 8569 envelope.
 8570 Angli
 8571 us'
@@ -9939,25 +8318,19 @@ revol
 8573 Fives
 8574 es?
 8575 spect
-8576 
-spiders
+8576 \nspiders
 8577 RA
-8578 
-seat
-8579 
-seats,
-8580 
-trunk
+8578 \nseat
+8579 \nseats,
+8580 \ntrunk
 8581 she?
 8582 upset,
 8583 Fang,
-8584 
-Lockhart,
+8584 \nLockhart,
 8585 expression.
 8586 three-qu
 8587 three-quarter
-8588 
-play
+8588 \nplay
 8589 ummeling
 8590 pummeling
 8591 station.
@@ -9970,18 +8343,13 @@ play
 8598 Ford
 8599 owls,
 8600 statue.
-8601 
-
-"Def
-8602 
-
-"Definitely
+8601 \n\n"Def
+8602 \n\n"Definitely
 8603 guilty,
 8604 shivering
 8605 collected
 8606 trick,
-8607 a
-mouth
+8607 a\nmouth
 8608 emer
 8609 ray
 8610 things,
@@ -9990,11 +8358,8 @@ mouth
 8613 blanched.
 8614 staring.
 8615 people,
-8616 more
-effectively
-8617 
-
-Wh
+8616 more\neffectively
+8617 \n\nWh
 8618 goggling
 8619 blowing
 8620 -elves
@@ -10002,10 +8367,8 @@ Wh
 8622 sink,
 8623 ick!
 8624 N'T
-8625 
-"I've
-8626 
-several
+8625 \n"I've
+8626 \nseveral
 8627 unning
 8628 eggs
 8629 brightly,
@@ -10014,20 +8377,15 @@ several
 8632 ages
 8633 Neither
 8634 Severus
-8635 be
-coming
+8635 be\ncoming
 8636 ction
 8637 Nor
 8638 gar
 8639 garage
-8640 
-writ
+8640 \nwrit
 8641 Dudley's
-8642 
-
-We
-8643 
-Two
+8642 \n\nWe
+8643 \nTwo
 8644 calling
 8645 birds
 8646 blindly
@@ -10043,14 +8401,10 @@ Two
 8656 strils
 8657 ist!
 8658 birthday.
-8659 
-stunn
+8659 \nstunn
 8660 pouch
-8661 "
-
-"Then
-8662 to
-go
+8661 "\n\n"Then
+8662 to\ngo
 8663 whee
 8664 hley
 8665 hley's
@@ -10059,24 +8413,17 @@ go
 8668 ity,
 8669 commun
 8670 Fat
-8671 
-course,
+8671 \ncourse,
 8672 need,
 8673 re's
-8674 
-
-"Well?
-8675 "
-
-"There's
-8676 
-dancing
+8674 \n\n"Well?
+8675 "\n\n"There's
+8676 \ndancing
 8677 hairs
 8678 brilliant,
 8679 secondhand
 8680 Willow,
-8681 "
-D
+8681 "\nD
 8682 started.
 8683 plitting
 8684 scene.
@@ -10097,8 +8444,7 @@ D
 8699 rattled
 8700 ousy-haired
 8701 mousy-haired
-8702 
-hoarse
+8702 \nhoarse
 8703 fall.
 8704 rumble
 8705 into.
@@ -10109,23 +8455,17 @@ hoarse
 8710 headlights.
 8711 copper
 8712 wiser
-8713 
-
-Fred
+8713 \n\nFred
 8714 cheeks
-8715 "
-"L
+8715 "\n"L
 8716 cure
 8717 sensible
 8718 knobb
 8719 ones
-8720 "
-
-"Don't
+8720 "\n\n"Don't
 8721 discovered,
 8722 inching
-8723 and
-they
+8723 and\nthey
 8724 noble
 8725 lesson,
 8726 Boo
@@ -10139,10 +8479,8 @@ they
 8734 spoke.
 8735 Dudley?
 8736 listening.
-8737 have
-done
-8738 and
-started
+8737 have\ndone
+8738 and\nstarted
 8739 urt
 8740 ument
 8741 ives
@@ -10153,28 +8491,18 @@ started
 8746 wider
 8747 level
 8748 empty.
-8749 
-dear
-8750 
-
-"Everyone
-8751 
-amu
-8752 
-
-Myrtle
+8749 \ndear
+8750 \n\n"Everyone
+8751 \namu
+8752 \n\nMyrtle
 8753 horror,
-8754 
-
-"See
+8754 \n\n"See
 8755 draft
 8756 iry,
-8757 happen
-if
+8757 happen\nif
 8758 shrieking
 8759 closet.
-8760 the
-class
+8760 the\nclass
 8761 VES
 8762 ed;
 8763 can'
@@ -10185,9 +8513,7 @@ class
 8768 honor
 8769 holes.
 8770 annoyingly
-8771 
-
-"Stop
+8771 \n\n"Stop
 8772 gelina
 8773 ses
 8774 balls.
@@ -10195,8 +8521,7 @@ class
 8776 nis
 8777 tennis
 8778 "Master
-8779 
-continued
+8779 \ncontinued
 8780 BY'S
 8781 OB
 8782 owing
@@ -10205,9 +8530,7 @@ continued
 8785 Bandon
 8786 pumpkins
 8787 "Did
-8788 -"
-
-"Your
+8788 -"\n\n"Your
 8789 lips,
 8790 resembled
 8791 scanned
@@ -10215,32 +8538,26 @@ continued
 8793 own,
 8794 looking
 8795 Hermione,
-8796 -"
-
-"Hermione,
+8796 -"\n\n"Hermione,
 8797 too?
-8798 few
-of
+8798 few\nof
 8799 gument
 8800 Unbelievable
 8801 LI
 8802 cheese
 8803 bread
-8804 
-Harry!
+8804 \nHarry!
 8805 delivery
 8806 gall
 8807 angrily,
 8808 plotting
 8809 ountless
 8810 found,
-8811 were
-c
+8811 were\nc
 8812 tartan
 8813 mare
 8814 avering
-8815 said
-the
+8815 said\nthe
 8816 Grangers
 8817 recently
 8818 fast.
@@ -10255,27 +8572,22 @@ the
 8827 properly
 8828 months,
 8829 flipped
-8830 Gryffindor
-Tower
+8830 Gryffindor\nTower
 8831 whacking
-8832 was
-st
+8832 was\nst
 8833 yed
 8834 royed
 8835 dest
-8836 said
-Harry,
+8836 said\nHarry,
 8837 He-
 8838 Underage
-8839 
-squee
+8839 \nsquee
 8840 talent
 8841 eased
 8842 cough
 8843 iccough
 8844 hiccough
-8845 wall
-of
+8845 wall\nof
 8846 blot
 8847 have,
 8848 wee
@@ -10284,29 +8596,23 @@ of
 8851 We
 8852 starving
 8853 ouple
-8854 
-end
+8854 \nend
 8855 won
-8856 
-landed
+8856 \nlanded
 8857 heavily.
 8858 espe
 8859 pus
 8860 push,
-8861 told
-Harry
+8861 told\nHarry
 8862 disappointed,
 8863 mates
 8864 schoolmates
 8865 family.
 8866 rawl
-8867 told
-him
+8867 told\nhim
 8868 corridors,
-8869 Uncle
-Vernon
-8870 that
-it
+8869 Uncle\nVernon
+8870 that\nit
 8871 catlike
 8872 gruff
 8873 outstri
@@ -10317,15 +8623,12 @@ it
 8878 requirement
 8879 iled
 8880 disbelief
-8881 
-
-"Precisely.
+8881 \n\n"Precisely.
 8882 flights
 8883 teac
 8884 teaches
 8885 dull,
-8886 read
-aloud
+8886 read\naloud
 8887 jaunt
 8888 "Hello,
 8889 argue
@@ -10337,18 +8640,15 @@ aloud
 8895 as?
 8896 ideas?
 8897 raised
-8898 and
-raised
+8898 and\nraised
 8899 retending
 8900 Am
 8901 ceived
 8902 received
-8903 a
-voice
+8903 a\nvoice
 8904 ingling
 8905 oltergeist
-8906 he
-gave
+8906 he\ngave
 8907 Et
 8908 toad
 8909 glowed
@@ -10359,15 +8659,11 @@ gave
 8914 rivelfig
 8915 H.
 8916 transpar
-8917 his
-teet
+8917 his\nteet
 8918 kindly
-8919 
-said,
+8919 \nsaid,
 8920 freak
-8921 *
-
-Harry
+8921 *\n\nHarry
 8922 tut
 8923 highly
 8924 kick
@@ -10377,40 +8673,29 @@ Harry
 8928 THIS
 8929 good-
 8930 plate.
-8931 "
-
-B
+8931 "\n\nB
 8932 nything
 8933 antic
 8934 ography
 8935 obiography
-8936 the
-trees
-8937 
-occasion
+8936 the\ntrees
+8937 \noccasion
 8938 irk
 8939 ired
 8940 inistry
-8941 "
-
-"My
+8941 "\n\n"My
 8942 ribs.
 8943 qually
 8944 question.
 8945 Y!
-8946 see
-how
+8946 see\nhow
 8947 h!
-8948 in
-tight
-8949 "
-
-Crabbe
+8948 in\ntight
+8949 "\n\nCrabbe
 8950 glasses,
 8951 really?
 8952 sparks
-8953 
-What's
+8953 \nWhat's
 8954 widening,
 8955 glass.
 8956 wandlight.
@@ -10421,70 +8706,47 @@ What's
 8961 practiced
 8962 pillows.
 8963 our-poster
-8964 his
-four-poster
+8964 his\nfour-poster
 8965 giant,
 8966 non-magical
 8967 brandished
 8968 alert
 8969 never
 8970 House,
-8971 
-Fletchley
-8972 Finch-
-Fletchley
+8971 \nFletchley
+8972 Finch-\nFletchley
 8973 explain,
 8974 sides.
 8975 utching
-8976 
-reached
+8976 \nreached
 8977 passage.
-8978 
-Miss
+8978 \nMiss
 8979 s-up
 8980 tea.
-8981 
-
-b
+8981 \n\nb
 8982 ittering,
 8983 ruel
-8984 that
-one
+8984 that\none
 8985 'yeh
 8986 EROY
-8987 
-
-GI
-8988 
-
-GILD
-8989 
-
-GILDEROY
+8987 \n\nGI
+8988 \n\nGILD
+8989 \n\nGILDEROY
 8990 sobs
-8991 
-books
-8992 
-Know-Who
+8991 \nbooks
+8992 \nKnow-Who
 8993 ers!
-8994 
-Binn
-8995 Professor
-Binn
-8996 -"
-
-*1
+8994 \nBinn
+8995 Professor\nBinn
+8996 -"\n\n*1
 8997 y'll
-8998 
-creature
+8998 \ncreature
 8999 "g
 9000 Weasley
-9001 the
-Weasley
+9001 the\nWeasley
 9002 spending
 9003 model
-9004 
-scribb
+9004 \nscribb
 9005 scar.
 9006 98
 9007 bottles
@@ -10497,34 +8759,24 @@ scribb
 9014 th!
 9015 snatch
 9016 tense,
-9017 
-
-*31
+9017 \n\n*31
 9018 lose
 9019 strike.
 9020 pink.
-9021 
-
-"Hagrid!
+9021 \n\n"Hagrid!
 9022 velvet
 9023 step
-9024 the
-stone
-9025 
-you,
-9026 
-
-"Potter,
+9024 the\nstone
+9025 \nyou,
+9026 \n\n"Potter,
 9027 lower,
-9028 be
-in
+9028 be\nin
 9029 Binns's
 9030 cell
 9031 Masons
 9032 rud
 9033 rude,
-9034 
-dueling
+9034 \ndueling
 9035 Alley.
 9036 thuds
 9037 prov
@@ -10535,47 +8787,35 @@ dueling
 9042 particular
 9043 squel
 9044 About
-9045 door
-and
+9045 door\nand
 9046 -faced.
 9047 dormitory.
 9048 ologetic
 9049 elight
-9050 the
-sh
+9050 the\nsh
 9051 bustling
-9052 
-
-"You'll
-9053 his
-th
-9054 his
-throat
+9052 \n\n"You'll
+9053 his\nth
+9054 his\nthroat
 9055 bloodst
 9056 ains,
 9057 haunts
 9058 Arts,
-9059 you
-s
+9059 you\ns
 9060 soup
 9061 Ernie's
 9062 bbed
 9063 pered
 9064 noticed.
-9065 
-whis
+9065 \nwhis
 9066 tells
 9067 boarhound
 9068 ool,
-9069 
-"Don't
-9070 her
-m
+9069 \n"Don't
+9070 her\nm
 9071 locking
-9072 
-secret
-9073 down
-on
+9072 \nsecret
+9073 down\non
 9074 clean,
 9075 hered
 9076 ulously.
@@ -10588,18 +8828,13 @@ on
 9083 stomach.
 9084 stumbled
 9085 son?
-9086 
-"Can
-9087 "
-
-"Or
+9086 \n"Can
+9087 "\n\n"Or
 9088 tiptoe
 9089 chuckled
 9090 emerged.
 9091 feeble.
-9092 
-
-To
+9092 \n\nTo
 9093 Captain
 9094 lipped
 9095 gleamed
@@ -10608,26 +8843,18 @@ To
 9098 counter.
 9099 Restriction
 9100 11
-9101 "
-
-Riddle's
+9101 "\n\nRiddle's
 9102 ope
 9103 agreed
-9104 
-Mudblood
+9104 \nMudblood
 9105 nodded,
 9106 cking
 9107 previous
-9108 -"
-
-"F
-9109 
-
-"Slytherin
+9108 -"\n\n"F
+9109 \n\n"Slytherin
 9110 walls;
 9111 -I
-9112 
-"Now,
+9112 \n"Now,
 9113 coats,
 9114 wrong.
 9115 Colin's
@@ -10637,22 +8864,16 @@ Mudblood
 9119 blinding
 9120 sleep.
 9121 throbbing
-9122 
-sure
-9123 make
-sure
+9122 \nsure
+9123 make\nsure
 9124 owl.
 9125 terror.
 9126 mitt
-9127 don't
-you
-9128 don't
-you?
+9127 don't\nyou
+9128 don't\nyou?
 9129 remembering
-9130 should
-have
-9131 "
-said
+9130 should\nhave
+9131 "\nsaid
 9132 pher
 9133 shepher
 9134 outside,
@@ -10660,9 +8881,7 @@ said
 9136 asy.
 9137 presents
 9138 ome.
-9139 "
-
-*22
+9139 "\n\n*22
 9140 Cup
 9141 Fred's
 9142 blotting
@@ -10671,18 +8890,14 @@ said
 9145 eds
 9146 match,
 9147 ION
-9148 
-Pet
+9148 \nPet
 9149 ania
 9150 fession
 9151 Charms,
-9152 leaned
-forward
-9153 told
-them
+9152 leaned\nforward
+9153 told\nthem
 9154 Run
-9155 Witchcraft
-and
+9155 Witchcraft\nand
 9156 Azkaban.
 9157 icorn
 9158 (the
@@ -10693,14 +8908,11 @@ and
 9163 appreci
 9164 aubed
 9165 Weasley?
-9166 his
-c
-9167 a
-wizard
+9166 his\nc
+9167 a\nwizard
 9168 limply
 9169 match.
-9170 out
-from
+9170 out\nfrom
 9171 groaned,
 9172 climbing
 9173 ir.
@@ -10711,22 +8923,18 @@ from
 9178 firewor
 9179 air;
 9180 immediately.
-9181 his
-shoulder.
+9181 his\nshoulder.
 9182 know!
 9183 purs
 9184 various
 9185 splinters.
 9186 subsid
-9187 it
-for
+9187 it\nfor
 9188 D'you
 9189 ARN
 9190 WARN
-9191 
-hissing
-9192 
-No
+9191 \nhissing
+9192 \nNo
 9193 announce
 9194 Cleansw
 9195 erupted
@@ -10737,14 +8945,12 @@ No
 9200 "Do
 9201 Brown
 9202 rade
-9203 
-"Why
+9203 \n"Why
 9204 rear
 9205 demon
 9206 ooks,
 9207 flushed
-9208 you
-can
+9208 you\ncan
 9209 utted
 9210 mbers
 9211 closely.
@@ -10759,88 +8965,58 @@ can
 9220 murderous
 9221 racted
 9222 usual.
-9223 
-now
+9223 \nnow
 9224 bodies.
 9225 winner
 9226 ower,
 9227 ung,
 9228 bones.
-9229 -
-you
+9229 -\nyou
 9230 Hu
 9231 cited
 9232 excited
-9233 
-
-"Me
-9234 
-dec
-9235 
-
-"Who's
-9236 -"
-
-"Why
+9233 \n\n"Me
+9234 \ndec
+9235 \n\n"Who's
+9236 -"\n\n"Why
 9237 fudge,
 9238 boa
 9239 constrict
 9240 egging
-9241 
-
-"An
+9241 \n\n"An
 9242 language
 9243 dawn,
-9244 
-revive
-9245 a
-new
+9244 \nrevive
+9245 a\nnew
 9246 jealous
 9247 shoes.
 9248 whimpering
 9249 -great-great
-9250 up
-to
-9251 
-wondering
-9252 know
-anything
-9253 the
-libr
-9254 the
-Chamber.
+9250 up\nto
+9251 \nwondering
+9252 know\nanything
+9253 the\nlibr
+9254 the\nChamber.
 9255 gateway
-9256 
-
-Snape's
+9256 \n\nSnape's
 9257 absent
 9258 five-time
 9259 epuffs
-9260 "
-Nearly
+9260 "\nNearly
 9261 ript
-9262 
-ind
+9262 \nind
 9263 etted
 9264 laund
-9265 
-
-"Exactly,
+9265 \n\n"Exactly,
 9266 earth.
 9267 68
-9268 I
-mean
+9268 I\nmean
 9269 there!
 9270 0000
-9271 
-quest
-9272 $*
-
-
-9273 
-Dark
-9274 and
-something
+9271 \nquest
+9272 $*\n\n
+9273 \nDark
+9274 and\nsomething
 9275 ortunately
 9276 accid
 9277 more,
@@ -10852,26 +9028,19 @@ something
 9283 ruments
 9284 Snap
 9285 31
-9286 and
-Harry's
+9286 and\nHarry's
 9287 Galleons
-9288 
-excit
+9288 \nexcit
 9289 19
 9290 somers
-9291 
-"Go
+9291 \n"Go
 9292 win
 9293 replaced
-9294 
-
-"Only
+9294 \n\n"Only
 9295 ut,
-9296 an
-enormous
+9296 an\nenormous
 9297 blankly
-9298 they
-could
+9298 they\ncould
 9299 but
 9300 darkness.
 9301 andle
@@ -10886,59 +9055,41 @@ could
 9310 doors.
 9311 instructions
 9312 anning
-9313 
-You're
+9313 \nYou're
 9314 slee
-9315 the
-garg
-9316 the
-gargoyle
+9315 the\ngarg
+9316 the\ngargoyle
 9317 Finnigan.
 9318 sir?
 9319 POT
 9320 punct
-9321 
-enough.
+9321 \nenough.
 9322 gged
-9323 
-
-"Pet
+9323 \n\n"Pet
 9324 wardrobe
 9325 idget
-9326 
-
-"Ginny!
+9326 \n\n"Ginny!
 9327 fidget
 9328 pit
 9329 singing
-9330 "
-
-"You've
-9331 
-
-"Oooh,
+9330 "\n\n"You've
+9331 \n\n"Oooh,
 9332 Hope
-9333 been
-w
+9333 been\nw
 9334 others.
 9335 ummet
 9336 plummet
-9337 it
-doesn't
+9337 it\ndoesn't
 9338 chair.
 9339 on?
 9340 wrink
 9341 toilets
-9342 the
-real
+9342 the\nreal
 9343 mone
-9344 a
-large
-9345 
-Fe
+9344 a\nlarge
+9345 \nFe
 9346 MB
-9347 
-shout
+9347 \nshout
 9348 somber
 9349 Prophet,
 9350 recogniz
@@ -10947,40 +9098,29 @@ shout
 9353 tables
 9354 spit
 9355 pointing,
-9356 for
-you
+9356 for\nyou
 9357 pati
-9358 
-Potion
-9359 
-expell
+9358 \nPotion
+9359 \nexpell
 9360 International
-9361 
-rid
-9362 
-much
+9361 \nrid
+9362 \nmuch
 9363 Open
 9364 Opened.
-9365 
-
-On
+9365 \n\nOn
 9366 headed,
 9367 ace.
 9368 nort
 9369 north,
 9370 Esc
-9371 into
-his
-9372 -
-d
+9371 into\nhis
+9372 -\nd
 9373 met,
 9374 tal
 9375 emon
 9376 toffe
 9377 Both
-9378 -"
-
-Both
+9378 -"\n\nBoth
 9379 -kn
 9380 lly
 9381 anting
@@ -10988,24 +9128,16 @@ Both
 9383 s).
 9384 Norris's
 9385 enly
-9386 
-are
-9387 to
-think
+9386 \nare
+9387 to\nthink
 9388 inched
-9389 common
-room
-9390 
-whispered
-9391 
-And
-9392 
-points
-9393 
-out.
+9389 common\nroom
+9390 \nwhispered
+9391 \nAnd
+9392 \npoints
+9393 \nout.
 9394 Grinning
-9395 his
-fing
+9395 his\nfing
 9396 hardest
 9397 anked
 9398 gir
@@ -11015,31 +9147,22 @@ fing
 9402 trif
 9403 rate,
 9404 game.
-9405 
-Crabbe
+9405 \nCrabbe
 9406 hate
-9407 about
-some
+9407 about\nsome
 9408 rolling
-9409 There
-is
+9409 There\nis
 9410 riskier
-9411 
-time,
-9412 
-speak
-9413 
-House
+9411 \ntime,
+9412 \nspeak
+9413 \nHouse
 9414 watching.
 9415 writh
 9416 writhing
 9417 moving.
 9418 ready,
-9419 be
-s
-9420 "
-
-Riddle
+9419 be\ns
+9420 "\n\nRiddle
 9421 feeling,
 9422 freed
 9423 ore.
@@ -11055,9 +9178,7 @@ Riddle
 9433 Med
 9434 crying,
 9435 izar
-9436 -"
-
-A
+9436 -"\n\nA
 9437 answered
 9438 concern.
 9439 Huf
@@ -11074,72 +9195,51 @@ A
 9450 heave
 9451 Werewolves
 9452 ounge,
-9453 been
-p
+9453 been\np
 9454 BEHIN
 9455 sprout
 9456 ask,
 9457 laugh.
 9458 anding
-9459 as
-he
+9459 as\nhe
 9460 Would
 9461 grin
-9462 
-Thinking
-9463 
-carved
+9462 \nThinking
+9463 \ncarved
 9464 terrified.
 9465 ouetted
-9466 
-Flying
+9466 \nFlying
 9467 ilh
 9468 reflected
 9469 clipped
-9470 
-anyone
-9471 
-
-Aunt
+9470 \nanyone
+9471 \n\nAunt
 9472 confett
 9473 charge
 9474 Gu
 9475 destroyed
-9476 -"
-
-"That
+9476 -"\n\n"That
 9477 Headmaster.
 9478 dishes
-9479 
-horrible
+9479 \nhorrible
 9480 cendant
-9481 
-Al
+9481 \nAl
 9482 epped
 9483 Scabb
-9484 and
-Goyle
+9484 and\nGoyle
 9485 tease
 9486 hush
 9487 beady
 9488 Muggle-borns.
 9489 detention
-9490 
-frown
+9490 \nfrown
 9491 apprehen
 9492 econds
 9493 recognized
-9494 
-
-"Got
-9495 Ron
-Weasley
-9496 "
-
-"Certain
-9497 
-
-l
+9494 \n\n"Got
+9495 Ron\nWeasley
+9496 "\n\n"Certain
+9497 \n\nl
 9498 ying,
 9499 stage,
 9500 eral
@@ -11148,15 +9248,13 @@ l
 9503 only,
 9504 strangle
 9505 "it's
-9506 
-fudge
+9506 \nfudge
 9507 holds
 9508 gotten
 9509 wherever
 9510 den
 9511 Time
-9512 
-faced
+9512 \nfaced
 9513 hastily,
 9514 ripping
 9515 torrent
@@ -11165,25 +9263,17 @@ faced
 9518 greed
 9519 aging
 9520 coils
-9521 
-doing
+9521 \ndoing
 9522 promised
-9523 -"
-
-"G
-9524 
-strode
-9525 "
-
-*10
-9526 
-rob
+9523 -"\n\n"G
+9524 \nstrode
+9525 "\n\n*10
+9526 \nrob
 9527 speed,
 9528 Binns,
 9529 ubs
 9530 personally
-9531 
-Wandering
+9531 \nWandering
 9532 "Wait
 9533 that!
 9534 finds
@@ -11193,8 +9283,7 @@ Wandering
 9538 um,
 9539 allest
 9540 waf
-9541 and
-wizard
+9541 and\nwizard
 9542 soaking
 9543 television
 9544 moving,
@@ -11207,59 +9296,37 @@ wizard
 9551 dramatically.
 9552 Re
 9553 ve,
-9554 
-
-"To
+9554 \n\n"To
 9555 crouching
-9556 on
-Harry's
+9556 on\nHarry's
 9557 Spinn
 9558 ressed,
 9559 Most-
-9560 4
-
-
-9561 
-
-"Ron,
+9560 4\n\n
+9561 \n\n"Ron,
 9562 His
-9563 -"
-
-His
-9564 
-
-*114*
-
-
+9563 -"\n\nHis
+9564 \n\n*114*\n\n
 9565 surface
 9566 set
-9567 
-Uncle
+9567 \nUncle
 9568 aping
 9569 her?
 9570 possible,
 9571 whisper,
-9572 an
-ext
-9573 to
-st
-9574 why
-she
+9572 an\next
+9573 to\nst
+9574 why\nshe
 9575 feature
-9576 
-ach
+9576 \nach
 9577 sense.
 9578 splutter
 9579 letter
-9580 a
-letter
-9581 through
-her
+9580 a\nletter
+9581 through\nher
 9582 rapidly
-9583 of
-M
-9584 of
-Magic
+9583 of\nM
+9584 of\nMagic
 9585 dazzling
 9586 growing
 9587 house,
@@ -11270,44 +9337,34 @@ Magic
 9592 mistake,
 9593 Wizardry,
 9594 lookin'
-9595 "
-
-"Did
+9595 "\n\n"Did
 9596 has,
-9597 the
-Hogwart
-9598 the
-Hogwarts
+9597 the\nHogwart
+9598 the\nHogwarts
 9599 urge
 9600 light,
 9601 aw.
 9602 stuff's
 9603 on'
-9604 "
-Dumbledore
+9604 "\nDumbledore
 9605 entered,
 9606 itude
 9607 gging
 9608 shaking,
 9609 years.
 9610 onvinced
-9611 have
-a
+9611 have\na
 9612 ke,
 9613 later.
 9614 practice!
 9615 ecoming
-9616 
-
-N
+9616 \n\nN
 9617 before?
 9618 popping.
 9619 Pince,
-9620 
-part
+9620 \npart
 9621 guards
-9622 
-smas
+9622 \nsmas
 9623 ster.
 9624 shopping
 9625 der.
@@ -11316,8 +9373,7 @@ smas
 9628 headl
 9629 -boo
 9630 ale-boo
-9631 
-breat
+9631 \nbreat
 9632 morale-boo
 9633 remind
 9634 -shaped
@@ -11325,8 +9381,7 @@ breat
 9636 OR
 9637 confetti
 9638 ressed.
-9639 
-Sh
+9639 \nSh
 9640 yesterday.
 9641 Section
 9642 fray
@@ -11334,11 +9389,8 @@ Sh
 9644 cle
 9645 ack.
 9646 holidays.
-9647 -"
-
-"It's
-9648 around
-them
+9647 -"\n\n"It's
+9648 around\nthem
 9649 bewilder
 9650 bewildered.
 9651 damage
@@ -11346,16 +9398,12 @@ them
 9653 ked,
 9654 ercy,
 9655 ly!
-9656 
-add
-9657 he
-add
+9656 \nadd
+9657 he\nadd
 9658 COULD
-9659 we
-won't
+9659 we\nwon't
 9660 -fed
-9661 
-force
+9661 \nforce
 9662 -six
 9663 fires
 9664 better.
@@ -11366,8 +9414,7 @@ force
 9669 steady.
 9670 taps
 9671 elbow
-9672 pure-
-bl
+9672 pure-\nbl
 9673 self.
 9674 ATT
 9675 smould
@@ -11378,8 +9425,7 @@ bl
 9680 snap.
 9681 'Ar
 9682 harp
-9683 
-parch
+9683 \nparch
 9684 spilled
 9685 box.
 9686 half-p
@@ -11388,84 +9434,59 @@ parch
 9689 bird,
 9690 excited.
 9691 feverish
-9692 
-valent
-9693 -"
-
-T
+9692 \nvalent
+9693 -"\n\nT
 9694 peace
 9695 extinguished
 9696 means,
 9697 ille
 9698 illeg
 9699 Any
-9700 -"
-
-Harry,
+9700 -"\n\nHarry,
 9701 eamus
 9702 arc
 9703 parted
 9704 onder
 9705 rough
 9706 inj
-9707 
-
-"Wonder
-9708 7*
-
-to
+9707 \n\n"Wonder
+9708 7*\n\nto
 9709 stif
 9710 eanwhile,
 9711 broadly,
 9712 furi
-9713 
-bottle
-9714 
-bar
-9715 my
-m
-9716 a
-bl
+9713 \nbottle
+9714 \nbar
+9715 my\nm
+9716 a\nbl
 9717 team?
 9718 indedly
 9719 positively
 9720 arily
-9721 the
-bars
+9721 the\nbars
 9722 Faw
 9723 sunsh
-9724 
-
-"Ur
+9724 \n\n"Ur
 9725 lasting
 9726 ement.
-9727 "
-
-His
+9727 "\n\nHis
 9728 terrible.
 9729 sug
 9730 four-p
 9731 ufflepuffs
-9732 the
-Hufflepuffs
-9733 
-cold
+9732 the\nHufflepuffs
+9733 \ncold
 9734 `M
 9735 restored
-9736 
-crowd
-9737 
-This
+9736 \ncrowd
+9737 \nThis
 9738 however
 9739 orcer
-9740 "
-
-"What're
+9740 "\n\n"What're
 9741 Egy
 9742 Egypt
 9743 d-d
-9744 behind
-him
+9744 behind\nhim
 9745 Clear
 9746 happening,
 9747 finger.
@@ -11475,24 +9496,18 @@ him
 9751 bru
 9752 lent,
 9753 pellent,
-9754 
-except
-9755 12*
-
-
+9754 \nexcept
+9755 12*\n\n
 9756 ambition
 9757 ATTACK!
 9758 ippet
 9759 oppon
 9760 okay!
 9761 madly.
-9762 the
-Gryffindors
+9762 the\nGryffindors
 9763 letters?
-9764 
-probably
-9765 the
-or
+9764 \nprobably
+9765 the\nor
 9766 ather,
 9767 scribbled
 9768 VES!
@@ -11502,30 +9517,20 @@ or
 9772 mpathetic
 9773 descendant
 9774 chose
-9775 
-En
-9776 
-ever
+9775 \nEn
+9776 \never
 9777 orse
 9778 eeping
-9779 marble
-st
-9780 
-watched
-9781 
-famous
+9779 marble\nst
+9780 \nwatched
+9781 \nfamous
 9782 itself,
 9783 instruments
 9784 pink,
-9785 
-
-"Urgh
-9786 -"
-
-And
+9785 \n\n"Urgh
+9786 -"\n\nAnd
 9787 sill
-9788 
-enchant
+9788 \nenchant
 9789 gulped
 9790 dizzy,
 9791 closer.
@@ -11538,8 +9543,7 @@ enchant
 9798 ethley's
 9799 methley's
 9800 n'!
-9801 
-whom
+9801 \nwhom
 9802 Thursday
 9803 grav
 9804 aggrav
@@ -11552,30 +9556,20 @@ whom
 9811 cheering
 9812 Unf
 9813 uspect
-9814 "
-
-"Er
-9815 your
-p
+9814 "\n\n"Er
+9815 your\np
 9816 persuaded
-9817 --"
-
-"
+9817 --"\n\n"
 9818 off?
 9819 shoved
 9820 Christmas.
-9821 -"
-
-"See
+9821 -"\n\n"See
 9822 lunging
 9823 body.
-9824 don't
-want
-9825 
-bearing
+9824 don't\nwant
+9825 \nbearing
 9826 liken
-9827 
-scream
+9827 \nscream
 9828 tugging
 9829 questioning
 9830 prep
@@ -11590,38 +9584,29 @@ scream
 9839 leaves.
 9840 ilhouetted
 9841 reach.
-9842 
-stared
+9842 \nstared
 9843 rumor
 9844 breathed,
 9845 quavering
-9846 	E
+9846 \tE
 9847 1)
-9848 
-chair
+9848 \nchair
 9849 if,
 9850 accept
 9851 been?
-9852 
-has
-9853 
-nearly
-9854 
-Ginny
+9852 \nhas
+9853 \nnearly
+9854 \nGinny
 9855 However,
 9856 jabb
 9857 stoop
 9858 pipe,
-9859 
-windows.
-9860 there
-were
+9859 \nwindows.
+9860 there\nwere
 9861 eyebrows.
 9862 wfully
 9863 Bulstrod
-9864 "
-
-*3
+9864 "\n\n*3
 9865 Sant
 9866 precious
 9867 os!
@@ -11629,8 +9614,7 @@ were
 9869 WILL
 9870 screech
 9871 skull
-9872 his
-n
+9872 his\nn
 9873 straightening
 9874 anting,
 9875 trembling,
@@ -11639,25 +9623,18 @@ n
 9878 hammered
 9879 becoming
 9880 somewhere.
-9881 they
-s
+9881 they\ns
 9882 think!
 9883 Forbidden
 9884 righ',
 9885 wandering
-9886 -"
-"I
+9886 -"\n"I
 9887 alone!
-9888 
-"t
-9889 
-
-Dudley
-9890 a
-th
+9888 \n"t
+9889 \n\nDudley
+9890 a\nth
 9891 els,
-9892 
-he's
+9892 \nhe's
 9893 lfriend
 9894 armor
 9895 iddled
@@ -11666,43 +9643,32 @@ he's
 9898 cess
 9899 subjects
 9900 loose.
-9901 was
-wh
+9901 was\nwh
 9902 stubb
 9903 decorated
 9904 3-
-9905 
-veins
+9905 \nveins
 9906 rusty
-9907 
-
-*%
+9907 \n\n*%
 9908 colle
 9909 uggling
-9910 
-you'd
+9910 \nyou'd
 9911 QUIRY
-9912 
-pocket
-9913 a
-
-sc
-9914 the
-Bludger
+9912 \npocket
+9913 a\n\nsc
+9914 the\nBludger
 9915 places
 9916 okay,
 9917 subsided,
 9918 state
 9919 gaunt
 9920 proceeded
-9921 the
-wrong
+9921 the\nwrong
 9922 sobbed.
 9923 Horn
 9924 almighty
 9925 daubed
-9926 and
-for
+9926 and\nfor
 9927 smirking.
 9928 "Ron
 9929 strangled
@@ -11712,27 +9678,20 @@ for
 9933 pocket,
 9934 searing
 9935 `I
-9936 Great
-H
+9936 Great\nH
 9937 ajor
 9938 ury
-9939 find
-their
-9940 
-cause
+9939 find\ntheir
+9940 \ncause
 9941 surge
 9942 bem
 9943 beh
-9944 
-
-	Harry
+9944 \n\n\tHarry
 9945 weakly,
 9946 pectac
-9947 and
-h
+9947 and\nh
 9948 ints
-9949 
-eye
+9949 \neye
 9950 scal
 9951 "Didn't
 9952 fourteen
@@ -11741,64 +9700,46 @@ eye
 9955 ner
 9956 follow.
 9957 dress.
-9958 
-peering
+9958 \npeering
 9959 ladies
 9960 arranged
 9961 erpent
-9962 
-Halloween
-9963 
-seems
+9962 \nHalloween
+9963 \nseems
 9964 pride
 9965 tastes
 9966 teent
-9967 
-`A
-9968 to
-pick
+9967 \n`A
+9968 to\npick
 9969 twitch
 9970 faintly
 9971 gr
 9972 lud
 9973 ROO
 9974 devast
-9975 "
-
-Snape
+9975 "\n\nSnape
 9976 signal
 9977 vingly.
 9978 ointed
-9979 
-words,
+9979 \nwords,
 9980 elect
 9981 vast,
 9982 pork
 9983 ly;
-9984 
-"That's
+9984 \n"That's
 9985 Yer
-9986 
-completely
-9987 
-around,
-9988 
-expelled.
+9986 \ncompletely
+9987 \naround,
+9988 \nexpelled.
 9989 arkness
-9990 
-"This
+9990 \n"This
 9991 92
 9992 rushing
 9993 Protection
 9994 thoughtfully
-9995 
-deep
-9996 
-
-"Perfect
-9997 
-
-"Listen,
+9995 \ndeep
+9996 \n\n"Perfect
+9997 \n\n"Listen,
 9998 tracks
 9999 march
 10000 incers
@@ -11807,84 +9748,64 @@ deep
 10003 chairs.
 10004 CAR
 10005 handy
-10006 8*
-
-Harry
-10007 
-double
+10006 8*\n\nHarry
+10007 \ndouble
 10008 "Your
 10009 sure?
 10010 busied
 10011 nut
 10012 ounting
 10013 mounting
-10014 
-broom
-10015 
-YOUR
-10016 
-clear
+10014 \nbroom
+10015 \nYOUR
+10016 \nclear
 10017 Hunt?
-10018 
-"B
-10019 
-Petrified.
+10018 \n"B
+10019 \nPetrified.
 10020 huddled
 10021 nails
 10022 gged,
 10023 mayhe
 10024 mayhem
-10025 	He
+10025 \tHe
 10026 roper
-10027 
-
-from
+10027 \n\nfrom
 10028 onorary
 10029 target
-10030 
-sile
+10030 \nsile
 10031 angle
 10032 aggy
 10033 Poltergeist
 10034 offense
 10035 fun.
-10036 
-since
+10036 \nsince
 10037 imly,
 10038 seize
-10039 
-after
+10039 \nafter
 10040 Lockharts
 10041 sneering
 10042 uced
 10043 casting
-10044 
-
-"Of
+10044 \n\n"Of
 10045 nyone
 10046 acon
 10047 shame.
 10048 Pulling
 10049 sweep
-10050 
-waving
+10050 \nwaving
 10051 IR
 10052 tables,
 10053 pruning
-10054 
-
-"Nice
+10054 \n\n"Nice
 10055 stretched
 10056 ked.
 10057 cabinet,
-10058 
-tight
+10058 \ntight
 10059 Heads
 10060 gotta
 10061 age.
 10062 Five
-10063 
-witch
+10063 \nwitch
 10064 dry.
 10065 mas
 10066 straining
@@ -11895,16 +9816,11 @@ witch
 10071 "She's
 10072 sixty
 10073 stout
-10074 the
-Mandra
-10075 --"
-
-Harry
+10074 the\nMandra
+10075 --"\n\nHarry
 10076 leash
-10077 
-either
-10078 
-missed
+10077 \neither
+10078 \nmissed
 10079 enter
 10080 number,
 10081 rewn
@@ -11913,93 +9829,70 @@ missed
 10084 Clearw
 10085 's
 10086 keys
-10087 
-
-"Dear,
+10087 \n\n"Dear,
 10088 ants
 10089 upright
-10090 
-
-"You'd
-10091 
-agre
+10090 \n\n"You'd
+10091 \nagre
 10092 e'd
 10093 Three
 10094 first
 10095 punishment.
-10096 a
-start
-10097 
-sca
+10096 a\nstart
+10097 \nsca
 10098 finding
 10099 jade
 10100 unse
 10101 jade-g
 10102 madly,
 10103 arant
-10104 
-making
+10104 \nmaking
 10105 crowd;
 10106 xhall
 10107 first!
 10108 (which
 10109 aside,
-10110 rang
-out
+10110 rang\nout
 10111 unning,
-10112 the
-foot
-10113 
-closed
+10112 the\nfoot
+10113 \nclosed
 10114 linging
 10115 flinging
 10116 shift
 10117 duck
-10118 "
-
-"In
+10118 "\n\n"In
 10119 already!
 10120 sters
 10121 iary
 10122 boat
-10123 
-trembl
+10123 \ntrembl
 10124 immobile
-10125 could
-p
+10125 could\np
 10126 U-bend
 10127 hatr
 10128 pajamas,
-10129 
-asking
+10129 \nasking
 10130 enet
 10131 Sorcer
 10132 likeness
 10133 tidal
-10134 
-Dobby's
+10134 \nDobby's
 10135 owned
-10136 
-
-"Snape
+10136 \n\n"Snape
 10137 balaclav
 10138 balaclava
 10139 sen
-10140 but
-there
+10140 but\nthere
 10141 horribly
 10142 Polyjuice
-10143 the
-Polyjuice
+10143 the\nPolyjuice
 10144 div
 10145 whistle,
 10146 opping
 10147 imagine
 10148 mine,
 10149 ORT
-10150 
-
-"Ready?
+10150 \n\n"Ready?
 10151 pets.
 10152 retreat
 10153 iggly
@@ -12014,14 +9907,10 @@ Polyjuice
 10162 long.
 10163 Gryffindors'
 10164 therw
-10165 
-
-"For
+10165 \n\n"For
 10166 orb
 10167 istress
-10168 
-
-,
+10168 \n\n,
 10169 toe
 10170 mortal
 10171 rag
@@ -12033,22 +9922,15 @@ Polyjuice
 10177 2-V
 10178 advanced
 10179 auxhall
-10180 
-traveling
+10180 \ntraveling
 10181 hail
 10182 hairs.
-10183 
-away.
-10184 
-headed
+10183 \naway.
+10184 \nheaded
 10185 routine
 10186 wrong,
-10187 
-
-"Already
-10188 
-
-"Someone's
+10187 \n\n"Already
+10188 \n\n"Someone's
 10189 udged
 10190 hood
 10191 Ernie
@@ -12059,23 +9941,19 @@ headed
 10196 else's
 10197 Member
 10198 downward
-10199 
-thing
+10199 \nthing
 10200 ssoming
 10201 amazed,
-10202 
-now.
+10202 \nnow.
 10203 sweaty
 10204 -I
 10205 ines,
 10206 ash.
-10207 
-pun
+10207 \npun
 10208 eronica
 10209 owing
 10210 advent
-10211 his
-wand,
+10211 his\nwand,
 10212 arrow
 10213 burnt
 10214 cran
@@ -12083,65 +9961,50 @@ wand,
 10216 rubies
 10217 Braz
 10218 don't,
-10219 "
-
-"Ah,
-10220 was
-large
+10219 "\n\n"Ah,
+10220 was\nlarge
 10221 "ow!
-10222 lined
-with
+10222 lined\nwith
 10223 solid,
 10224 Dipper
-10225 I
-p
+10225 I\np
 10226 tin'
 10227 irror
-10228 un
-d
+10228 un\nd
 10229 charm
 10230 necess
 10231 necessary.
 10232 ca
 10233 reas
-10234 "
-"What
+10234 "\n"What
 10235 shrugged.
 10236 impression
 10237 Ginny?
 10238 clutches
 10239 share
 10240 powder,
-10241 the
-crowd
+10241 the\ncrowd
 10242 Services
 10243 Dumbledore!
 10244 advise
 10245 speck
-10246 be
-work
-10247 
-nervous.
-10248 
-cab
+10246 be\nwork
+10247 \nnervous.
+10248 \ncab
 10249 `I
 10250 beside
-10251 
-class
+10251 \nclass
 10252 louder.
 10253 tinny!
 10254 ruin
 10255 earsplitting
 10256 cited,
 10257 gnomes.
-10258 2
-
-
+10258 2\n\n
 10259 ite.
 10260 osition,
 10261 so,
-10262 
-hair.
+10262 \nhair.
 10263 uous
 10264 parents.
 10265 background
@@ -12151,12 +10014,10 @@ hair.
 10269 inth
 10270 adst
 10271 glimpse
-10272 decided
-to
+10272 decided\nto
 10273 reversed
 10274 Muggle-
-10275 as
-Dumbledore
+10275 as\nDumbledore
 10276 lilac
 10277 athed
 10278 unlocking
@@ -12180,57 +10041,42 @@ Dumbledore
 10296 ARD
 10297 "St
 10298 ridd
-10299 
-made
+10299 \nmade
 10300 ragog!
 10301 bursting
 10302 exercise
 10303 Force
 10304 enelope
-10305 
-sho
+10305 \nsho
 10306 racted,
 10307 fluxw
 10308 pitch-d
 10309 inked
-10310 than
-
-10311 the
-back
+10310 than\n
+10311 the\nback
 10312 smoke.
 10313 fad
-10314 -"
-
-"That's
+10314 -"\n\n"That's
 10315 low-s
 10316 lord
 10317 low-sl
 10318 What're
-10319 
-gather
-10320 without
-t
+10319 \ngather
+10320 without\nt
 10321 snake's
 10322 l"
 10323 mmediately,
 10324 asses
-10325 you
-he
+10325 you\nhe
 10326 tang
 10327 tangle
-10328 
-
-Hagrid's
-10329 all
-right,
+10328 \n\nHagrid's
+10329 all\nright,
 10330 abruptly.
 10331 ia!
 10332 Over
-10333 -"
-
-Dobby
-10334 
-long
+10333 -"\n\nDobby
+10334 \nlong
 10335 filling
 10336 square
 10337 rian
@@ -12239,41 +10085,30 @@ long
 10340 mainly
 10341 arrival
 10342 anic
-10343 of
-sh
+10343 of\nsh
 10344 uncertainly.
-10345 
-Grang
+10345 \nGrang
 10346 scuttling
 10347 cuff
-10348 Man
-dra
+10348 Man\ndra
 10349 slimy
 10350 fireworks
 10351 ulating
 10352 annons,
 10353 Pro
 10354 puzzled
-10355 
-knows
+10355 \nknows
 10356 gnomes,
 10357 Ravenclaw
-10358 
-Slytherin's
-10359 -"
-The
-10360 
-
-"it
-10361 go
-and
-10362 a
-kind
+10358 \nSlytherin's
+10359 -"\nThe
+10360 \n\n"it
+10361 go\nand
+10362 a\nkind
 10363 Prophet
 10364 working
 10365 brainless
-10366 and
-pe
+10366 and\npe
 10367 knew!
 10368 urplish
 10369 bad.
@@ -12290,12 +10125,8 @@ pe
 10380 beast
 10381 fed
 10382 draining
-10383 16*
-
-
-10384 
-
-*32
+10383 16*\n\n
+10384 \n\n*32
 10385 frozen
 10386 difficulty,
 10387 Dudley.
@@ -12307,42 +10138,30 @@ pe
 10393 spellbooks
 10394 grubby
 10395 pleasantly.
-10396 bedside
-cab
-10397 
-password
-10398 
-table
-10399 Gryffindor
-table
+10396 bedside\ncab
+10397 \npassword
+10398 \ntable
+10399 Gryffindor\ntable
 10400 foggy.
-10401 "
-
-Just
-10402 
-cur
+10401 "\n\nJust
+10402 \ncur
 10403 partly
 10404 torches
 10405 ommon
 10406 igging
 10407 pages.
 10408 otely
-10409 
-leg
+10409 \nleg
 10410 ests
 10411 strolled
 10412 apply
-10413 "
-
-2
-10414 
-together,
+10413 "\n\n2
+10414 \ntogether,
 10415 eeing
 10416 Seeing
 10417 falter
 10418 subjects,
-10419 of
-Uncle
+10419 of\nUncle
 10420 booming
 10421 fruitc
 10422 cused
@@ -12351,51 +10170,36 @@ Uncle
 10425 stood,
 10426 affect
 10427 toen
-10428 
-
-Even
+10428 \n\nEven
 10429 alleng
 10430 challeng
 10431 oster.
 10432 flailing
 10433 un,
-10434 
-way
+10434 \nway
 10435 Everything
 10436 revive
 10437 say?
 10438 ampered
-10439 "
-
-Madam
+10439 "\n\nMadam
 10440 atisf
-10441 the
-ch
-10442 had
-just
+10441 the\nch
+10442 had\njust
 10443 IF
-10444 was
-l
-10445 
-
-"Where
-10446 
-permission.
+10444 was\nl
+10445 \n\n"Where
+10446 \npermission.
 10447 result
-10448 "
-
-"No
+10448 "\n\n"No
 10449 cons
 10450 woolly
 10451 choice,
 10452 onight
 10453 eared.
 10454 appeared.
-10455 
-co
+10455 \nco
 10456 spi
-10457 
-cover
+10457 \ncover
 10458 jured
 10459 conjured
 10460 sunny
@@ -12405,36 +10209,28 @@ cover
 10464 um,
 10465 lap
 10466 ores
-10467 
-Justin
+10467 \nJustin
 10468 bers
 10469 umber
 10470 yet?
 10471 Herbology,
-10472 You-
-Know-Who
+10472 You-\nKnow-Who
 10473 screaming
 10474 elcome,
 10475 fretfully.
 10476 "However,
 10477 RR
-10478 
-having
+10478 \nhaving
 10479 escape.
 10480 odd,
-10481 
-exam
-10482 
-exams
+10481 \nexam
+10482 \nexams
 10483 rocks
-10484 the
-entrance
-10485 
-they?
+10484 the\nentrance
+10485 \nthey?
 10486 high.
 10487 advis
-10488 his
-broomstick
+10488 his\nbroomstick
 10489 shaggy
 10490 examined
 10491 steps
@@ -12446,10 +10242,8 @@ broomstick
 10497 racing
 10498 drows
 10499 ary,
-10500 
-know,
-10501 
-"Hello,
+10500 \nknow,
+10501 \n"Hello,
 10502 riends
 10503 ioned
 10504 aws
@@ -12458,73 +10252,51 @@ know,
 10507 resent
 10508 -new
 10509 engra
-10510 -"
-Harry
-10511 
-sons
-10512 a
-sons
-10513 "
-
-Fawkes
+10510 -"\nHarry
+10511 \nsons
+10512 a\nsons
+10513 "\n\nFawkes
 10514 ends.
 10515 called.
 10516 0*
 10517 HI
 10518 osed,
 10519 sway
-10520 
-
-"Thank
+10520 \n\n"Thank
 10521 lesh-E
-10522 
-smashed
+10522 \nsmashed
 10523 believe?
 10524 Flesh-E
 10525 fabulous
-10526 
-slowly
+10526 \nslowly
 10527 shrew
-10528 
-feet.
+10528 \nfeet.
 10529 "because
-10530 "
-F
+10530 "\nF
 10531 mop
 10532 ouncing
 10533 venomous
-10534 
-these
-10535 
-
-"Your
+10534 \nthese
+10535 \n\n"Your
 10536 framed
 10537 released
-10538 
-bund
+10538 \nbund
 10539 oddly
 10540 unacc
 10541 trunk;
 10542 or-sh
 10543 endless
-10544 
-what's
+10544 \nwhat's
 10545 "For
-10546 
-eyes,
+10546 \neyes,
 10547 24
 10548 chanc
 10549 happier
-10550 
-
-"Quidditch
+10550 \n\n"Quidditch
 10551 gn
-10552 -"
-
-Professor
+10552 -"\n\nProfessor
 10553 shrewd
-10554 
-shudd
+10554 \nshudd
 10555 worried.
 10556 snarl
 10557 glove
@@ -12544,13 +10316,11 @@ shudd
 10571 clearing.
 10572 this!
 10573 Mudbloods!
-10574 
-walk
+10574 \nwalk
 10575 mumbled,
 10576 partner
 10577 -1
-10578 
-glance
+10578 \nglance
 10579 peer
 10580 -"
 10581 lucky
@@ -12559,67 +10329,45 @@ glance
 10584 muck
 10585 measure
 10586 flar
-10587 
-stepped
-10588 it
-back
-10589 
-
-"Mr.
+10587 \nstepped
+10588 it\nback
+10589 \n\n"Mr.
 10590 hest
 10591 Hagrid,
 10592 BEHIND
 10593 and.
-10594 
-dormitory.
+10594 \ndormitory.
 10595 passage,
-10596 best
-friend
-10597 able
-to
+10596 best\nfriend
+10597 able\nto
 10598 nemies
-10599 -"
-
-"What
-10600 
-amulets,
-10601 
-pink
-10602 at
-Hogwarts,
-10603 
-questions
-10604 
-meaning
+10599 -"\n\n"What
+10600 \namulets,
+10601 \npink
+10602 at\nHogwarts,
+10603 \nquestions
+10604 \nmeaning
 10605 crowing
 10606 dormitories
 10607 NDER
-10608 ran
-toward
+10608 ran\ntoward
 10609 Fred
-10610 
-team.
-10611 
-saying,
+10610 \nteam.
+10611 \nsaying,
 10612 hut
-10613 know
-where
+10613 know\nwhere
 10614 "Or
 10615 ag,
 10616 expression,
 10617 izarre
-10618 and
-bl
-10619 
-Lord
-10620 
-everything
+10618 and\nbl
+10619 \nLord
+10620 \neverything
 10621 ash,
 10622 sputter
 10623 furry
 10624 IGHT
-10625 this
-year
+10625 this\nyear
 10626 leave.
 10627 trund
 10628 ppling
@@ -12627,108 +10375,78 @@ year
 10630 basket.
 10631 aggling
 10632 -covered
-10633 people
-were
-10634 
-number
+10633 people\nwere
+10634 \nnumber
 10635 comes
 10636 Norris?
-10637 in
-m
+10637 in\nm
 10638 pincers.
 10639 elder
 10640 thie
-10641 
-corridor
+10641 \ncorridor
 10642 idea.
 10643 Dursleys,
 10644 "Ginny
 10645 speeding
-10646 
-
-"Morning,
+10646 \n\n"Morning,
 10647 ches,
 10648 package
-10649 
-hour
-10650 
-above
+10649 \nhour
+10650 \nabove
 10651 remember,
-10652 they
-
-*
+10652 they\n\n*
 10653 crossing
 10654 earli
 10655 terrified,
-10656 
-Halloween,
+10656 \nHalloween,
 10657 Dippet
 10658 ounds
-10659 
-sn
+10659 \nsn
 10660 ommitt
 10661 ommittee
 10662 man
 10663 broadly.
-10664 from
-under
+10664 from\nunder
 10665 inute
-10666 toward
-the
+10666 toward\nthe
 10667 owered
 10668 floated
 10669 gives
-10670 from
-a
-10671 -
-it
+10670 from\na
+10671 -\nit
 10672 colleag
 10673 month,
 10674 pieces
-10675 
-
-"Ha!
+10675 \n\n"Ha!
 10676 business.
 10677 cut
-10678 and
-S
+10678 and\nS
 10679 realiz
 10680 joy
 10681 Spiders
-10682 
-
-"Voldemort
-10683 "
-"No,
+10682 \n\n"Voldemort
+10683 "\n"No,
 10684 glowing
-10685 -"
-
-"Who
+10685 -"\n\n"Who
 10686 peanut
 10687 constrictor
 10688 entered
 10689 messages
 10690 smallest
-10691 it
-is
+10691 it\nis
 10692 boys,
 10693 picture?
 10694 flames.
 10695 tug
-10696 took
-hold
-10697 
-then
-10698 
-
-Sh
+10696 took\nhold
+10697 \nthen
+10698 \n\nSh
 10699 fiIthy
 10700 behavi
 10701 auldron.
 10702 attempt
 10703 toothy
-10704 looked
-like
+10704 looked\nlike
 10705 narrowed
 10706 enthusias
 10707 rule
@@ -12739,12 +10457,10 @@ like
 10712 ajar.
 10713 "Right
 10714 ham
-10715 
-always
+10715 \nalways
 10716 loy
 10717 loyal
-10718 said
-Harry
+10718 said\nHarry
 10719 sum
 10720 violet
 10721 bookshelves.
@@ -12752,15 +10468,11 @@ Harry
 10723 stepping
 10724 legged
 10725 larger
-10726 
-flying
+10726 \nflying
 10727 Trans
-10728 
-
-'
+10728 \n\n'
 10729 gathering
-10730 
-themselves.
+10730 \nthemselves.
 10731 landing,
 10732 gloomily.
 10733 loor
@@ -12768,9 +10480,7 @@ themselves.
 10735 inutes
 10736 Weasleys.
 10737 "Take
-10738 "
-
-"This
+10738 "\n\n"This
 10739 1.
 10740 agrid's
 10741 shaking.
@@ -12778,45 +10488,31 @@ themselves.
 10743 hatred.
 10744 frightening
 10745 taken.
-10746 
-po
+10746 \npo
 10747 cake
 10748 Cornelius,
-10749 "
-Lockhart
+10749 "\nLockhart
 10750 duty
-10751 
-
-Five
-10752 
-ter
-10753 once
-more
+10751 \n\nFive
+10752 \nter
+10753 once\nmore
 10754 caretaker,
-10755 
-panic
+10755 \npanic
 10756 thudd
 10757 thudded
-10758 
-"You'd
+10758 \n"You'd
 10759 crossbow
 10760 passages
 10761 Rods
 10762 dad's
-10763 
-
-"Aren't
-10764 
-bedroom
-10765 
-mind.
+10763 \n\n"Aren't
+10764 \nbedroom
+10765 \nmind.
 10766 jet-black
-10767 
-doub
+10767 \ndoub
 10768 boss
 10769 utterly
-10770 Lord
-Voldemort
+10770 Lord\nVoldemort
 10771 extraordinary
 10772 live
 10773 specially
@@ -12827,85 +10523,63 @@ Voldemort
 10778 taunting
 10779 une
 10780 over,
-10781 
-silent
-10782 of
-t
+10781 \nsilent
+10782 of\nt
 10783 theory,
 10784 actic
 10785 comf
 10786 mark
-10787 and
-f
+10787 and\nf
 10788 sport
 10789 30
 10790 jeering
 10791 resur
 10792 resurf
 10793 th,
-10794 
-sell
+10794 \nsell
 10795 evening
 10796 opular
 10797 -eyed.
 10798 screams
-10799 
-hundred
-10800 
-glasses
-10801 
-me.
+10799 \nhundred
+10800 \nglasses
+10801 \nme.
 10802 please
 10803 Ministry,
 10804 "C'mon,
 10805 pickled
 10806 sat,
-10807 
-loose
+10807 \nloose
 10808 junk
 10809 Hello,
 10810 away
 10811 Creature
 10812 fallen
 10813 pitiful
-10814 the
-bo
-10815 the
-boarhound
+10814 the\nbo
+10815 the\nboarhound
 10816 Cross
 10817 omm
 10818 cond
-10819 
-
-th
+10819 \n\nth
 10820 ay,
-10821 
-young
+10821 \nyoung
 10822 adstool
 10823 flashing.
 10824 song,
-10825 
-beak
+10825 \nbeak
 10826 gling
-10827 
-something.
-10828 
-
-t
+10827 \nsomething.
+10828 \n\nt
 10829 waking
-10830 rest
-of
+10830 rest\nof
 10831 students,
 10832 hew
-10833 
-
-No
+10833 \n\nNo
 10834 otion.
-10835 ly
-at
+10835 ly\nat
 10836 swear
-10837 
-years
+10837 \nyears
 10838 sweating
 10839 meddles
 10840 remotely
@@ -12914,40 +10588,29 @@ years
 10843 antidot
 10844 web,
 10845 chim
-10846 a
-long,
-10847 
-
-"One
+10846 a\nlong,
+10847 \n\n"One
 10848 white.
 10849 Rubeus,
 10850 punished
 10851 boasting
 10852 ordered
-10853 
-blocked
-10854 
-lo
+10853 \nblocked
+10854 \nlo
 10855 where.
 10856 phoenix,
 10857 meal
 10858 jol
 10859 blackboard.
 10860 drink.
-10861 marble
-stair
+10861 marble\nstair
 10862 tones.
 10863 Slytherin?
-10864 
-roosters
-10865 
-
-"Bl
+10864 \nroosters
+10865 \n\n"Bl
 10866 steep
 10867 '-
-10868 
-
-"Sit
+10868 \n\n"Sit
 10869 pairs
 10870 Exploding
 10871 uncomfortable.
@@ -12961,25 +10624,17 @@ roosters
 10879 swerved
 10880 chin.
 10881 ucky
-10882 
-diary
+10882 \ndiary
 10883 asped
-10884 Professor
-S
+10884 Professor\nS
 10885 unnaturally
-10886 prefect
-b
+10886 prefect\nb
 10887 dim,
-10888 prefect
-bad
+10888 prefect\nbad
 10889 oster,
 10890 avoided
-10891 -"
-
-P
-10892 "
-
-Percy
+10891 -"\n\nP
+10892 "\n\nPercy
 10893 Halloween.
 10894 rattling
 10895 whispering
@@ -12987,110 +10642,82 @@ Percy
 10897 sin
 10898 ORD
 10899 bloke
-10900 top
-of
+10900 top\nof
 10901 istance
 10902 Cannons,
-10903 and
-deep
+10903 and\ndeep
 10904 drooped
 10905 ORDER
 10906 ounter
 10907 bandages,
 10908 aten
 10909 display
-10910 had
-pulled
+10910 had\npulled
 10911 concealed
 10912 Petrified,
-10913 Gryffindor
-Tower,
+10913 Gryffindor\nTower,
 10914 Guide
 10915 Ah
-10916 -"
-
-"P
+10916 -"\n\n"P
 10917 shredded
 10918 -ne
 10919 paying
 10920 IT
 10921 distracted
-10922 I
-know
-10923 
-would've
+10922 I\nknow
+10923 \nwould've
 10924 broom,
-10925 "
-"I
+10925 "\n"I
 10926 hausted,
 10927 -you
-10928 trying
-to
+10928 trying\nto
 10929 defeated
 10930 YOU.
 10931 puffs
-10932 their
-faces.
+10932 their\nfaces.
 10933 earlier
 10934 dirt
-10935 
-Grade
-10936 the
-Dursleys.
-10937 
-shouted,
+10935 \nGrade
+10936 the\nDursleys.
+10937 \nshouted,
 10938 brave,
-10939 
-Charming
+10939 \nCharming
 10940 mostly
-10941 
-
-that
-10942 
-
-Moaning
+10941 \n\nthat
+10942 \n\nMoaning
 10943 collap
 10944 afe
 10945 fanc
 10946 Blotts.
 10947 urred
 10948 occurred
-10949 
-An
+10949 \nAn
 10950 read,
 10951 os.
-10952 
-dormitory
-10953 ering
-s
+10952 \ndormitory
+10953 ering\ns
 10954 downstairs.
 10955 Firew
 10956 inal
 10957 erted
 10958 screwed
-10959 ears
-fl
-10960 ears
-flapp
-10961 
-scram
+10959 ears\nfl
+10960 ears\nflapp
+10961 \nscram
 10962 Jordan.
 10963 ever,
 10964 Bludger,
 10965 Sick
 10966 trained
 10967 hurtled
-10968 many
-t
+10968 many\nt
 10969 empty
 10970 min
 10971 human
 10972 ec
 10973 notes
-10974 the
-Forbidden
-10975 
-inform
+10974 the\nForbidden
+10975 \ninform
 10976 ourselves
 10977 stew
 10978 omped
@@ -13108,50 +10735,36 @@ inform
 10990 talk,
 10991 Hogwarts!
 10992 drank
-10993 he
-sp
-10994 
-cann
-10995 the
-clo
+10993 he\nsp
+10994 \ncann
+10995 the\nclo
 10996 rangers,
 10997 art,
 10998 umped,
-10999 "
-
-S
+10999 "\n\nS
 11000 story.
-11001 "
-
-St
+11001 "\n\nSt
 11002 murd
 11003 murdered
-11004 
-inter
+11004 \ninter
 11005 Harry;
 11006 Slug
 11007 spells
 11008 steered
 11009 somersaul
 11010 building
-11011 
-allowed
+11011 \nallowed
 11012 eacher
-11013 the
-teacher
+11013 the\nteacher
 11014 retorted
 11015 wearing.
 11016 Beat
-11017 
-direct
+11017 \ndirect
 11018 upper
-11019 
-
-"What,
+11019 \n\n"What,
 11020 butter
 11021 "Dudley
-11022 
-hope
+11022 \nhope
 11023 slimy,
 11024 concent
 11025 concentr
@@ -13163,53 +10776,38 @@ hope
 11031 njoy
 11032 Cloak.
 11033 urther
-11034 
-further
+11034 \nfurther
 11035 grad
 11036 avorite
 11037 scurrying
-11038 "
-
-"Who
-11039 
-display
+11038 "\n\n"Who
+11039 \ndisplay
 11040 ELY
-11041 and
-sending
+11041 and\nsending
 11042 ich's
 11043 umming
 11044 away!
 11045 why's
 11046 guilty
-11047 A
-second
+11047 A\nsecond
 11048 to;
-11049 
-twinkling
+11049 \ntwinkling
 11050 flowerpot.
 11051 udent
 11052 next.
-11053 the
-counter
+11053 the\ncounter
 11054 ems
 11055 identical
-11056 
-
-"Riddle
-11057 "I
-don't
+11056 \n\n"Riddle
+11057 "I\ndon't
 11058 color,
 11059 perch
 11060 iron
 11061 booksh
-11062 
-
-"Somewhere
+11062 \n\n"Somewhere
 11063 please,
-11064 
-flashing
-11065 
-backed
+11064 \nflashing
+11065 \nbacked
 11066 twigs
 11067 erly
 11068 ANOT
@@ -13217,23 +10815,17 @@ backed
 11070 vaults
 11071 bruis
 11072 bruised,
-11073 then
-
-He
+11073 then\n\nHe
 11074 insisting
 11075 break.
 11076 Yeti
-11077 
-fire
-11078 -"
-
-"Don't
+11077 \nfire
+11078 -"\n\n"Don't
 11079 shut,
 11080 punishment
 11081 aimed
 11082 buried
-11083 
-Through
+11083 \nThrough
 11084 Flint.
 11085 argument
 11086 ty
@@ -13246,148 +10838,103 @@ Through
 11093 suddenly.
 11094 misty,
 11095 puzzled,
-11096 
-
-"Silence!
-11097 at
-Malfoy
+11096 \n\n"Silence!
+11097 at\nMalfoy
 11098 stone-cold
 11099 examp
 11100 movement
 11101 ev
 11102 griev
 11103 grievously
-11104 un
-der
-11105 off
-the
+11104 un\nder
+11105 off\nthe
 11106 up!
 11107 studying
-11108 been
-taken
+11108 been\ntaken
 11109 hold
-11110 
-Hagrid's
+11110 \nHagrid's
 11111 WL.
 11112 ecree
 11113 firmly.
 11114 disgusting.
-11115 
-
-by
+11115 \n\nby
 11116 shudder
 11117 somersault.
-11118 
-
-"`
-11119 
-
-Through
+11118 \n\n"`
+11119 \n\nThrough
 11120 record.
-11121 
-
-"Brilliant
-11122 -"
-
-"My
+11121 \n\n"Brilliant
+11122 -"\n\n"My
 11123 help.
 11124 in',
 11125 Tower.
 11126 aited
 11127 or-sharp
-11128 
-dist
-11129 ='
-
-*16
-11130 -"
-
-"Not
-11131 
-yell
+11128 \ndist
+11129 ='\n\n*16
+11130 -"\n\n"Not
+11131 \nyell
 11132 basilisk.
 11133 ting,
-11134 
-
-"W-what
+11134 \n\n"W-what
 11135 Wizarding
 11136 looks,
-11137 Percy
-Weasley
+11137 Percy\nWeasley
 11138 Repellent,
 11139 olden
 11140 Golden
 11141 ap,
-11142 
-why
+11142 \nwhy
 11143 BRING
 11144 imply!
-11145 had
-already
+11145 had\nalready
 11146 liv
 11147 livid
 11148 What
 11149 bacon.
 11150 andlelight.
 11151 id
-11152 
-here.
+11152 \nhere.
 11153 ,
 11154 -blue
-11155 "
-
-Mrs.
+11155 "\n\nMrs.
 11156 convinced
 11157 azing!
-11158 
-I'd
+11158 \nI'd
 11159 ghost?
 11160 ceive
-11161 on
-s
+11161 on\ns
 11162 ICE
-11163 Ron
-
+11163 Ron\n
 11164 exam,
 11165 "Lucius
 11166 softly,
-11167 like
-the
+11167 like\nthe
 11168 Creevey.
-11169 
-small,
-11170 
-Charming-Smile
-11171 
-threw
+11169 \nsmall,
+11170 \nCharming-Smile
+11171 \nthrew
 11172 animal
 11173 LEAVE
 11174 uggish
-11175 a
-long
+11175 a\nlong
 11176 orror
 11177 remarkable
 11178 ways
-11179 a
-chair.
+11179 a\nchair.
 11180 ozing
 11181 OBBY'S
 11182 servant,
-11183 him
-to
-11184 the
-fact
+11183 him\nto
+11184 the\nfact
 11185 wn
 11186 normal.
 11187 "No,
-11188 to
-make
+11188 to\nmake
 11189 eating,
 11190 glided
-11191 over
-the
-11192 though
-they
+11191 over\nthe
+11192 though\nthey
 11193 beak.
 11194 loves
 11195 -e
@@ -13399,73 +10946,54 @@ they
 11201 troll
 11202 beaut
 11203 beautiful
-11204 
-
-w
+11204 \n\nw
 11205 ues
 11206 pouchy
 11207 normally
 11208 with,
 11209 delicious
-11210 
-died
+11210 \ndied
 11211 bedsp
 11212 bedspread,
-11213 
-far
-11214 the
-cour
-11215 the
-courtyard
+11213 \nfar
+11214 the\ncour
+11215 the\ncourtyard
 11216 emy,
 11217 Vauxhall
-11218 behind
-the
+11218 behind\nthe
 11219 basilisk,
 11220 disgusting
-11221 
-
-5
+11221 \n\n5
 11222 blood-
 11223 glossy
-11224 the
-windshield.
+11224 the\nwindshield.
 11225 OL
 11226 Knockturn
 11227 GU
 11228 ludic
 11229 Heir,
-11230 
-wrote
-11231 a
-particularly
-11232 
-today
-11233 
-control
+11230 \nwrote
+11231 a\nparticularly
+11232 \ntoday
+11233 \ncontrol
 11234 dear?
 11235 uncons
 11236 footsteps,
 11237 autograph
-11238 
-better
+11238 \nbetter
 11239 super
 11240 manner
 11241 pok
 11242 silent,
 11243 shelf,
-11244 a
-s
-11245 for
-Hermione
+11244 a\ns
+11245 for\nHermione
 11246 wander
 11247 downward,
 11248 Was
 11249 perf
-11250 -"
-"W
-11251 
-dep
+11250 -"\n"W
+11251 \ndep
 11252 yawned
 11253 "with
 11254 ifteen
@@ -13495,31 +11023,22 @@ dep
 11278 Dippet.
 11279 Seamus,
 11280 Santa
-11281 
-furiously
+11281 \nfuriously
 11282 date
-11283 
-killing
+11283 \nkilling
 11284 hanging,
 11285 Yawn
 11286 Yawning
 11287 inian
-11288 
-
-"Pro
+11288 \n\n"Pro
 11289 edging
-11290 years
-ago,
+11290 years\nago,
 11291 people's
 11292 then!
-11293 
-
-Lockhart's
+11293 \n\nLockhart's
 11294 prefects
-11295 
-"Professor
-11296 it
-in
+11295 \n"Professor
+11296 it\nin
 11297 fiercely,
 11298 sets
 11299 unusually
@@ -13527,81 +11046,57 @@ in
 11301 de-gnome
 11302 assistant,
 11303 ajorca
-11304 the
-best
+11304 the\nbest
 11305 Majorca
 11306 dripping
 11307 iac
 11308 maniac
 11309 arrive
 11310 Ernie.
-11311 
-
-"Blime
-11312 
-
-"Blimey,
+11311 \n\n"Blime
+11312 \n\n"Blimey,
 11313 broom.
 11314 false
 11315 nightd
 11316 themsel
 11317 babble
 11318 freez
-11319 
-
-"Uh-oh,
+11319 \n\n"Uh-oh,
 11320 horror.
 11321 how's
 11322 2*
 11323 illeg
 11324 illegal
-11325 the
-Mandrakes
+11325 the\nMandrakes
 11326 moving;
 11327 96
 11328 mistress
-11329 and
-wizards
+11329 and\nwizards
 11330 see?
-11331 
-
-"Follow
+11331 \n\n"Follow
 11332 ridge
 11333 players
 11334 Written
-11335 
-"She
+11335 \n"She
 11336 rawled
 11337 He,
 11338 Such
-11339 
-pack
-11340 -"
-
-It
+11339 \npack
+11340 -"\n\nIt
 11341 list.
-11342 
-de
-11343 more
-even
-11344 
-brilliant
-11345 her
-b
-11346 
-Ravenclaw
-11347 
-Ravenclaw,
+11342 \nde
+11343 more\neven
+11344 \nbrilliant
+11345 her\nb
+11346 \nRavenclaw
+11347 \nRavenclaw,
 11348 resigned
 11349 ecst
 11350 never,
-11351 
-working
-11352 
-Percy
+11351 \nworking
+11352 \nPercy
 11353 watch.
-11354 
-ap
+11354 \nap
 11355 briskly
 11356 upward,
 11357 Perhaps
@@ -13609,15 +11104,12 @@ ap
 11359 gloomy
 11360 world,
 11361 git,
-11362 Professor
-Sprout
+11362 Professor\nSprout
 11363 film
 11364 happily,
 11365 pale,
 11366 foolish
-11367 
-
-"En
+11367 \n\n"En
 11368 nervous,
 11369 stuttered
 11370 roof.
@@ -13636,33 +11128,25 @@ Sprout
 11383 his,
 11384 luggage
 11385 Basilisk,
-11386 
-anyway?
-11387 
-missing
+11386 \nanyway?
+11387 \nmissing
 11388 ram
 11389 blankly.
 11390 bewitching
 11391 boring
 11392 sadly.
 11393 Bludger?
-11394 
-
-"Er,
+11394 \n\n"Er,
 11395 entw
 11396 untidily
 11397 drawers
-11398 eyes
-glittering
-11399 weren't
-allowed
+11398 eyes\nglittering
+11399 weren't\nallowed
 11400 grin,
 11401 car?
 11402 Errol's
-11403 
-really
-11404 as
-they
+11403 \nreally
+11404 as\nthey
 11405 retrie
 11406 retrieved
 11407 oonlight
@@ -13671,8 +11155,7 @@ they
 11410 headlights
 11411 example
 11412 bothered
-11413 and
-gn
+11413 and\ngn
 11414 issuing
 11415 slit
 11416 Hermione's.
@@ -13683,95 +11166,73 @@ gn
 11421 counter,
 11422 escorted
 11423 "if
-11424 
-Nimbus
+11424 \nNimbus
 11425 out-of-
-11426 
-order
+11426 \norder
 11427 "I
 11428 umbrella
 11429 message,
 11430 doorway,
 11431 disappointed.
 11432 ayed
-11433 could
-feel
+11433 could\nfeel
 11434 obvious.
 11435 fitted
 11436 lazily,
-11437 -"
-
-"Where
+11437 -"\n\n"Where
 11438 ghost.
 11439 prospect
-11440 
-seen
+11440 \nseen
 11441 approached,
 11442 'mon
-11443 just
-caught
-11444 than
-usual.
+11443 just\ncaught
+11444 than\nusual.
 11445 yelled.
 11446 Cleansweep
 11447 antly,
 11448 limb
-11449 then
-he
+11449 then\nhe
 11450 scramble
 11451 place?
 11452 two,
-11453 it
-out
+11453 it\nout
 11454 prompt
 11455 aching
 11456 ")
 11457 fell,
 11458 hurt,
 11459 inch,
-11460 -"
-
-Snape
+11460 -"\n\nSnape
 11461 pause,
 11462 grump
 11463 creak
 11464 Are
-11465 
-
-"Watch
+11465 \n\n"Watch
 11466 bling
 11467 agga
 11468 bobbing
 11469 raight
 11470 blood,
 11471 tufty
-11472 
-disappeared
+11472 \ndisappeared
 11473 proud
 11474 ANOTHER
 11475 qual
-11476 I've
-been
+11476 I've\nbeen
 11477 ule.
-11478 
-bedroom.
+11478 \nbedroom.
 11479 cat-f
 11480 cat-flap
 11481 cleaning
-11482 and
-my
+11482 and\nmy
 11483 Brazil
 11484 M!
 11485 Parseltongue,
-11486 and
-deeper
+11486 and\ndeeper
 11487 desperate
 11488 pension
-11489 through
-the
-11490 "
-
-"Sorry
+11489 through\nthe
+11490 "\n\n"Sorry
 11491 lor
 11492 loringly
 11493 MAGIC
@@ -13781,9 +11242,7 @@ the
 11497 Swelling
 11498 Haven't
 11499 tonight
-11500 
-
-"Here
+11500 \n\n"Here
 11501 ifet
 11502 iety
 11503 department,
@@ -13791,8 +11250,7 @@ the
 11505 squat
 11506 outb
 11507 cautious
-11508 
-broomstick
+11508 \nbroomstick
 11509 Un
 11510 paper,
 11511 guid
@@ -13801,23 +11259,18 @@ broomstick
 11514 Hufflepuffs
 11515 otherwise
 11516 brist
-11517 to
-Harry.
+11517 to\nHarry.
 11518 exposed,
 11519 sulk
 11520 bring
-11521 
-victim
-11522 
-hurrying
+11521 \nvictim
+11522 \nhurrying
 11523 Arts.
-11524 of
-your
+11524 of\nyour
 11525 piped
 11526 handles
 11527 papers
-11528 
-tle
+11528 \ntle
 11529 blinked
 11530 hunt
 11531 raciously
@@ -13826,57 +11279,40 @@ tle
 11534 painful,
 11535 xed.
 11536 Potions.
-11537 
-thinking
+11537 \nthinking
 11538 ields
 11539 locked
 11540 swig
-11541 the
-door,
-11542 "
-
-"But,
+11541 the\ndoor,
+11542 "\n\n"But,
 11543 noises.
 11544 while.
 11545 sembly
 11546 cards,
 11547 activity
-11548 the
-snake
-11549 "
-
-"Certainly,
-11550 -"
-
-Hermione
+11548 the\nsnake
+11549 "\n\n"Certainly,
+11550 -"\n\nHermione
 11551 photographer
-11552 
-waited
-11553 Ma
-sons
+11552 \nwaited
+11553 Ma\nsons
 11554 salmon
 11555 eeps
-11556 the
-Dursleys
+11556 the\nDursleys
 11557 dirty,
-11558 
-burst
+11558 \nburst
 11559 Wood's
 11560 Beg
 11561 forever?
 11562 Mason.
 11563 news.
 11564 itself.
-11565 "
-
-Hermione's
+11565 "\n\nHermione's
 11566 arriving
 11567 aqu
 11568 cush
 11569 ten.
-11570 
-
-"Nothing,
+11570 \n\n"Nothing,
 11571 84*
 11572 age
 11573 rotten
@@ -13893,26 +11329,18 @@ Hermione's
 11584 slightest
 11585 suff
 11586 suffered
-11587 lot
-of
+11587 lot\nof
 11588 classroom.
 11589 danc
 11590 breath:
 11591 elf
 11592 Thomas
-11593 
-"So
-11594 and
-as
+11593 \n"So
+11594 and\nas
 11595 crouched
-11596 
-
-"Dumbledore
-11597 
-
-"Dumbledore's
-11598 
-Wanderings
+11596 \n\n"Dumbledore
+11597 \n\n"Dumbledore's
+11598 \nWanderings
 11599 sick.
 11600 loophole
 11601 feast.
@@ -13928,12 +11356,10 @@ Wanderings
 11611 AT
 11612 merrily
 11613 stup
-11614 and
-the
+11614 and\nthe
 11615 signs
 11616 hedge.
-11617 Voyages
-with
+11617 Voyages\nwith
 11618 Longbottom,
 11619 believing
 11620 school's
@@ -13943,13 +11369,10 @@ with
 11624 "They're
 11625 ominous
 11626 bemused
-11627 had
-turned
+11627 had\nturned
 11628 ets.
 11629 hugged
-11630 
-
-Gryffindor
+11630 \n\nGryffindor
 11631 ions.
 11632 message.
 11633 tell,
@@ -13961,33 +11384,27 @@ Gryffindor
 11639 anxiously,
 11640 politely,
 11641 Blotts
-11642 to
-know
+11642 to\nknow
 11643 clothes
 11644 reading,
 11645 Flich's
 11646 days.
 11647 ses,
 11648 ress,
-11649 the
-dis
+11649 the\ndis
 11650 OOK
 11651 frightened
 11652 dormitor
 11653 worse,
 11654 heartily.
-11655 -"
-
-"R
+11655 -"\n\n"R
 11656 ashamed
 11657 ardly
 11658 J.
-11659 you
-
+11659 you\n
 11660 rums
 11661 skelet
-11662 
-Ron,
+11662 \nRon,
 11663 cellent.
 11664 pudding
 11665 go?
@@ -13995,24 +11412,16 @@ Ron,
 11667 d'yeh
 11668 attacker,
 11669 remarks
-11670 
-bound
-11671 
-homework
-11672 
-breath
+11670 \nbound
+11671 \nhomework
+11672 \nbreath
 11673 asked,
-11674 the
-Slytherins
+11674 the\nSlytherins
 11675 Wizardry
 11676 ickering.
 11677 offered
-11678 
-
-"Eat
-11679 
-
-Something
+11678 \n\n"Eat
+11679 \n\nSomething
 11680 myself,
 11681 uffy.
 11682 plumb
@@ -14030,8 +11439,6 @@ Something
 11694 spy,
 11695 themselves,
 11696 wife.
-11697 with
-the
+11697 with\nthe
 11698 shiny
-11699 up
-and
+11699 up\nand

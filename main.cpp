@@ -20,9 +20,9 @@ int main() {
 
         std::cout << std::endl;
 
-        Merges merges;
-        merges.GetWords();
-        return 0;
+        //Merges merges;
+        //merges.GetWords();
+
         std::vector<uint32_t> v;
         v = tokenizer.encode(request);
 

@@ -114,8 +114,32 @@ Tokenizer::Tokenizer() {
             auto target_word = *words.begin();
 
             auto str = std::ranges::to<std::string>(target_word);
-            id_to_token.push_back(str);
-            token_to_id[str] = id_to_token.size() - 1;
+            std::string unescaped;
+            unescaped.reserve(str.size());
+            for (size_t k = 0; k < str.size(); ++k) {
+                if (str[k] == '\\' && k + 1 < str.size()) {
+                    if (str[k+1] == 'n') {
+                        unescaped += '\n'; ++k;
+                    }
+                    else if (str[k+1] == 'r') {
+                        unescaped += '\r'; ++k;
+                    }
+                    else if (str[k+1] == 't') {
+                        unescaped += '\t'; ++k;
+                    }
+                    else if (str[k+1] == '\\') {
+                        unescaped += '\\'; ++k;
+                    }
+                    else {
+                        unescaped += str[k];
+                    }
+                } else {
+                    unescaped += str[k];
+                }
+            }
+
+            id_to_token.push_back(unescaped);
+            token_to_id[unescaped] = id_to_token.size() - 1;
         }
 
         file.close();
