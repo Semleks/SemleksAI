@@ -3,12 +3,11 @@
 
 #include "semleks/Tokenizer.h"
 #include "semleks/Trainer/Trainer.h"
-
-#include "../Merges/Merges.h"
+#include "semleks/Embedding/Embedding.h"
 
 #include "semleks/Common.h"
 #include "semleks/Math.h"
-#include "semleks/Embedding/Embedding.h"
+#include "semleks/Trainer/OutputLayer.h"
 
 int main() {
     std::cout << "Hello, bro! It's SemleksAI. You can write ur questions:" << std::endl;
@@ -69,10 +68,29 @@ int main() {
 
         std::cout << std::endl;
         std::cout << "Тесты Dataset, получить реальные пары:" << std::endl;
-        Trainer trainer;
 
+        Trainer trainer;
         for (auto a : trainer.pairs) {
             std::cout << "Token " << a.first << ". Next: " << a.second << std::endl;
         }
+
+        // Тут тесты. Мы угадываем следующий токен, сложно... (пытаемся XD)
+        std::cout << std::endl;
+        std::cout << std::endl;
+        OutputLayer outputLayer;
+        std::vector<uint32_t> v1;
+        v1.push_back(trainer.pairs[0].first);
+        Matrix testEmb = embedding.forward(v1);
+
+        Matrix output = outputLayer.forward(testEmb);
+        auto max_it = std::max_element(output.data.begin(), output.data.end());
+        auto index = std::distance(output.data.begin(), max_it);
+
+        std::vector<uint32_t> result;
+        std::vector<uint32_t> real;
+        result.push_back(index);
+        real.push_back(trainer.pairs[0].second);
+        std::cout << tokenizer.decode(result) << std::endl;
+        std::cout << "Верный ответ: " << tokenizer.decode(real) << std::endl;
     }
 }

@@ -6,6 +6,7 @@
 #include <string>
 
 #include "semleks/Common.h"
+#include "semleks/Embedding/Embedding.h"
 
 Trainer::Trainer() {
     // Читаем исходный текст, сохраняем.

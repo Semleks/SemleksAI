@@ -20,6 +20,8 @@ add_executable(SemleksAI
         include/semleks/Common.h
         src/Trainer/Trainer.cpp
         include/semleks/Trainer/Trainer.h
+        src/Trainer/OutputLayer.cpp
+        include/semleks/Trainer/OutputLayer.h
 )
 
 target_include_directories(SemleksAI PRIVATE
