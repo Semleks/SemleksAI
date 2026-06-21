@@ -18,6 +18,8 @@ add_executable(SemleksAI
         src/Math.cpp
         include/semleks/Math.h
         include/semleks/Common.h
+        src/Trainer/Trainer.cpp
+        include/semleks/Trainer/Trainer.h
 )
 
 target_include_directories(SemleksAI PRIVATE

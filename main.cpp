@@ -2,6 +2,7 @@
 #include <algorithm>
 
 #include "semleks/Tokenizer.h"
+#include "semleks/Trainer/Trainer.h"
 
 #include "../Merges/Merges.h"
 
@@ -12,6 +13,7 @@
 int main() {
     std::cout << "Hello, bro! It's SemleksAI. You can write ur questions:" << std::endl;
 
+    Embedding embedding;
     Tokenizer tokenizer;
     while (true) {
         std::string request;
@@ -59,6 +61,18 @@ int main() {
         decodedResult.erase(std::remove(decodedResult.begin(), decodedResult.end(), '|'), decodedResult.end());
 
         std::cout << "For User: " << decodedResult << std::endl;
+        std::cout << std::endl << std::endl;
+
+        std::cout << "EMBEDDINGS:" << std::endl;
+        Matrix embeddings = embedding.forward(v);
+        embeddings.show();
+
         std::cout << std::endl;
+        std::cout << "Тесты Dataset, получить реальные пары:" << std::endl;
+        Trainer trainer;
+
+        for (auto a : trainer.pairs) {
+            std::cout << "Token " << a.first << ". Next: " << a.second << std::endl;
+        }
     }
 }
