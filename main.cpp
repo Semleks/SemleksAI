@@ -83,8 +83,12 @@ int main() {
         Matrix testEmb = embedding.forward(v1);
 
         Matrix output = outputLayer.forward(testEmb);
-        auto max_it = std::max_element(output.data.begin(), output.data.end());
-        auto index = std::distance(output.data.begin(), max_it);
+
+        // Считаем экспоненту. Переводим в вероятности.
+        Matrix probability = Math::Softmax(output);
+
+        auto max_it = std::max_element(probability.data.begin(), probability.data.end());
+        auto index = std::distance(probability.data.begin(), max_it);
 
         std::vector<uint32_t> result;
         std::vector<uint32_t> real;
@@ -92,5 +96,7 @@ int main() {
         real.push_back(trainer.pairs[0].second);
         std::cout << tokenizer.decode(result) << std::endl;
         std::cout << "Верный ответ: " << tokenizer.decode(real) << std::endl;
+        std::cout << "Вероятность: " << probability.data[index]  << std::endl;
+
     }
 }

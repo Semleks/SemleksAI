@@ -6,6 +6,7 @@
 class OutputLayer {
 public:
     Matrix matrix;
+    Matrix matrixDisplacement;
 
     OutputLayer();
 

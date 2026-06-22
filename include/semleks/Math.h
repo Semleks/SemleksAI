@@ -10,6 +10,8 @@
 class Math {
 public:
     static Matrix MatMul(const Matrix& a, const Matrix& b);
+
+    static Matrix Softmax(Matrix logits);
 };
 
 

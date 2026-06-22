@@ -4,6 +4,7 @@
 
 #include "../include/semleks/Math.h"
 
+#include <complex>
 #include <iostream>
 #include <ostream>
 #include <semleks/Matrix/Matrix.h>
@@ -36,4 +37,34 @@ Matrix Math::MatMul(const Matrix& a, const Matrix& b) {
     }
 
     return c;
+}
+
+// Считаем вероятности :)
+Matrix Math::Softmax(Matrix logits) {
+    Matrix output(logits.rows, logits.cols);
+
+    // Проходимся по строчкам и считаем вероятность по экспоненте.
+    // Изначально находим максимум и тупо вычитаем из всех, чтобы исключить переполнение =-=
+    for (int i = 0; i < logits.rows; i++) // По строкам
+    {
+        float* row_begin = logits.get_row_ptr(i);
+        float* row_end = row_begin + logits.get_cols();
+        auto max_it = std::max_element(row_begin, row_end);
+
+        float sum = 0.0f;
+        for (int j = 0; j < logits.cols; j++) {
+            float currentValue = logits.at(i, j) - *max_it;
+            float expValue = std::exp(currentValue);
+
+            output.set(i, j, expValue);
+            sum += expValue;
+        }
+
+        for (int j = 0; j < logits.cols; j++) {
+            float finalValue = output.at(i, j) / sum;
+            output.set(i, j, finalValue);
+        }
+    }
+
+    return output;
 }

@@ -6,7 +6,7 @@
 #include "semleks/Math.h"
 #include "semleks/Matrix/Matrix.h"
 
-OutputLayer::OutputLayer() : matrix(16, Config::vocab_size) {
+OutputLayer::OutputLayer() : matrix(16, Config::vocab_size), matrixDisplacement(1, Config::vocab_size) {
     std::random_device rd;
     std::mt19937 gen(rd());
 
@@ -23,6 +23,15 @@ OutputLayer::OutputLayer() : matrix(16, Config::vocab_size) {
 
 Matrix OutputLayer::forward(Matrix embedding) {
     Matrix output = Math::MatMul(embedding, matrix);
+
+    // Надо пройти по каждой строке результата.
+    for (int i = 0; i < output.rows; i++) {
+        for (int j = 0; j < output.cols; j++) {
+            const float currentValue = output.at(i, j);
+            const float currentDisplacementValue = matrixDisplacement.at(0, j);
+            output.set(i, j, currentValue + currentDisplacementValue);
+        }
+    }
 
     return output;
 }
