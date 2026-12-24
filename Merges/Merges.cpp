@@ -21,8 +21,8 @@ void Merges::GetWords() {
 
     std::string corpus;
 
-    size_t size = std::filesystem::file_size("/home/semleks/CLionProjects/SemleksAI/Merges/dataset.txt");
-    std::ifstream file("/home/semleks/CLionProjects/SemleksAI/Merges/dataset.txt");
+    size_t size = std::filesystem::file_size(SEMLEKSAI_SOURCE_DIR "/Merges/dataset.txt");
+    std::ifstream file(SEMLEKSAI_SOURCE_DIR "/Merges/dataset.txt");
     corpus.resize(size);
     file.read(&corpus[0], size);
     file.close();
@@ -53,8 +53,8 @@ void Merges::GetWords() {
     }
 
     // Выхлоп работы
-    std::ofstream merges_file("/home/semleks/CLionProjects/SemleksAI/Merges/merges.txt");
-    std::ofstream vocab_file("/home/semleks/CLionProjects/SemleksAI/Merges/vocab.txt");
+    std::ofstream merges_file(SEMLEKSAI_SOURCE_DIR "/Merges/merges.txt");
+    std::ofstream vocab_file(SEMLEKSAI_SOURCE_DIR "/Merges/vocab.txt");
 
     std::vector<std::string> vocab;
     vocab.reserve(32000);

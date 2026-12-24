@@ -10,8 +10,8 @@
 
 Trainer::Trainer() {
     // Читаем исходный текст, сохраняем.
-    size_t size = std::filesystem::file_size("/home/semleks/CLionProjects/SemleksAI/src/Trainer/Dataset/Dataset.txt");
-    std::ifstream file("/home/semleks/CLionProjects/SemleksAI/src/Trainer/Dataset/Dataset.txt");
+    size_t size = std::filesystem::file_size(SEMLEKSAI_SOURCE_DIR "/src/Trainer/Dataset/Dataset.txt");
+    std::ifstream file(SEMLEKSAI_SOURCE_DIR "/src/Trainer/Dataset/Dataset.txt");
     text.resize(size);
     file.read(&text[0], size);
     file.close();

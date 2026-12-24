@@ -99,7 +99,7 @@ std::vector<uint32_t> Tokenizer::encode(std::string_view text) {
 }
 
 Tokenizer::Tokenizer() {
-    std::ifstream file("/home/semleks/CLionProjects/SemleksAI/Merges/vocab.txt");
+    std::ifstream file(SEMLEKSAI_SOURCE_DIR "/Merges/vocab.txt");
 
     if (file.is_open()) {
         std::string line;
@@ -147,7 +147,7 @@ Tokenizer::Tokenizer() {
         std::cerr << "ERROR: не нашел vocab.txt" << std::endl;
     }
 
-    std::ifstream merges_file("/home/semleks/CLionProjects/SemleksAI/Merges/merges.txt");
+    std::ifstream merges_file(SEMLEKSAI_SOURCE_DIR "/Merges/merges.txt");
 
     if (merges_file.is_open()) {
         int rank = 0;
