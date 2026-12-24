@@ -13,8 +13,11 @@
 int main() {
     std::cout << "Hello, bro! It's SemleksAI. You can write ur questions:" << std::endl;
 
-    Embedding embedding;
     Tokenizer tokenizer;
+
+    const size_t vocab_size = tokenizer.get_vocab_size();
+
+    Embedding embedding{vocab_size};
     while (true) {
         std::string request;
         std::cout << "You: ";

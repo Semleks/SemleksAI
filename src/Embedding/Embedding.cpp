@@ -6,15 +6,15 @@
 
 #include <random>
 
-Embedding::Embedding() {
+Embedding::Embedding(size_t v) : vocab_size(v), weights(v, hidden_dim) {
     std::random_device rd;
     std::mt19937 gen(rd());
+    std::uniform_real_distribution<float> distrib(-0.1, 0.1);
 
-    for (int i = 0; i < vocab_size; i++) // По строкам
+    for (size_t i = 0; i < vocab_size; i++) // По строкам
     {
         // По столбцам
-        for (int j = 0; j < hidden_dim; j++) {
-            std::uniform_real_distribution<float> distrib(-0.1, 0.1);
+        for (size_t j = 0; j < hidden_dim; j++) {
             float random_number = distrib(gen);
             weights.set(i, j, random_number);
         }

@@ -18,6 +18,10 @@ public:
     std::vector<uint32_t> encode(std::string_view text);
     std::string decode(std::vector<uint32_t> vec);
 
+    size_t get_vocab_size() const {
+        return token_to_id.size();
+    }
+
     Tokenizer();
     ~Tokenizer();
 };
