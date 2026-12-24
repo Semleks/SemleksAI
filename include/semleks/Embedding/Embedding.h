@@ -4,6 +4,7 @@
 
 #ifndef SEMLEKSAI_EMBEDDING_H
 #define SEMLEKSAI_EMBEDDING_H
+
 #include <cstdint>
 #include <vector>
 #include <semleks/Common.h>

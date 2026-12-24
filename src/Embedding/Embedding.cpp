@@ -27,10 +27,10 @@ Matrix Embedding::forward(std::vector<uint32_t> tokens) {
     Matrix outputMatrix(seq_len, hidden_dim);
 
     for (size_t i = 0; i < seq_len; i++) {
-        int token_id = tokens[i];
+        uint32_t token_id = tokens[i];
 
-        if (token_id < 0 || token_id >= vocab_size) {
-            token_id = 1;
+        if (token_id >= vocab_size) {
+            throw std::out_of_range("token_id out of range. Error in Embedding::forward class.");
         }
 
         const float* src_ptr = weights.get_row_ptr(token_id);

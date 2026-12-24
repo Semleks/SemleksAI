@@ -8,11 +8,11 @@
 
 std::string Tokenizer::decode(std::vector<uint32_t> vec) {
     // Пока-что строка: TOKEN|TOKEN|TOKEN|
-    std::string result = "";
+    std::string result;
 
     for (int i = 0; i < vec.size(); i++) {
         if (vec[i] < 256) {
-            result += (char) vec[i];
+            result += static_cast<char>(vec[i]);
             result += "|";
         } else
             result += id_to_token[vec[i]] + "|";
